@@ -6,7 +6,7 @@
 
 > 视觉语言理解、未来预测与任务决策，汇总相关论文、方法与项目。
 
-当前收录 **275** 篇论文／技术报告、**202** 个项目。
+当前收录 **280** 篇论文／技术报告、**202** 个项目。
 
 ## 本页导航
 
@@ -116,7 +116,7 @@
 
 根据观测与任务条件生成可执行动作或动作块；具体接口可增加本体状态，涵盖VLA、视觉运动模仿学习、跨本体策略与后训练。
 
-**111** 篇论文／报告 · **76** 个项目
+**112** 篇论文／报告 · **76** 个项目
 
 #### 论文与技术报告
 
@@ -146,6 +146,7 @@
 | [GigaBrain-0.7：以三系统协同生成跨本体机器人动作](论文逐篇解读/P269.md) | GigaBrain-0.7以VLA为最终动作策略，将场景理解与子任务规划、未来视频/进度预测、MoT连续动作生成协同起来，使用异构轨迹和VLM数据预训练，并支持世界模型条件微调及经验强化。 | [原文](https://arxiv.org/abs/2608.15875) · [代码](https://github.com/open-gigaai/giga-brain-0) · [项目页](https://gigaai.cc/blog/gigabrain07) |
 | [GVLA：夹爪条件化的视觉语言动作策略](论文逐篇解读/P326.md) | MiGA覆盖五类夹爪的多视角示范与策略标签，GVLA以三级夹爪提示和平台/夹爪双MoA条件化π0.5动作生成，提升四类抓取表现并支持UR5少样本迁移。 | [原文](https://arxiv.org/abs/2608.24603) · [项目页](https://airvlab.github.io/G-VLA/) |
 | [HEX：以预测本体动力学支撑人形全身操作](论文逐篇解读/P262.md) | HEX 用规范身体部位状态和形态感知 MoE 跨本体预测未来本体动力学，再以视觉语言条件和预测状态生成高层全身操作动作，由低层强化学习控制器保持平衡。 | [原文](https://arxiv.org/abs/2604.07993) · [代码](https://github.com/Open-X-Humanoid/HEX) · [项目页](https://hex-humanoid.github.io/) |
+| [HoloBrain-0.5：用标准化运动学图连接不同机器人动作](论文逐篇解读/P613.md) | 把机器人状态、运动学图和校准相机观测融合，在共享动作空间内学习跨本体操作。 | [原文](https://arxiv.org/abs/2611.34449v1) · [代码](https://github.com/HorizonRobotics/RoboOrchardLab/tree/master/projects/holobrain_0_5) · [项目页](https://horizonrobotics.github.io/holobrain-0.5-homepage/) |
 | [HuGe：把第一视角经验接到人形全身控制](论文逐篇解读/P526.md) | 用第一视角预训练与本体适配学习全身运动 token 和手部命令。 | [原文](https://arxiv.org/abs/2610.34186) |
 | [HumanEgo：从数分钟人类第一视角视频学习双臂操作策略](论文逐篇解读/P378.md) | 从人类第一视角视频恢复手物交互几何，以流匹配预测双臂末端动作块，并用三类未来状态目标强化少样本学习；四项WidowX实机任务平均成功率为92.5%，并测试跨相机与机械臂迁移。 | [原文](https://arxiv.org/abs/2605.24934) · [代码](https://github.com/TX-Leo/HumanEgo) · [项目页](https://humanego-ai.github.io/) |
 | [Hy-Embodied-0.5-VLA：从VLA策略到真机学习执行栈](论文逐篇解读/P291.md) | 以Hy-Embodied MoT骨干和连续流匹配Action Expert输出相对末端delta动作块，结合10K小时UMI预训练、跨本体部署、异步轨迹拼接及FlowPRO真实失败偏好优化。 | [原文](https://arxiv.org/abs/2606.14409) · [代码](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA) |
@@ -321,7 +322,7 @@
 
 在观测和任务条件下联合学习动作与未来世界，通过世界预测支持动作生成、候选评估或闭环规划；部分方法部署时仅运行动作分支。
 
-**63** 篇论文／报告 · **43** 个项目
+**65** 篇论文／报告 · **43** 个项目
 
 #### 论文与技术报告
 
@@ -335,6 +336,7 @@
 | [CloudRobo-WM：联合预测视觉、几何与机器人动作](论文逐篇解读/P561.md) | 用共享模型学习未来画面、几何和语义及本体动作，并通过有效性掩码兼容视角与标注不完整的训练数据。 | [原文](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) · [代码](https://github.com/Barry-Liang/CloudRobo-WM) · [项目页](https://www.huaweicloud.com/product/cloudrobo.html) |
 | [Cosmos Policy：基于视频扩散的机器人策略与规划](论文逐篇解读/P254.md) | 将Cosmos视频生成主干后训练为 visuomotor policy，并扩展未来观测和值预测以支持候选动作规划。 | [原文](https://arxiv.org/pdf/2601.16163) · [代码](https://github.com/NVlabs/cosmos-policy) · [项目页](https://research.nvidia.com/labs/dir/cosmos-policy/) |
 | [CoT-WAM：用连续计划潜变量连接语义规划与世界动作模型](论文逐篇解读/P575.md) | 以受文本和目标图像监督的连续意图连接视觉语言模型与世界动作模型。 | [原文](https://arxiv.org/abs/2611.23803v1) |
+| [CoTacWAM：让腕部视觉与触觉共用接触语义](论文逐篇解读/P607.md) | 联合建模腕部图像和指端触觉的共享接触语义，将表征用于动作预测、缺失模态执行与失败重试。 | [原文](https://arxiv.org/abs/2611.34117v1) |
 | [DELE-w0.5：用未来状态辅助训练，部署时直接生成动作](论文逐篇解读/P193.md) | 训练时联合动作与未来视觉潜变量，部署时移除未来分支以直接生成双臂操作动作。 | [原文](https://arxiv.org/abs/2608.22067) · [项目页](https://deepleap-x.com/research/dele-w0.5) |
 | [Delta-0：世界动作模型驱动的全身移动操作](论文逐篇解读/P249.md) | 将潜在世界动作模型与学习型全身控制器连接，以人体数据预训练、仿真评测和实机RL后训练完成家庭移动操作。 | [原文](https://deltai.com/en/blog/delta-0) |
 | [DexWorldModel：以因果潜变量世界模型自动学习具身任务](论文逐篇解读/P406.md) | 用DINOv3潜视觉状态与共享Mixture-of-Transformers联合生成未来状态和动作，以双态测试时记忆隔离真实历史与想象分支，并用SAI将部分去噪与实机执行重叠。EmbodiChain是配套仿真数据与场景生成项目；论文在RoboTwin仿真和四类零样本Sim2Real操作任务评测DexWorldModel。 | [原文](https://arxiv.org/abs/2604.16484) · [项目页](https://en.dexforce.com/core.html) |
@@ -344,6 +346,7 @@
 | [Dyna-2：百万小时人类视频预训练的世界动作模型](论文逐篇解读/P361.md) | 以百万小时第一视角人类视频共同训练未来视频与动作预测，研究数据规模对跨本体迁移的影响；动作策略经机器人示范后训练执行双臂、灵巧手和半人形操作。 | [原文](https://www.dyna.co/dyna-2) |
 | [Fast-WAM：保留视频共训练，部署时跳过未来想象](论文逐篇解读/P198.md) | 保留训练期视频动作共训并在测试时跳过未来视频生成，比较世界动作模型直接控制与想象推演。 | [原文](https://arxiv.org/abs/2603.16666) · [代码](https://github.com/yuantianyuan01/FastWAM) · [项目页](https://yuantianyuan01.github.io/FastWAM/) |
 | [Flex-π：让同一个世界动作模型按计算预算选择输出流](论文逐篇解读/P206.md) | 联合去噪RGB、三维、语义和动作流，并以流丢弃支持不同计算配置下的机器人操作推理。 | [原文](https://arxiv.org/abs/2608.10860) · [代码](https://github.com/geyan21/flex-pi) · [项目页](https://flex-pi.github.io/) |
+| [G0.7：用长时视觉上下文和快速动作解码执行操作](论文逐篇解读/P600.md) | 用长历史和人类第一视角视频扩展 Fast-WAM，在部署时直接解码动作块。 | [原文](https://arxiv.org/abs/2611.31822v2) · [项目页](https://www.galaxea-ai.com/model-g07.html) |
 | [GE-Act 2.0：用单步未来状态和行为兼容性训练WAM](论文逐篇解读/P195.md) | 结合控制导向表征、未来视觉规划和逆动力学利用异构数据，研究世界动作模型预训练与规模化。 | [原文](https://arxiv.org/abs/2609.05588) · [项目页](https://ge-act-v2.github.io/) |
 | [GigaWorld-Policy-0.5：将未来视觉监督留在训练、动作留给部署](论文逐篇解读/P270.md) | GigaWorld-Policy-0.5在训练期以动作块和动作条件未来视觉联合学习WAM，在推理期仅解码动作；MoT拆分视觉专家和轻量动作专家，配合KV缓存、编译运行时与AutoResearch优化延迟和训练配置。 | [原文](https://arxiv.org/abs/2607.13960) · [代码](https://github.com/open-gigaai/giga-world-policy) · [项目页](https://open-gigaai.github.io/giga-world-policy/) |
 | [GR00T 2：从未来视频与动作共预测到人形全身执行](论文逐篇解读/P511.md) | 联合预测未来视频与动作；Turbo在G1机载生成全身运动token，由SONIC转换为关节目标。 | [原文](https://research.nvidia.com/labs/gear/gr00t-2/) |
@@ -477,7 +480,7 @@
 
 理解场景与任务，组织空间记忆、任务分解、技能调用和导航决策。
 
-**44** 篇论文／报告 · **32** 个项目
+**46** 篇论文／报告 · **32** 个项目
 
 #### 论文与技术报告
 
@@ -488,6 +491,7 @@
 | [BrickCraft-Duo：双臂积木组装的技能学习与长程组合](论文逐篇解读/P354.md) | BrickCraft-Duo先用装配约束组织长程积木任务，再学习可复用单臂与双臂扩散技能，并通过双臂对称映射共享示范。系统把技能组合用于最多九步的真实装配，并以人在回路的针对性修正提高困难结构完成率。 | [原文](https://arxiv.org/abs/2609.28281) · [项目页](https://jichuan-yu.github.io/BrickCraft-Duo/) |
 | [Capek 0.5：面向执行的具身视觉语言模型](论文逐篇解读/P449.md) | 把空间、时间、动作引导和状态核验专家经TIES与路由式多教师蒸馏整合；35B-A3B版本相对匹配的Qwen3.6基座在34项对照中28项提升，并评测模拟具身任务。 | [原文](https://arxiv.org/abs/2608.06756) · [项目页](https://xpeng-robotics.github.io/capek-0.5/) |
 | [Dyna-2.1：分层控制的端到端工作流](论文逐篇解读/P394.md) | Dyna-2.1以VLM工作流编排、Dyna-2世界动作模型和100Hz强化学习全身控制器分层执行任务，通过URR轨迹接口连接通用动作与Taku本体控制。 | [原文](https://www.dyna.co/dyna-2.1) |
+| [Embodied-Harness：用执行证据迭代机器人操作指导](论文逐篇解读/P603.md) | 用执行者与反思者分工，把操作过程和失败证据转成可复用的操作指导。 | [原文](https://arxiv.org/abs/2611.27689v2) · [项目页](https://embodied-harness.github.io/) |
 | [Agentic Robotics：具身系统的任务编排与持续自主](论文逐篇解读/P555.md) | 梳理通用模型驱动的机器人任务执行，讨论从系统接口、长程评测到持续改进的研究路线。 | [原文](https://arxiv.org/abs/2611.18359) · [项目页](https://grid-robotics-official.github.io/agentic-robotics-roadmap) |
 | [ERA：利用可修订地图与主动观察的物体导航](论文逐篇解读/P553.md) | 让单目预测深度以带误差的观测参与地图和探索更新，减少错误几何让物体搜索提前终止的问题。 | [原文](https://arxiv.org/abs/2611.17730) |
 | [GLOW：把多模态生成接到机器人闭环执行](论文逐篇解读/P536.md) | 以真实和合成交互经验训练多模态自回归系统，并把输出接到动作执行。 | [原文](https://www.knowinai.com/tech.html) |
@@ -517,6 +521,7 @@
 | [RxBrain：联合语言推理与视觉想象的具身认知模型](论文逐篇解读/P292.md) | 以交错语言推理和图像子目标表达具身计划，通过视频状态预测、联合子目标想象与自动任务视频标注训练认知模型，并扩展连续动作头完成真机操作。 | [原文](https://arxiv.org/abs/2607.14187) · [代码](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0) · [项目页](https://huggingface.co/tencent/Hy-Embodied-RxBrain-1.0) |
 | [RynnBrain：面向具身任务的时空基础模型](论文逐篇解读/P274.md) | 以Qwen3-VL为底座进行时空具身预训练，再分别后训练CoP空间推理、Nav导航、Plan高层规划与VLA动作策略分支。 | [原文](https://arxiv.org/abs/2602.14979v1) · [代码](https://github.com/alibaba-damo-academy/RynnBrain) · [项目页](https://alibaba-damo-academy.github.io/RynnBrain.github.io) |
 | [RynnValue：以时间距离学习机器人任务价值](论文逐篇解读/P282.md) | 以任务语言、本体元数据和多帧观察估计逐帧剩余完成时间及相邻帧有符号时间位移，并辅助输出任务描述/匹配/成功判断；将时间距离势函数接入在线离线RL、价值筛选和冻结策略候选动作重排。 | [原文](https://arxiv.org/abs/2608.09853) · [代码](https://github.com/alibaba-damo-academy/RynnValue) · [项目页](https://alibaba-damo-academy.github.io/RynnValue.github.io) |
+| [LingBot-Navi：用空间记忆定位目标并生成导航路线](论文逐篇解读/P612.md) | 用同一份带三维位置的视觉记忆定位机器人和目标，并在目标站位与局部感知之间生成可执行路线。 | [原文](https://github.com/Robbyant/lingbot-navi/blob/main/tech_report/Scene-aware%20Navigation%20with%20Spatial%20Memory.pdf) · [代码](https://github.com/Robbyant/lingbot-navi) · [项目页](https://technology.robbyant.com/lingbot-navi) |
 | [Show-Harness：用语义动作接口让 VLM 闭环操作机械臂](论文逐篇解读/P210.md) | 以离散语义动作连接视觉语言模型和本体专用解释器，执行跨任务机械臂抓取放置。 | [原文](https://arxiv.org/abs/2609.10522) · [代码](https://github.com/showlab/Show-Harness) · [项目页](https://showlab.github.io/Show-Harness/) |
 | [Si₀：空间智能与具身推理模型](论文逐篇解读/P450.md) | 官方研究报告用受控消融分析空间感知与具身推理向VLA策略的迁移；RoboCasa模拟24任务各50 episodes，并在IRON原生传感器基准及五维开环动作MSE上验证轻量传感器适配。 | [原文](https://xpeng-robotics.github.io/si0/) |
 | [X-Nav：人形机器人室内外长程导航的数据与执行系统](论文逐篇解读/P552.md) | 将长程目标和室内外环境观察接入人形导航系统，在灵犀 X2 上验证跨空间的导航执行。 | [原文](https://arxiv.org/abs/2611.17598v1) |

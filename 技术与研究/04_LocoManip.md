@@ -6,7 +6,7 @@
 
 > 移动、平衡、接触与操作协同，汇总相关论文、方法与项目。
 
-当前收录 **86** 篇论文／技术报告、**62** 个项目。
+当前收录 **88** 篇论文／技术报告、**62** 个项目。
 
 ## 本页导航
 
@@ -82,20 +82,21 @@
 
 协调外力、柔顺控制、接触切换与负载变化。
 
-**22** 篇论文／报告 · **19** 个项目
+**23** 篇论文／报告 · **19** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
 | [CEER2：面向人形移动操作的末端与根部方向可调柔顺](论文逐篇解读/P363.md) | 以固定的全身动作跟踪策略为底座，分层残差策略调节手端三轴刚度与根部抗力/阻尼；Isaac Sim训练后迁移Unitree G1，实机展示写字、负载拖曳和协作搬箱。 | [原文](https://arxiv.org/abs/2609.38709) · [项目页](https://ee-root-compliance.github.io/) |
+| [FunGrasp-Zero：用功能接触图迁移灵巧抓取](论文逐篇解读/P608.md) | 用物体坐标下的功能接触图和势场指导不同构型的手指接触目标区域。 | [原文](https://arxiv.org/abs/2611.29195v1) · [项目页](https://linyh0525.github.io/FunGrasp-Zero/) |
 | [HOIST：面向悬挂负载搬运的人形模仿学习与样本高效微调](论文逐篇解读/P331.md) | 以VR示范训练高层视觉语言动作策略，输出手部、头部与移动目标，由固定全身控制器操控悬挂负载；再从机器人交互学习动作流噪声修正，提高定位与停止精度。 | [原文](https://arxiv.org/abs/2606.00252) |
 | [TF-ART：把触觉、力觉学习拆成可核验的闭环](论文逐篇解读/P205.md) | 综述触觉力觉感知、动作生成、动作修正和末端控制，覆盖接触操作与柔顺控制方法。 | [原文](https://arxiv.org/abs/2608.07558) · [项目页](https://lorenzo-0-0.github.io/tactile-force-survey/) |
 | [HTD：从解耦身体控制、触觉示范到接触感知策略](论文逐篇解读/P180.md) | 以分离下肢控制维持基座，并用训练期力与触觉潜变量预测改进人形接触操作策略。 | [原文](https://arxiv.org/abs/2604.13015) · [代码](https://github.com/chrisyrniu/humanoid-touch-dream) · [项目页](https://humanoid-touch-dream.github.io/) |
 | [Play2Perfect：灵巧手预训练与精密装配微调](论文逐篇解读/P531.md) | 用多物体、多目标的强化学习预训练灵巧手，再针对插接微调。 | [原文](https://arxiv.org/abs/2606.26428) |
 | [SplitAdapter：基于因子化适配的负载感知人形移动操作](论文逐篇解读/P110.md) | 分别编码物体负载与本体动力学，再调制冻结策略层，适配人形搬运和Sim2Real任务。 | [原文](https://arxiv.org/abs/2606.03297) · [项目页](https://splitadapter.github.io/) |
 | [SteadyTray：以残差强化学习稳定人形托盘运输](论文逐篇解读/P377.md) | 冻结步态基座训练残差以稳定托盘负载，再蒸馏编码器接入相机物体位姿；G1仿真评估变速、推机器人与推物体，真机展示多类负载运输和扰动恢复。 | [原文](https://arxiv.org/abs/2603.10306) · [代码](https://github.com/AllenHuangGit/steadytray) · [项目页](https://steadytray.github.io/) |
-| [TipDex-VTLA：用视觉可靠度与触觉预测修正灵巧手动作](论文逐篇解读/P591.md) | 在光照变化和接触偏离预测时结合视觉可靠度与触觉核验修正未执行动作。 | [原文](https://arxiv.org/abs/2611.25683v1) · [代码](https://github.com/tiplab/TipDex-VTLA) · [项目页](https://tiplab.github.io/TipDex-VTLA/) |
+| [TipDex-VTLA：用视觉可靠度与触觉预测修正灵巧手动作](论文逐篇解读/P591.md) | 在光照变化和接触偏离预测时结合视觉可靠度与触觉核验修正未执行动作。 | [原文](https://arxiv.org/abs/2611.25683v2) · [代码](https://github.com/tiplab/TipDex-VTLA) · [项目页](https://tiplab.github.io/TipDex-VTLA/) |
 | [Uni-VLaT：让全身触觉参与人形动作决策](论文逐篇解读/P572.md) | 融合分布式全身触觉并预测未来多模态表征，适配预训练 VLA，为 SONIC 跟踪器提供接触感知动作。 | [原文](https://arxiv.org/abs/2609.35450v2) · [项目页](https://ggkiller-air.github.io/Uni-VLaT/) |
 | [VisForce：指尖力视觉对齐与目标条件灵巧操作](论文逐篇解读/P353.md) | VisForce将腕部图像上的当前指尖力线索与示范检索得到的目标力图像送入目标条件交叉注意力，再沿π0.5的动作生成路径输出手臂与手部增量动作。在UR10与RH56F1上评估力条件抓取、插入、倾倒、工具转移和受控滑移任务。 | [原文](https://arxiv.org/abs/2609.25785) |
 | [WiTac：用腕部视觉解释指尖接触](论文逐篇解读/P571.md) | 将指尖触觉、手部运动与腕部视觉融合为接触表示，为双臂 VLA 提供操作反馈。 | [原文](https://arxiv.org/abs/2611.21057v2) · [项目页](https://wrist-informed-tactile-representations.github.io/) |
@@ -141,7 +142,7 @@
 
 联合移动、平衡、上肢与手部完成操作任务。
 
-**43** 篇论文／报告 · **32** 个项目
+**44** 篇论文／报告 · **32** 个项目
 
 #### 论文与技术报告
 
@@ -151,6 +152,7 @@
 | [FIBER：用同一个潜动作空间规划多种交互技能](论文逐篇解读/P515.md) | 把专项策略投影到冻结行为基座的潜动作空间，再离线训练统一感知规划器。 | [原文](https://arxiv.org/abs/2610.24675v2) · [项目页](https://fiberaa.github.io/) |
 | [ATHLETE：轨迹引导动作匹配与反应式人形网球策略](论文逐篇解读/P475.md) | TGMM把LAFAN1步态与公开视频恢复的正反手动作拼成可执行参考，再用时限自适应教师、DAgger学生和PPO训练反应式G1策略。 | [原文](https://arxiv.org/abs/2610.13572) · [代码](https://anonymous.4open.science/r/athlete-humanoid-tennis) · [项目页](https://hazintihoa.github.io/athlete.github.io/) |
 | [CEER：面向分层人形移动操作的柔顺末端与根部统一控制接口](论文逐篇解读/P095.md) | 以末端位姿、基座速度和根状态构成低维接口，由柔顺全身策略执行接触操作与移动任务。 | [原文](https://arxiv.org/abs/2605.19981) · [代码](https://github.com/stevenryanrobot/ceer_deploy) · [项目页](https://robotproject8.github.io/ceer_page/) |
+| [CHAMP：从身体与手部运动预训练到人形移动操作](论文逐篇解读/P601.md) | 联合学习身体与手部运动先验，通过控制器回放训练动作专家，协调走位和操作。 | [原文](https://arxiv.org/abs/2611.30449v1) · [项目页](https://han-li-jun.github.io/CHAMP/index.html) |
 | [CoorDex：用身体与手部先验降低连续灵巧移动操作难度](论文逐篇解读/P139.md) | 分别蒸馏身体和灵巧手动作先验，再在潜在动作空间学习协同残差以完成连续移动抓取。 | [原文](https://arxiv.org/abs/2606.23680) · [代码](https://github.com/Skevinci/coordex) · [项目页](https://skevinci.github.io/coordex/) |
 | [DECOWAM：用未来蒸馏与动作解耦适配腿式移动操作](论文逐篇解读/P199.md) | 以未来瓶颈和底盘－手臂因子分解区分相机自运动与机械臂动作，面向腿式移动操作。 | [原文](https://arxiv.org/abs/2608.20114) |
 | [DexRoam：从第一视角全身示范学习移动双臂灵巧操作](论文逐篇解读/P546.md) | 将第一视角全身示范整理成走路、伸手和双手操作协调的训练数据，训练移动双臂灵巧操作策略。 | [原文](https://arxiv.org/abs/2609.35761) · [代码](https://github.com/zhourui9813/DexRoam) · [项目页](https://dexroam.github.io/) |

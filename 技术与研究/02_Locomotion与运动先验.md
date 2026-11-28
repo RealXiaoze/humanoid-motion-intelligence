@@ -6,7 +6,7 @@
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **69** 篇论文／技术报告、**80** 个项目。
+当前收录 **72** 篇论文／技术报告、**80** 个项目。
 
 ## 本页导航
 
@@ -62,12 +62,13 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**25** 篇论文／报告 · **18** 个项目
+**27** 篇论文／报告 · **18** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
+| [Ada-BFM：让行为基座感知地形与物体](论文逐篇解读/P605.md) | 在冻结的行为基座上训练深度编码及轻量适配器，复用原有动作完成地形和物体交互。 | [原文](https://arxiv.org/abs/2611.31863v1) · [项目页](https://ada-bfm.github.io/) |
 | [DAVIS：深度视觉驱动的人形足球技能](论文逐篇解读/P218.md) | 以头部深度图和本体历史端到端输出全身PD目标，使用可见性几何监督、真值渐进替换与AMP先验训练射门和盘带。 | [原文](https://arxiv.org/abs/2609.28175) · [项目页](https://thusi-lab.github.io/DAVIS/) |
 | [Deep Whole-Body Parkour：基于深度强化学习的全身跑酷控制](论文逐篇解读/P020.md) | 将场景扫描与人体示范配对，以参考、本体历史和深度输入修正人形跑酷中的多接触时机。 | [原文](https://arxiv.org/abs/2601.07701) · [代码](https://github.com/project-instinct/InstinctLab/blob/main/source/instinctlab/instinctlab/tasks/shadowing/README.md) · [项目页](https://project-instinct.github.io/deep-whole-body-parkour/) |
 | [DODGER：面向动态障碍导航的安全引导强化学习](论文逐篇解读/P367.md) | 训练阶段将动态抛物控制屏障函数（DPCBF）安全约束转为策略引导回报，策略依自身动作采样学习并输出导航命令供低层控制器跟踪；MuJoCo全身仿真和Unitree G1激光雷达实机验证动态避障。 | [原文](https://arxiv.org/abs/2609.38873) · [代码](https://github.com/psh0823/dodger) · [项目页](https://psh0823.github.io/dodger-homepage/) |
@@ -80,6 +81,7 @@
 | [PASSAGE：场景对齐动作生成驱动的人形障碍穿越](论文逐篇解读/P465.md) | 以场景对齐VR动捕训练三层高度图条件流匹配规划器，结合感知全身跟踪、RTC和冻结跟踪器下的规划RL，实现G1机载跨越、俯身与侧身穿越；仿真750回合无接触成功70.27%，50个实体布局完成50次、无接触45次。 | [原文](https://arxiv.org/abs/2609.18732) · [项目页](https://galaxygeneralrobotics.github.io/PASSAGE/) |
 | [Perceptive BFM：面向机器人中心地形的人体运动先验适配](论文逐篇解读/P038.md) | 离线生成地形一致参考并蒸馏学生策略，以局部高度扫描修正人形动作跟踪和地形行走。 | [原文](https://arxiv.org/abs/2606.08059) · [项目页](https://acodedog.github.io/perceptive-bfm/) |
 | [PHP：基于运动匹配与多教师蒸馏的感知人形跑酷](论文逐篇解读/P133.md) | 以运动匹配拼接人类跑酷技能并蒸馏跟踪专家，按深度和速度命令衔接障碍动作。 | [原文](https://arxiv.org/abs/2602.15827) · [项目页](https://php-parkour.github.io/) |
+| [RIPPLE：让人形机器人适应会回弹的支撑面](论文逐篇解读/P606.md) | 在可形变弹性地面上学习平衡和起跳，让控制器适应足端接触引起的空间耦合和回弹。 | [原文](https://arxiv.org/abs/2611.34569v1) · [项目页](https://fly-pigTH.github.io/wave_rider/) |
 | [SOLO：稳定长时全地形感知人形运动](论文逐篇解读/P238.md) | 以查询式地形重建保留落脚相关细节，并用带未来状态分歧信用分配的蒸馏奖励训练仅依赖深度与本体感知的长时运动策略。 | [原文](https://arxiv.org/abs/2608.26583) · [项目页](https://sunpihai-up.github.io/solo/) |
 | [WM-LOCO：世界模型增强的受限落足地形运动](论文逐篇解读/P217.md) | 将RSSM循环世界模型与PPO联合训练，以历史状态、动作和深度预测形成供人形运动策略使用的记忆特征。 | [原文](https://arxiv.org/abs/2609.02542) · [项目页](https://m0puppet.github.io/wm-loco/) |
 | [X-Loco：基于协同策略蒸馏的视觉通用人形运动控制](论文逐篇解读/P128.md) | 分别训练移动、恢复和协调专家并按场景蒸馏，形成视觉速度条件的人形移动策略。 | [原文](https://arxiv.org/abs/2603.03733) · [项目页](https://x-loco-humanoid.github.io/) |
@@ -123,7 +125,7 @@
 
 学习可复用的运动表示，通过潜变量、目标或提示调用与组合行为。
 
-**16** 篇论文／报告 · **7** 个项目
+**17** 篇论文／报告 · **7** 个项目
 
 #### 论文与技术报告
 
@@ -137,6 +139,7 @@
 | [P-BFM：基于无监督强化学习的感知行为基座模型](论文逐篇解读/P497.md) | 将跟踪、目标到达和奖励条件编码为地形无关意图，并由深度感知策略通过无监督交互适配地形执行。 | [原文](https://arxiv.org/abs/2610.15833) · [代码](https://github.com/Roboparty/P-BFM) · [项目页](https://roboparty.github.io/P-BFM/) |
 | [Physical Self-Play：足球自我对弈策略](论文逐篇解读/P391.md) | Skild AI在Isaac Sim中以得分为目标训练近期策略版本相互竞赛，让足球策略通过自我对弈形成盘带、护球和抢球行为，再迁移至人形机器人展示。 | [原文](https://skild.ai/blogs/physical-self-play) |
 | [P³：把边缘策略概率接回VAE与PPO之间](论文逐篇解读/P160.md) | 用矩匹配和潜变量采样估计VAE边缘策略概率，稳定PPO潜变量策略的具身行走训练。 | [原文](https://arxiv.org/abs/2607.25541) · [代码](https://github.com/ylyem9x/P3_Open) |
+| [S-BFM：从稀疏时空目标生成全身过渡](论文逐篇解读/P602.md) | 从目标姿态、世界位置、朝向和到达时间生成自然的全身过渡。 | [原文](https://arxiv.org/abs/2611.27552v1) |
 | [SkillX：人形足球统一多技能策略](论文逐篇解读/P219.md) | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 | [原文](https://arxiv.org/abs/2609.06718) · [项目页](https://yzc0731.github.io/SkillX/) |
 | [BFM Survey：面向下一代人形全身控制的行为基座模型综述](论文逐篇解读/P070.md) | 按预训练监督、统一接口、适配方式和下游任务梳理人形行为基础模型与全身控制路线。 | [原文](https://arxiv.org/abs/2506.20487) |
 | [BFM：人形机器人行为基座模型](论文逐篇解读/P036.md) | 以物理代理生成行为数据，再用掩码CVAE与在线蒸馏学习多种目标接口下的人形全身动作。 | [原文](https://arxiv.org/abs/2509.13780) · [项目页](https://bfm4humanoid.github.io/) |
