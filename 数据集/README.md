@@ -2,7 +2,7 @@
 
 > 汇总具身智能训练与评测相关的数据集、训练数据配方及仿真资产，涵盖人体动作、人类操作视频、机器人示范、重定向轨迹与合成数据，按数据来源与内容整理。
 
-当前收录：**58项数据集与相关数据资源**。
+当前收录：**59项数据集与相关数据资源**。
 
 ## 分类导航
 
@@ -548,13 +548,14 @@
 
 ## 数字资产与感知评测资源
 
-**3 项资源**
+**4 项资源**
 
 | 数据集 | 数据内容 | 本体／对象 | 训练用途 |
 | --- | --- | --- | --- |
 | <a id="d019"></a>[BEHAVIOR-1K](https://behavior.stanford.edu/) | 日常任务定义、场景资产与示范资源 | 家庭移动操作 | 构建长程家庭任务和训练评测环境 |
 | <a id="d032"></a>[ArtVIP](https://huggingface.co/datasets/X-Humanoid/ArtVIP) | 关节物体、场景及物理属性资产 | 仿真物体／场景 | 搭建交互场景，生成操作示范与合成数据 |
 | <a id="d034"></a>[GrandTour Dataset](https://grandtour.leggedrobotics.com/) | 雷达、图像、IMU及本体感知记录 | ANYmal D | 研究状态估计、定位与复杂环境感知 |
+| <a id="d059"></a>[HOT3D](https://facebookresearch.github.io/hot3d/) | Project Aria 和 Quest 3 采集的同步多相机图像；外部光学动捕标注的手与物体三维位姿；手部模型和刚体网格 | 19 名参与者；33 种刚体物体 | 用动捕真值评估第一视角手部位姿估计、物体六自由度跟踪与手物交互重建。[CVPR 2025 论文](https://openaccess.thecvf.com/content/CVPR2025/html/Banerjee_HOT3D_Hand_and_Object_Tracking_in_3D_from_Egocentric_Multi-View_CVPR_2025_paper.html) · [官方工具](https://github.com/facebookresearch/hot3d) · [Ego2X 使用示例](../技术与研究/论文逐篇解读/P588.md) |
 
 <details>
 <summary>规模、格式与官方来源</summary>
@@ -579,6 +580,13 @@
 - **模态与格式**：LiDAR;RGB;Depth;IMU;Proprioception;RTK-GPS
 - **具体本体／对象**：ANYmal D
 - **官方来源**：[数据卡／项目来源](https://grandtour.leggedrobotics.com/)
+
+### HOT3D
+
+- **规模**：833 分钟；150 万组多视角帧（超过 370 万张图像）；HOT3D-Clips 为 3,832 个 150 帧片段
+- **模态与格式**：头戴多相机同步图像；动捕标注的手与物体三维位姿；手部模型与刚体网格
+- **具体本体／对象**：19 名参与者；33 种刚体物体；Project Aria 与 Quest 3
+- **官方来源**：[数据卡／项目来源](https://facebookresearch.github.io/hot3d/)
 
 </details>
 
