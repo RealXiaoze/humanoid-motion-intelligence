@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "build_public_release.py",
-  "content_file_count": 859,
+  "content_file_count": 864,
   "operational_file_count": 6,
   "files": [
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": ".github/scripts/validate_public_tree.py",
-      "size": 26806,
-      "sha256": "436632bf89ef43f2877150d1a3e5a1ac77a937e41c9b2210116571bb6d33f3cf"
+      "size": 26858,
+      "sha256": "9569828664fe88afb8705e4df80df4edf73bdddf68b59e28fddf6ce5dabd84cb"
     },
     {
       "path": ".github/workflows/public-release-check.yml",
@@ -56,13 +56,13 @@
     },
     {
       "path": "README.md",
-      "size": 33390,
-      "sha256": "c25853b757bb28b6d5b130d0bfd7daf3309ebc6f1fc4420bf3dc1cf054f84f08"
+      "size": 33893,
+      "sha256": "db5ce601bcb61cb4025c0a92a5b25908596bdff8aa28fcb5e14846087a6628b1"
     },
     {
       "path": "全部资料目录.md",
-      "size": 87527,
-      "sha256": "3cb87e3caffb07fb2df5628a78d2f220a4e572752b51dfef75abacf22eb0c117"
+      "size": 88034,
+      "sha256": "8e5fe4b4edb8283a20f2956471b29735610c8e9add01ce3e07f69ea9be0d1700"
     },
     {
       "path": "公司与产品主表.md",
@@ -106,8 +106,8 @@
     },
     {
       "path": "技术与研究/05_世界模型VLA与Agent.md",
-      "size": 170775,
-      "sha256": "cbbf8d82421d1b3ea8c30094ddd28299261349be22775758ea11dfd9ed056071"
+      "size": 172123,
+      "sha256": "035c780333ae8fca8b9a610b3b24b60356d56b419f414c85441de9faab4755b7"
     },
     {
       "path": "技术与研究/06_工程与实机部署.md",
@@ -116,8 +116,13 @@
     },
     {
       "path": "技术与研究/README.md",
-      "size": 12321,
-      "sha256": "89b8b88b3cd910281a8512a45cd2e9d1c2e3550033d0d1894a6712cd1fbe28d6"
+      "size": 12504,
+      "sha256": "d8c3588253050112ab43b1f2c5d80292cf96d0bb01ec38a794ef2aed1045d3a5"
+    },
+    {
+      "path": "技术与研究/专题_人类第一视角视频与机器人策略.md",
+      "size": 15250,
+      "sha256": "cdaf36967988c1df85f0aa215440c3942de4a8371359282b7a183dd1a611fc21"
     },
     {
       "path": "技术与研究/专题_触觉与接触智能.md",
@@ -131,8 +136,8 @@
     },
     {
       "path": "技术与研究/研究方向_世界模型与通用动作策略.md",
-      "size": 127075,
-      "sha256": "b52ff1c0a82e81a4b3c16ef4fa7e1040098f6707abe36f440f6fc90a69484730"
+      "size": 130341,
+      "sha256": "041d795c87049a02c18d349d50e01bbac4c682e6715792924b500579683f4c4e"
     },
     {
       "path": "技术与研究/研究方向_任务规划与长程自主执行.md",
@@ -141,8 +146,8 @@
     },
     {
       "path": "技术与研究/研究方向_动作数据与跨本体迁移.md",
-      "size": 54398,
-      "sha256": "3fb3fee7fb7de1e1b8fd1607f2b727ac70088a2c9998eea41aa892e995fa505b"
+      "size": 54582,
+      "sha256": "6aa4409fe2049d34cf316de257b42cab0c1bcd1f4a71bdb87c9137605196b398"
     },
     {
       "path": "技术与研究/研究方向_物体交互与全身操作.md",
@@ -1956,8 +1961,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P361.md",
-      "size": 6188,
-      "sha256": "caeec0ba2ae25278daa2a39e940599fcb06025493ba994419e22a5482a82a6a4"
+      "size": 6261,
+      "sha256": "36c0ba99847ee93a0637fb73b507b6caf44539158ac66b90319a3f0414e0a5e0"
     },
     {
       "path": "技术与研究/论文逐篇解读/P362.md",
@@ -3210,9 +3215,29 @@
       "sha256": "a3e7dcd184452c7989973fa43c2e9913de757c7c313adb2f2398ada80c44207b"
     },
     {
+      "path": "技术与研究/论文逐篇解读/P614.md",
+      "size": 3307,
+      "sha256": "2eba8f37a441a38955471d1a149baeb8c008739904309f0818c41cc57c44eb98"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P615.md",
+      "size": 3350,
+      "sha256": "2c17c0bcc9458b8581149b505b1d564abc74658eef8c8dd8eb70f3ac350e8365"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P616.md",
+      "size": 3796,
+      "sha256": "4512a04517691ee994939ab1d0fe2b2a69147e006f016521e6931d1e4593f252"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P617.md",
+      "size": 4383,
+      "sha256": "d512c9b3a0e6e1fe3b92e258b5086c88d3fb4a309367ce9d8803974986f591d6"
+    },
+    {
       "path": "技术与研究/论文逐篇解读/README.md",
-      "size": 150862,
-      "sha256": "c70bf706923d3c7f383e18746b30221835d00e7ed6f6b78cff00e976a31eddda"
+      "size": 151772,
+      "sha256": "ad24d135005a460d125de6911cec0edd03a2136dcd4339dd5d55a2266c0f296c"
     },
     {
       "path": "技术与研究/论文逐篇解读/论文原图/P001_figure.png",
