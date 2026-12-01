@@ -6,7 +6,7 @@
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **72** 篇论文／技术报告、**80** 个项目。
+当前收录 **78** 篇论文／技术报告、**80** 个项目。
 
 ## 本页导航
 
@@ -16,7 +16,7 @@
 
 平衡、速度跟踪、走跑与运动适应，以及利用示范和运动先验学习自然步态。
 
-**19** 篇论文／报告 · **9** 个项目
+**20** 篇论文／报告 · **9** 个项目
 
 #### 论文与技术报告
 
@@ -26,6 +26,7 @@
 | [GaitSpan：从冻结行走策略扩展连续走跑能力](论文逐篇解读/P147.md) | 冻结行走策略并以动作波、SLIP事件塑形和残差策略扩展人形慢跑、跑步与地形移动。 | [原文](https://arxiv.org/abs/2607.12114) · [项目页](https://gaitspan2026.github.io/) |
 | [Fly-Inspired Recurrent Controller：飞虫启发循环网络的人形机器人行走分析](论文逐篇解读/P339.md) | 论文分析固定T_graph检查点的神经状态—身体闭环：82维身体与命令输入经投影进入3,609维循环核心，由135个电机神经元标记状态读出15个关节目标，在MuJoCo G1上以50 Hz运行。控制器完成63项地形、速度和初始偏航组合中的61项；重置循环状态后标称偏航成功从19/21降为0/21。 | [原文](https://arxiv.org/abs/2609.27001) |
 | [HuMBLE：人类动作驱动的具身行走行为学习](论文逐篇解读/P492.md) | 将全参考教师蒸馏为仅依赖本体状态和速度指令的学生，再以模仿与随机指令任务联合微调，实现自然步态和可操控Locomotion。 | [原文](https://arxiv.org/abs/2610.10489) |
+| [PDM：并行训练跟踪与任务策略，让在线动作成为模仿示范](论文逐篇解读/P632.md) | 并行训练动作跟踪与下游任务策略，以跟踪器在线产生的随机轨迹训练判别器，改善足式机器人对抗模仿。 | [原文](https://arxiv.org/abs/2611.37622) |
 | [State-Dependent AMP：基于状态相关对抗运动先验的统一行走、跑步与恢复](论文逐篇解读/P106.md) | 用状态门控选择走、跑和恢复运动先验，由同一PPO策略完成速度跟踪与人形真机控制。 | [原文](https://arxiv.org/abs/2605.18611) |
 | [DBHL：基于ZMP奖励的无外部感知窄地形全身运动](论文逐篇解读/P129.md) | 将ZMP与角动量约束写入PPO奖励，以本体历史控制人形窄路、障碍和负载行走。 | [原文](https://arxiv.org/abs/2502.17219) · [项目页](https://whole-body-loco.github.io/) |
 | [GMP：用生成式运动先验监督自然人形行走](论文逐篇解读/P136.md) | 由条件VAE生成未来动作参考并转为监督信号，训练可调速度的人形行走策略。 | [原文](https://arxiv.org/abs/2503.09015) · [项目页](https://sites.google.com/view/humanoid-gmp) |
@@ -62,7 +63,7 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**27** 篇论文／报告 · **18** 个项目
+**31** 篇论文／报告 · **18** 个项目
 
 #### 论文与技术报告
 
@@ -76,13 +77,17 @@
 | [Generate, Track, Improve：强化学习微调的感知多技能人形运动](论文逐篇解读/P215.md) | 以深度条件流匹配生成全身参考、CLF-RL跟踪器执行，并用结构化搜索与AWR微调生成器，改善未见地形通过和技能选择。 | [原文](https://arxiv.org/abs/2609.31577) · [项目页](https://zolkin1.github.io/generate-track-improve/) |
 | [Hiking in the Wild：面向真实复杂地形的可扩展感知跑酷](论文逐篇解读/P132.md) | 从深度检测地形边缘并约束足部落点，训练人形在台阶、空隙等复杂地形自主行走。 | [原文](https://arxiv.org/abs/2601.07718) · [代码](https://github.com/project-instinct/InstinctLab/blob/main/source/instinctlab/instinctlab/tasks/parkour/README.md) · [项目页](https://project-instinct.github.io/hiking-in-the-wild/) |
 | [ACP：基于接触规划的人形全身运动](论文逐篇解读/P514.md) | 通过机载感知预测身体与环境的未来接触，由接触条件控制器执行全身运动。 | [原文](https://arxiv.org/abs/2610.31608) |
+| [稀疏三维结构穿越：利用激光点云完成起跳、臂荡与落地](论文逐篇解读/P650.md) | 通过原始激光雷达点云和分阶段多教师蒸馏，让人形机器人感知细杆并连续完成跳起、臂荡和落地。 | [原文](https://arxiv.org/abs/2608.29769) · [项目页](https://nemantor.github.io/sparse-3d-traversal-website/) |
 | [Light-Loco-Parkour：多专家蒸馏与无标签切换的视觉全身跑酷](论文逐篇解读/P150.md) | 以多技能专家、DAgger蒸馏和奖励微调训练人形依据深度与速度切换跳跃攀爬动作。 | [原文](https://arxiv.org/abs/2608.02653) · [项目页](https://light-loco-parkour.github.io/) |
 | [NEXUS：让人体参考动作适应机器人所在的地形](论文逐篇解读/P362.md) | 生成地形适应参考训练特权教师，再把控制能力蒸馏到读取深度、本体历史与原始人体参考的学生；输出关节位置目标，在G1上执行楼梯、斜坡及全身遥操作。 | [原文](https://arxiv.org/abs/2609.39000) · [项目页](https://nexus-humanoid.github.io/) |
 | [PASSAGE：场景对齐动作生成驱动的人形障碍穿越](论文逐篇解读/P465.md) | 以场景对齐VR动捕训练三层高度图条件流匹配规划器，结合感知全身跟踪、RTC和冻结跟踪器下的规划RL，实现G1机载跨越、俯身与侧身穿越；仿真750回合无接触成功70.27%，50个实体布局完成50次、无接触45次。 | [原文](https://arxiv.org/abs/2609.18732) · [项目页](https://galaxygeneralrobotics.github.io/PASSAGE/) |
 | [Perceptive BFM：面向机器人中心地形的人体运动先验适配](论文逐篇解读/P038.md) | 离线生成地形一致参考并蒸馏学生策略，以局部高度扫描修正人形动作跟踪和地形行走。 | [原文](https://arxiv.org/abs/2606.08059) · [项目页](https://acodedog.github.io/perceptive-bfm/) |
 | [PHP：基于运动匹配与多教师蒸馏的感知人形跑酷](论文逐篇解读/P133.md) | 以运动匹配拼接人类跑酷技能并蒸馏跟踪专家，按深度和速度命令衔接障碍动作。 | [原文](https://arxiv.org/abs/2602.15827) · [项目页](https://php-parkour.github.io/) |
+| [Perceptive SONIC：在冻结动作先验上学习地形修正](论文逐篇解读/P622.md) | 冻结预训练全身动作先验，通过接触意图监督训练地形残差并蒸馏为深度观测策略以适应复杂地形。 | [原文](https://arxiv.org/abs/2611.35752) · [项目页](https://perceptive-sonic.github.io/) |
 | [RIPPLE：让人形机器人适应会回弹的支撑面](论文逐篇解读/P606.md) | 在可形变弹性地面上学习平衡和起跳，让控制器适应足端接触引起的空间耦合和回弹。 | [原文](https://arxiv.org/abs/2611.34569v1) · [项目页](https://fly-pigTH.github.io/wave_rider/) |
 | [SOLO：稳定长时全地形感知人形运动](论文逐篇解读/P238.md) | 以查询式地形重建保留落脚相关细节，并用带未来状态分歧信用分配的蒸馏奖励训练仅依赖深度与本体感知的长时运动策略。 | [原文](https://arxiv.org/abs/2608.26583) · [项目页](https://sunpihai-up.github.io/solo/) |
+| [SwingBot：用关键帧引导人形机器人连续换手臂荡](论文逐篇解读/P651.md) | 用逐渐退出的仿生关键帧引导探索，并从本体历史估计换手状态，使人形机器人学会连续横杆臂荡。 | [原文](https://arxiv.org/abs/2609.10283) · [项目页](https://ttbray.github.io/SwingBot/) |
+| [TGI：让世界模型借助已知地形训练足式运动](论文逐篇解读/P628.md) | 在已知仿真地形上查询可微几何，让世界模型只学习机器人对地形的动力学响应并训练感知足式运动策略。 | [原文](https://arxiv.org/abs/2611.41771) · [代码](https://github.com/leggedrobotics/terrain-grounded-imagination) |
 | [WM-LOCO：世界模型增强的受限落足地形运动](论文逐篇解读/P217.md) | 将RSSM循环世界模型与PPO联合训练，以历史状态、动作和深度预测形成供人形运动策略使用的记忆特征。 | [原文](https://arxiv.org/abs/2609.02542) · [项目页](https://m0puppet.github.io/wm-loco/) |
 | [X-Loco：基于协同策略蒸馏的视觉通用人形运动控制](论文逐篇解读/P128.md) | 分别训练移动、恢复和协调专家并按场景蒸馏，形成视觉速度条件的人形移动策略。 | [原文](https://arxiv.org/abs/2603.03733) · [项目页](https://x-loco-humanoid.github.io/) |
 | [DPL：以跨模态地形重建驱动深度感知人形运动](论文逐篇解读/P149.md) | 以深度合成、跨注意力地形重建和教师学生蒸馏，将深度输入映射为人形地形行走动作。 | [原文](https://arxiv.org/abs/2510.07152) |
@@ -167,7 +172,7 @@
 
 围绕抗扰稳定、失衡处理和保护性跌倒设计控制方法。
 
-**7** 篇论文／报告 · **4** 个项目
+**8** 篇论文／报告 · **4** 个项目
 
 #### 论文与技术报告
 
@@ -175,6 +180,7 @@
 | --- | --- | --- |
 | [DDC：支撑脚相对动态质心驱动的人形单腿平衡](论文逐篇解读/P335.md) | DDC 将质心位置与速度变换为支撑脚相对动态 CoM 观测，配合人体姿势控制奖励和 FastSAC 直接训练单腿平衡策略，并通过跨仿真评测选择部署检查点。 | [原文](https://arxiv.org/abs/2608.00500) · [项目页](https://estoil.github.io/DDC/) |
 | [ADP：以对抗动力学分布训练人形抗扰运动](论文逐篇解读/P148.md) | 以轨迹优化生成的动力学窗口训练对抗判别器并形成动力学先验，提升人形速度跟踪与推扰恢复能力。 | [原文](https://arxiv.org/abs/2607.03454) · [项目页](https://seokju-lee.github.io/adp/) |
+| [Safe-Stop：根据实时停止概率与风险切换人形机器人制动策略](论文逐篇解读/P646.md) | 依据机器人本体状态估计停止成功概率与到达规避风险，判断人形机器人能否站稳停止并切换阻尼后备。 | [原文](https://arxiv.org/abs/2609.02358) · [项目页](https://junfeng-long.github.io/safestop/) |
 | [Light REACT：让受扰与受损的人形机器人继续行动](论文逐篇解读/P425.md) | 执行器损失、关节锁定和膝部活动限制会改变动力学；需要依靠身体交互历史在恢复、直立移动和爬行间切换。 | [原文](https://www.lightorigins.com/blog/light-react) |
 | [LocoWM：世界模型引导的高精度运动残差适应](论文逐篇解读/P365.md) | 动作条件世界模型根据本体历史与基策略动作预测任务状态序列，残差适配器提前修正；Go2-W完成地形调平、加速补偿与抗推实机演示，G1搬盘验证仅在仿真。 | [原文](https://arxiv.org/abs/2609.39179) · [代码](https://github.com/zhaozijie2022/LocoWM) · [项目页](https://zhaozijie2022.github.io/locowm/) |
 | [PAC-MAN：感知约束下的人形全身安全躲避](论文逐篇解读/P336.md) | PAC-MAN 以分割掩码深度和本体状态驱动全身躲球策略，在训练期用逐连杆 CBF 安全奖励塑形，并以 AMP 人体躲避动作先验协调关节响应。 | [原文](https://arxiv.org/abs/2607.28623) · [代码](https://github.com/lzyang2000/perceptive_cbf_rl) · [项目页](https://lzyang2000.github.io/perceptive_cbf_rl/) |

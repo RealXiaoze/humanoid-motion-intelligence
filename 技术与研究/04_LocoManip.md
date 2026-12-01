@@ -6,7 +6,7 @@
 
 > 移动、平衡、接触与操作协同，汇总相关论文、方法与项目。
 
-当前收录 **88** 篇论文／技术报告、**62** 个项目。
+当前收录 **98** 篇论文／技术报告、**62** 个项目。
 
 ## 本页导航
 
@@ -32,14 +32,18 @@
 
 利用视觉、物体状态与场景信息控制机器人交互。
 
-**21** 篇论文／报告 · **11** 个项目
+**26** 篇论文／报告 · **11** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
+| [FOCUS：让灵巧手在杂物堆中跟住指定物体](论文逐篇解读/P634.md) | 针对同类杂物中目标实例难以稳定定位的问题，以掩膜引导动作注意力并蒸馏到部署分支，结合进度预测实现连续抓取。 | [原文](https://arxiv.org/abs/2611.35840) · [项目页](https://tract-lab.github.io/FOCUS-web/) |
+| [ATLAS：用人类视频和现场纠偏组织全身操作](论文逐篇解读/P624.md) | 把人类视频恢复为机器人全身参考并对齐现场物体，再用机器人自主尝试学习末端纠偏和改进场景判断。 | [原文](https://arxiv.org/abs/2611.39194) · [项目页](https://atlas-humanoid.github.io/) |
 | [Body Schema Policy：用身体结构连接视觉与全身动作](论文逐篇解读/P568.md) | 利用运动学树组织身体查询视觉与动作去噪以学习高效移动操作。 | [原文](https://arxiv.org/abs/2611.22713v1) |
+| [接触引导探索：让四足机械臂学会推移物体](论文逐篇解读/P648.md) | 用物体网格生成候选接触点并引导强化学习探索，再降低引导权重，学习四足机械臂对物体的非抓取搬运。 | [原文](https://arxiv.org/abs/2608.28140) · [项目页](https://tolomeis.github.io/contact-guided-exp/) |
 | [Dexterity-BEV：以鸟瞰空间对齐三维世界与操作动作](论文逐篇解读/P405.md) | 以多视角点云/顶点谱融合成共同BEV工作区，将机器人状态与SE(3)末端动作也映射到该坐标系，再由VLM条件下的flow-matching动作专家输出动作块；在LIBERO、RoboTwin 2.0和AgileX、DexForce W1、A1实机上测试。作者项目页是代码与资源入口，本登记不将其误标为DexForce公司GitHub。 | [原文](https://arxiv.org/abs/2606.02274) · [项目页](https://hnuzhy.github.io/projects/Dex-BEV) |
+| [DreamMimic：用预测表征蒸馏视觉全身操作策略](论文逐篇解读/P645.md) | 通过有特权状态的教师和动作条件世界模型，将全身交互动作蒸馏给使用视觉、本体感知和目标条件的学生。 | [原文](https://arxiv.org/abs/2608.22278) · [代码](https://github.com/DreamMimic/DreamMimic) · [项目页](https://dreammimic.github.io/) |
 | [EgoHumanoid：基于机器人无关第一视角示范的野外移动操作](论文逐篇解读/P047.md) | 将第一视角示范重投影并转为末端增量和移动原语，再以少量真机数据锚定移动操作策略。 | [原文](https://arxiv.org/abs/2602.10106) · [代码](https://github.com/OpenDriveLab/EgoHumanoid) · [项目页](https://opendrivelab.com/EgoHumanoid) |
 | [ForeTime-VLA：把未来动作线索蒸馏进因果抓取策略](论文逐篇解读/P200.md) | 从世界动作模型蒸馏因果未来潜变量与阶段信息，改善传送带抓取和接触时序控制。 | [原文](https://arxiv.org/abs/2608.20735) |
 | [HAIC：基于动力学感知世界模型的敏捷人形物体交互控制](论文逐篇解读/P049.md) | 用对象中心世界模型递推物体位姿、速度和占据状态，并将预测作为策略输入执行物体交互。 | [原文](https://arxiv.org/abs/2602.11758) · [代码](https://github.com/ldt29/HAIC) · [项目页](https://haic-humanoid.github.io/) |
@@ -54,6 +58,7 @@
 | [SceneBot：接触提示的场景交互人形全身跟踪](论文逐篇解读/P094.md) | 从动作恢复场景并生成接触标签，以接触提示条件化人形跟踪器，区分支撑地面与交互对象。 | [原文](https://arxiv.org/abs/2606.27581) · [项目页](https://ericcsr.github.io/scenebot/) |
 | [SMASH：机载视觉与可扩展全身动作的人形乒乓球控制](论文逐篇解读/P474.md) | Motion-VAE扩展G1可执行击球动作，双机载相机与自适应滤波估计来球和机器人状态；机载感知真球测试20次回球12次。 | [原文](https://arxiv.org/abs/2604.01158) · [项目页](https://mmlab.hk/Smash/) |
 | [TouchGuide：用触觉引导推理时的接触操作](论文逐篇解读/P421.md) | 视觉运动策略先根据视觉观测生成粗略候选动作；任务专属接触物理模型融合视觉、触觉与候选动作，在扩散去噪或流匹配采样后期提供可行性梯度，引导动作贴合当前接触状态，无需重训基础策略。 | [原文](https://arxiv.org/abs/2601.20239) · [项目页](https://martelzhang.github.io/touchguide) |
+| [VIRGO：用一个视觉策略跟随多种全身交互动作](论文逐篇解读/P618.md) | 将人类接触动作重定向为机器人参考，在仿真中训练分组专家并蒸馏为视觉闭环全身交互策略。 | [原文](https://arxiv.org/abs/2611.35328) · [项目页](https://virgo-humanoid.github.io/) |
 | [DexGraspVLA：面向泛化灵巧抓取的视觉语言动作框架](论文逐篇解读/P416.md) | 高层视觉语言规划器把开放式指令转为目标物体与框选区域，SAM/Cutie 生成并跟踪掩码，冻结 DINOv2 表征和 diffusion action chunk 策略执行灵巧抓取；以 2,094 条示范训练，并在新物体、背景、照明及长程操作上实测。 | [原文](https://arxiv.org/abs/2502.20900) · [代码](https://github.com/Psi-Robot/DexGraspVLA) · [项目页](https://dexgraspvla.github.io/) |
 | [DoorMan：面向人形像素到动作策略Sim2Real迁移的开门系统](论文逐篇解读/P092.md) | 以阶段重置训练特权开门教师，再经DAgger和GRPO优化RGB学生的像素到动作Sim2Real控制。 | [原文](https://arxiv.org/abs/2512.01061) · [代码](https://github.com/NVlabs/GR00T-VisualSim2Real) · [项目页](https://doorman-humanoid.github.io/) |
 | [SpikePingpong：用快慢视觉校正高速击球](论文逐篇解读/P480.md) | 将RGB-D物理弹道预测与脉冲相机接触标签监督的快慢校正结合，并以约2,000条示范训练关节修正策略；在ABB机械臂上评估30厘米、20厘米容差内的目标落点与连续回击。 | [原文](https://arxiv.org/abs/2506.06690) · [代码](https://github.com/PKUHaoWang/SpikePingpong) |
@@ -82,7 +87,7 @@
 
 协调外力、柔顺控制、接触切换与负载变化。
 
-**23** 篇论文／报告 · **19** 个项目
+**24** 篇论文／报告 · **19** 个项目
 
 #### 论文与技术报告
 
@@ -95,6 +100,7 @@
 | [HTD：从解耦身体控制、触觉示范到接触感知策略](论文逐篇解读/P180.md) | 以分离下肢控制维持基座，并用训练期力与触觉潜变量预测改进人形接触操作策略。 | [原文](https://arxiv.org/abs/2604.13015) · [代码](https://github.com/chrisyrniu/humanoid-touch-dream) · [项目页](https://humanoid-touch-dream.github.io/) |
 | [Play2Perfect：灵巧手预训练与精密装配微调](论文逐篇解读/P531.md) | 用多物体、多目标的强化学习预训练灵巧手，再针对插接微调。 | [原文](https://arxiv.org/abs/2606.26428) |
 | [SplitAdapter：基于因子化适配的负载感知人形移动操作](论文逐篇解读/P110.md) | 分别编码物体负载与本体动力学，再调制冻结策略层，适配人形搬运和Sim2Real任务。 | [原文](https://arxiv.org/abs/2606.03297) · [项目页](https://splitadapter.github.io/) |
+| [STAR：让灵巧手策略用好稀疏触觉](论文逐篇解读/P647.md) | 利用视触联合预训练、接触区域筛选与未来触觉预测，将稀疏触觉融入双臂灵巧手的视觉语言动作策略。 | [原文](https://arxiv.org/abs/2609.12549) · [项目页](https://stardex-web.github.io/Star/) |
 | [SteadyTray：以残差强化学习稳定人形托盘运输](论文逐篇解读/P377.md) | 冻结步态基座训练残差以稳定托盘负载，再蒸馏编码器接入相机物体位姿；G1仿真评估变速、推机器人与推物体，真机展示多类负载运输和扰动恢复。 | [原文](https://arxiv.org/abs/2603.10306) · [代码](https://github.com/AllenHuangGit/steadytray) · [项目页](https://steadytray.github.io/) |
 | [TipDex-VTLA：用视觉可靠度与触觉预测修正灵巧手动作](论文逐篇解读/P591.md) | 在光照变化和接触偏离预测时结合视觉可靠度与触觉核验修正未执行动作。 | [原文](https://arxiv.org/abs/2611.25683v2) · [代码](https://github.com/tiplab/TipDex-VTLA) · [项目页](https://tiplab.github.io/TipDex-VTLA/) |
 | [Uni-VLaT：让全身触觉参与人形动作决策](论文逐篇解读/P572.md) | 融合分布式全身触觉并预测未来多模态表征，适配预训练 VLA，为 SONIC 跟踪器提供接触感知动作。 | [原文](https://arxiv.org/abs/2609.35450v2) · [项目页](https://ggkiller-air.github.io/Uni-VLaT/) |
@@ -142,7 +148,7 @@
 
 联合移动、平衡、上肢与手部完成操作任务。
 
-**44** 篇论文／报告 · **32** 个项目
+**48** 篇论文／报告 · **32** 个项目
 
 #### 论文与技术报告
 
@@ -166,6 +172,7 @@
 | [Kimodo-Policy：利用动作生成先验实现闭环人形移动操作](论文逐篇解读/P559.md) | 将运动生成模型的运动学先验接入视觉语言动作策略，以全身运动参考组织移动操作。 | [原文](https://arxiv.org/abs/2611.11554v1) · [代码](https://github.com/kimodo-policy/kimodo-policy) · [项目页](https://kimodo-policy.github.io/) |
 | [KINO：用关键帧连接视觉语言规划与人形全身控制](论文逐篇解读/P224.md) | 以稀疏语义关键帧连接VLM分阶段规划与PPO全身策略，通过场景重定向和显著性采样完成G1抓取搬运。 | [原文](https://arxiv.org/abs/2609.18869) |
 | [LingBot-Touch：让不同触觉传感器给策略提供统一输入](论文逐篇解读/P516.md) | 统一压阻、磁性与视觉触觉表征，并将编码后的触觉 token 接入操作策略。 | [原文](https://arxiv.org/abs/2611.12806) · [项目页](https://technology.robbyant.com/lingbot-touch) |
+| [SMPC 示范与稀疏强化学习：训练移动操作策略](论文逐篇解读/P649.md) | 先用仿真采样式模型预测控制批量产生示范，再混合专家数据训练稀疏奖励策略，驱动四足或人形机器人移动操作。 | [原文](https://arxiv.org/abs/2608.12063) · [项目页](https://pages.rai-inst.com/smpc2rl/) |
 | [阶段条件策略优化：让一个策略依次完成移动操作各阶段](论文逐篇解读/P540.md) | 用阶段条件价值函数、阶段奖励和重置课程训练多阶段移动操作策略。 | [原文](https://arxiv.org/abs/2610.36270) |
 | [MobileWAM：用训练期未来信念支持移动操作](论文逐篇解读/P203.md) | 用前瞻链和移动专家建模底盘视角变化与手臂动作，执行全身移动操作长程任务。 | [原文](https://arxiv.org/abs/2608.04657) |
 | [MotionDisco：通过接触计划搜索发现人形全身技能](论文逐篇解读/P329.md) | MotionDisco 以LLM进化搜索生成离散接触计划，通过分层运动学检查与动力学轨迹优化闭环修正，发现长时程人形全身移动操作技能并训练跟踪策略部署。 | [原文](https://arxiv.org/abs/2606.06139) |
@@ -175,6 +182,9 @@
 | [PingpongDuo：把双人让位与击球串成连续乒乓球双打](论文逐篇解读/P505.md) | 团队规划联合选择站位并筛选碰撞风险，步法与击球交替执行，手臂残差修正回球；两台G1实机连续严格交替击球超过10次。 | [原文](https://arxiv.org/abs/2610.20579) · [项目页](https://www.archon.tech/research/PingpongDuo) |
 | [Praxis：从第一视角示范迁移人形机器人的全身灵巧操作](论文逐篇解读/P338.md) | Praxis将移动操作分成视觉语言导航、闭环全身姿态校准和基于一次 egocentric RGB-D 示范的灵巧操作。人体腕部关键帧经机器人坐标变换、物体相对位姿重定位和手指关节映射后执行；在线物体跟踪、五指触觉与视觉结果验证支持跨位姿、跨物体和受扰恢复。五项实机任务平均成功率76.97%。 | [原文](https://arxiv.org/abs/2609.30735) · [项目页](https://edem-ai.github.io/Praxis/) |
 | [ResGAC：全身运动中的精确SE(3)末端控制](论文逐篇解读/P489.md) | 以几何SE(3)末端反馈产生名义手臂目标，再用共享关节位置接口上的残差强化学习协调手臂、步态和平衡。 | [原文](https://arxiv.org/abs/2610.09479) · [项目页](https://resgac.github.io/ResGAC-website/) |
+| [IMPEL：用身体参与度与手部接触引导全身动作生成](论文逐篇解读/P631.md) | 从遥操作示范恢复各身体部位的目标参与度和手部接触，预测其时序表示以引导人形机器人全身动作生成。 | [原文](https://arxiv.org/abs/2611.37025) · [项目页](https://impel-humanoid.github.io/) |
+| [RAPID：从黑盒教师到可纠错的轻量全身策略](论文逐篇解读/P625.md) | 从黑盒教师动作蒸馏任务专用轻量学生，再结合教师接管和人类真机纠正进行动作片段强化学习。 | [原文](https://arxiv.org/abs/2611.41658) · [项目页](https://song-kun.github.io/RAPID/) |
+| [Stay Seated：让人形机器人坐在无动力脚轮椅上移动](论文逐篇解读/P654.md) | 通过坐姿接触建模和速度跟踪强化学习，让人形机器人坐在无驱动脚轮椅上用双脚推动身体和椅子移动。 | [原文](https://arxiv.org/abs/2608.28090) · [代码](https://github.com/kan5r/stay-seated) · [项目页](https://kan5r.github.io/stay-seated/) |
 | [STRIDER：以精确落脚和多步态协同实现人形移动操作](论文逐篇解读/P225.md) | 融合AMP行走、地形感知迈步和笛卡尔上肢专家，并以LD-PPO蒸馏潜在协调表示实现单策略多步态移动操作。 | [原文](https://arxiv.org/abs/2609.23483) |
 | [WEAVE：从人—物交互示范学习全身灵巧移动操作](论文逐篇解读/P223.md) | 从人—物动作重定向与接触优化生成机器人参考，再以几何和接触感知策略联合控制人形身体、灵巧手与物体。 | [原文](https://arxiv.org/abs/2609.16683) · [代码](https://github.com/xiaohu-art/Weave) · [项目页](https://xiaohu-art.github.io/Weave/) |
 | [Workhorse：用机器人无关的人体示范学习全身移动操作](论文逐篇解读/P491.md) | 以人体五链动作直接训练视觉动作块规划器和全身强化学习跟踪器，并用漂移增强适配闭环误差。 | [原文](https://arxiv.org/abs/2610.09117) · [项目页](https://hybridrobotics.github.io/workhorse/) |

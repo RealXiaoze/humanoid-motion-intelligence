@@ -52,7 +52,7 @@
 
 ## 其他环境与工具
 
-- [RoboKit](https://github.com/OpenRoboKit/RoboKit)：GPU 并行机器人优化工具，用于逆运动学、运动规划、动作重定向和抓取求解。
+- [RoboKit](https://github.com/OpenRoboKit/RoboKit)：GPU 并行机器人优化工具，用于逆运动学、运动规划、动作重定向和抓取求解。[论文解读：并行求解与策略蒸馏](../技术与研究/论文逐篇解读/P660.md)
 - [RoboDojo](https://robodojo-benchmark.com/)：通用操作策略的仿真与真机评测入口；看榜单时按赛道、任务和评估协议对照。
 
 | 项目 | 主要用途 | 技术栈或相关入口 |
