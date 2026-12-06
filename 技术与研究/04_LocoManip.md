@@ -6,7 +6,7 @@
 
 > 移动、平衡、接触与操作协同，汇总相关论文、方法与项目。
 
-当前收录 **98** 篇论文／技术报告、**62** 个项目。
+当前收录 **99** 篇论文／技术报告、**62** 个项目。
 
 ## 本页导航
 
@@ -148,7 +148,7 @@
 
 联合移动、平衡、上肢与手部完成操作任务。
 
-**48** 篇论文／报告 · **32** 个项目
+**49** 篇论文／报告 · **32** 个项目
 
 #### 论文与技术报告
 
@@ -159,6 +159,7 @@
 | [ATHLETE：轨迹引导动作匹配与反应式人形网球策略](论文逐篇解读/P475.md) | TGMM把LAFAN1步态与公开视频恢复的正反手动作拼成可执行参考，再用时限自适应教师、DAgger学生和PPO训练反应式G1策略。 | [原文](https://arxiv.org/abs/2610.13572) · [代码](https://anonymous.4open.science/r/athlete-humanoid-tennis) · [项目页](https://hazintihoa.github.io/athlete.github.io/) |
 | [CEER：面向分层人形移动操作的柔顺末端与根部统一控制接口](论文逐篇解读/P095.md) | 以末端位姿、基座速度和根状态构成低维接口，由柔顺全身策略执行接触操作与移动任务。 | [原文](https://arxiv.org/abs/2605.19981) · [代码](https://github.com/stevenryanrobot/ceer_deploy) · [项目页](https://robotproject8.github.io/ceer_page/) |
 | [CHAMP：从身体与手部运动预训练到人形移动操作](论文逐篇解读/P601.md) | 联合学习身体与手部运动先验，通过控制器回放训练动作专家，协调走位和操作。 | [原文](https://arxiv.org/abs/2611.30449v1) · [项目页](https://han-li-jun.github.io/CHAMP/index.html) |
+| [ContactMimic：让全身跟踪器按指令建立或避开接触](论文逐篇解读/P661.md) | 用配对轨迹扩增和接触奖励训练全身跟踪器，给定同一参考动作时可按部位接触指令建立或避开接触，覆盖 10 种仿真动作和 5 种 G1 实机动作。 | [原文](https://arxiv.org/abs/2607.08742) · [代码](https://github.com/lixinyao11/ContactMimic) · [项目页](https://lixinyao11.github.io/contactmimic-page/) |
 | [CoorDex：用身体与手部先验降低连续灵巧移动操作难度](论文逐篇解读/P139.md) | 分别蒸馏身体和灵巧手动作先验，再在潜在动作空间学习协同残差以完成连续移动抓取。 | [原文](https://arxiv.org/abs/2606.23680) · [代码](https://github.com/Skevinci/coordex) · [项目页](https://skevinci.github.io/coordex/) |
 | [DECOWAM：用未来蒸馏与动作解耦适配腿式移动操作](论文逐篇解读/P199.md) | 以未来瓶颈和底盘－手臂因子分解区分相机自运动与机械臂动作，面向腿式移动操作。 | [原文](https://arxiv.org/abs/2608.20114) |
 | [DexRoam：从第一视角全身示范学习移动双臂灵巧操作](论文逐篇解读/P546.md) | 将第一视角全身示范整理成走路、伸手和双手操作协调的训练数据，训练移动双臂灵巧操作策略。 | [原文](https://arxiv.org/abs/2609.35761) · [代码](https://github.com/zhourui9813/DexRoam) · [项目页](https://dexroam.github.io/) |

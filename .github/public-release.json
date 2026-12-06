@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "build_public_release.py",
-  "content_file_count": 907,
+  "content_file_count": 909,
   "operational_file_count": 6,
   "files": [
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": ".github/scripts/validate_public_tree.py",
-      "size": 27417,
-      "sha256": "16147671b083080c4936943d46d8114d4488601880be8d32e1982dc74c135c7d"
+      "size": 27443,
+      "sha256": "4142a7b616407584a9f06ffae24fddd8fb52e96a011caa20c6fba4a128c3a923"
     },
     {
       "path": ".github/workflows/public-release-check.yml",
@@ -56,13 +56,13 @@
     },
     {
       "path": "README.md",
-      "size": 36033,
-      "sha256": "c6e162633967e20905d4e1062ad279ebc1c828b3cfebfdca2b2d32aded156033"
+      "size": 36101,
+      "sha256": "bbc534d9f87fc53d580078449df55806231c2539a5d47e6eba5972efc6605ecd"
     },
     {
       "path": "全部资料目录.md",
-      "size": 91947,
-      "sha256": "ef71e7628d4139c5a3994c59f4979ef32956b2c55d37bc9806dadf396175570f"
+      "size": 92129,
+      "sha256": "b76c9d59c165e899b10b6b5fc342d887517b348a0cdfbf58d3219bcfa9eaafa5"
     },
     {
       "path": "公司与产品主表.md",
@@ -76,8 +76,8 @@
     },
     {
       "path": "强化学习开发者必备开源资料/README.md",
-      "size": 8930,
-      "sha256": "1e0e64ac53ed52ef4e3071794425e5f41f67541951ec8c1b824519b2700d9d9f"
+      "size": 9079,
+      "sha256": "62c002e30b4f7d892f1f7316d2fae87fe7350c319be151afc1abf118557725a2"
     },
     {
       "path": "强化学习开发者必备开源资料/书籍与课程.md",
@@ -101,8 +101,8 @@
     },
     {
       "path": "技术与研究/04_LocoManip.md",
-      "size": 53524,
-      "sha256": "b92b43f40ce732fd10a1edf9630c027e4fcb94c0601338780e830f541ea76ae9"
+      "size": 53978,
+      "sha256": "91a7a1e895249cb014ee28b7504b140c4e82563ae07e98ea1a43d9bfe933c02a"
     },
     {
       "path": "技术与研究/05_世界模型VLA与Agent.md",
@@ -111,8 +111,8 @@
     },
     {
       "path": "技术与研究/06_工程与实机部署.md",
-      "size": 111521,
-      "sha256": "d484466e27260b5c79da48cc077edf18bcadc645b5369eb622e87afbb8886879"
+      "size": 115539,
+      "sha256": "5af1343c7e04d3f403be02dd61d0bc12f8242a5e8ec3c9e2ad027b7dfaa7b2ad"
     },
     {
       "path": "技术与研究/README.md",
@@ -151,8 +151,8 @@
     },
     {
       "path": "技术与研究/研究方向_物体交互与全身操作.md",
-      "size": 69005,
-      "sha256": "629e159df694b98c27429681fb0cd0cd4a822d4ec29b101ac8029102030aa396"
+      "size": 69813,
+      "sha256": "6a8f5dd429f1814d2ac5be419a483695c1bccc1e9e4093eef4a08097ab38f944"
     },
     {
       "path": "技术与研究/研究方向_运动控制与全身行为.md",
@@ -3450,9 +3450,19 @@
       "sha256": "c8c4887128b520180e3269046d3fadb8e99d00dbd3259b26eb09749166a9e930"
     },
     {
+      "path": "技术与研究/论文逐篇解读/P661.md",
+      "size": 3159,
+      "sha256": "da5abde9703ec515c4f6982fc73e609a20cba50cdaab48181c05502af0f91cc7"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P662.md",
+      "size": 3113,
+      "sha256": "f9885c17b6359437b8b9390c623384baa3246ce126aa9c898522703adaca76a7"
+    },
+    {
       "path": "技术与研究/论文逐篇解读/README.md",
-      "size": 161745,
-      "sha256": "71d94414b0d327b86f41341e6b351447757b3c21efd33a61ee6f3d4263aedede"
+      "size": 162286,
+      "sha256": "9566c9e55ce5df7a1051aee4e274ae729e98c5e1a9ff41de32c65b736e5e8d2f"
     },
     {
       "path": "技术与研究/论文逐篇解读/论文原图/P001_figure.png",
