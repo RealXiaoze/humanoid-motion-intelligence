@@ -27,9 +27,38 @@ body:
     validations:
       required: false
   - type: textarea
+    id: revision
+    attributes:
+      label: 代码提交与权重版本
+      description: 实际运行过时请分别填写代码提交SHA、分支或标签，以及预训练权重名称、版本或校验值和官方来源；从头训练请注明未使用预训练权重。仅推荐可留空。
+    validations:
+      required: false
+  - type: textarea
+    id: task_config
+    attributes:
+      label: 任务配置与评测设置
+      description: 请给出任务名称、本体、配置文件或关键参数、运行命令、随机种子、数据划分及重复次数；实际设置与原文不同之处请单列。仅推荐可留空。
+    validations:
+      required: false
+  - type: dropdown
+    id: reproduction_stage
+    attributes:
+      label: 实际完成阶段
+      description: 请选择本次能够用日志或记录支持的阶段，不把作者展示等同于本人复现。
+      options:
+        - 仅推荐，未实际运行
+        - 使用已发布权重跑通演示
+        - 仿真定量评测，未重新训练
+        - 按原设置从头重训
+        - 基于已有权重适配或后训练
+        - 实机部署演示，未做定量评测
+        - 实机定量复现
+    validations:
+      required: true
+  - type: textarea
     id: result
     attributes:
       label: 实验结果
-      description: 如有实际运行经历，可附日志、配置、视频和遇到的问题。
+      description: 请给出实测指标、成功次数与总次数、失败情况和日志或视频，并区分本人运行、作者声明与第三方报告；机构自述不标为独立复现。仅推荐可留空。
     validations:
       required: false

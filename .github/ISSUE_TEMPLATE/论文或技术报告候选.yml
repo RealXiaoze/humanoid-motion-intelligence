@@ -4,7 +4,7 @@ title: "[论文候选] "
 body:
   - type: markdown
     attributes:
-      value: 请提供原始来源和它相对现有条目的新增价值。Issue只作为候选入口，内容会在核验后决定是否入库。
+      value: 请提供原始来源和它相对现有条目的新增价值。改名、扩展版本或补发代码优先更新原条目，请先填写已有解读与首次公开版本信息。Issue只作为候选入口，内容会在核验后决定是否入库。
   - type: input
     id: title
     attributes:
@@ -18,6 +18,21 @@ body:
       label: 官方来源
       description: 优先填写论文原文、作者项目页或机构官方技术页
       placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: existing_entry
+    attributes:
+      label: 已有解读链接与关联条目
+      description: 请提供库内已有解读的页面链接或维护源相对路径；已知Pxxx可补充。没有找到对应条目时填写“未发现”，不要只按简称判断是否重复。
+    validations:
+      required: true
+  - type: input
+    id: first_public_version
+    attributes:
+      label: 首次公开版本编号与日期
+      description: 如arXiv编号、v1及首发日期；无arXiv编号时给出首版官方链接、报告版本与发布日期。未披露的信息请注明，不用最新修订日期代替首发日期。
+      placeholder: arXiv编号v1；首次公开日期YYYY-MM-DD
     validations:
       required: true
   - type: textarea

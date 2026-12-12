@@ -16,15 +16,36 @@ body:
       placeholder: https://...
     validations:
       required: true
+  - type: input
+    id: accessed_at
+    attributes:
+      label: 访问时间与时区
+      description: 请记录最近一次访问的日期、时间及时区；多次检查的时间可在核验过程中补充。
+    validations:
+      required: true
+  - type: dropdown
+    id: access_result
+    attributes:
+      label: 实际访问结果
+      options:
+        - HTTP 404或410
+        - 登录或权限限制（含401、403）
+        - 超时、连接拒绝或DNS异常
+        - 页面可打开，但官方已注明迁移或状态变化
+        - 其他访问结果（请补充原始信息）
+    validations:
+      required: true
   - type: dropdown
     id: change
     attributes:
       label: 变化类型
+      description: 业务状态尚未确认时请选择“仅访问异常”，不要由一次网络错误推断项目撤下或岗位关闭。
       options:
         - 确认404或410
         - 项目或页面迁移
         - 招聘岗位关闭
         - 投递方式或内推码变化
+        - 仅访问异常，尚不能确认业务状态
         - 其他状态变化
     validations:
       required: true
@@ -39,6 +60,6 @@ body:
     id: evidence
     attributes:
       label: 核验过程
-      description: 说明访问结果、日期和判断依据；单次超时或403不等同于失效。
+      description: 请说明重试结果、响应状态或错误原文，以及官方公告等判断依据；区分明确失效、登录限制与网络异常，单次超时或403不等同于项目撤下。
     validations:
       required: true

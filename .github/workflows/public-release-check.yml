@@ -25,5 +25,5 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate public release
+      - name: Validate manifest, links, anchors, paper identities and route coverage
         run: python3 .github/scripts/validate_public_tree.py

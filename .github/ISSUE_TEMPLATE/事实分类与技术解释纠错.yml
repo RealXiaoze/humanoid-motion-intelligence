@@ -5,15 +5,22 @@ body:
   - type: input
     id: location
     attributes:
-      label: 页面与稳定ID
-      description: 请提供页面路径、Pxxx/Rxxx编号和具体段落。
+      label: 问题页面链接
+      description: 请提供具体页面链接或维护源相对路径，并标明段落或小节；无需查找内部项目编号。
     validations:
       required: true
+  - type: input
+    id: record_id
+    attributes:
+      label: 已有论文编号或其他标识（选填）
+      description: 已知Pxxx论文编号时可补充，不知道可留空。
+    validations:
+      required: false
   - type: textarea
     id: current
     attributes:
       label: 当前内容及问题
-      description: 说明哪里错误、过度推断、分类不当或无法由证据支持。
+      description: 请逐字引用需要纠正的原句，再说明事实、推断、分类或机制解释中的具体问题。
     validations:
       required: true
   - type: textarea
@@ -28,5 +35,12 @@ body:
       label: 可核验来源
       description: 优先提供论文原文、官方代码、官方项目页或公司公告。
       placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: source_location
+    attributes:
+      label: 原始证据的具体位置
+      description: 请给出论文版本、章节、页码、图表号，或官方页面小节与对应原句；来源没有编号时说明可定位的段落。
     validations:
       required: true

@@ -25,7 +25,7 @@
 | <a id="d008"></a>[Human3.6M](http://vision.imar.ro/human3.6m/description.php) | 室内人体视频与三维姿态 | 人体 | 训练姿态估计，为动作重定向提供人体表示 |
 | <a id="d009"></a>[LaFAN1](https://github.com/ubisoft/ubisoft-laforge-animation-dataset) | 运动捕捉序列与动作过渡片段 | 人体 | 研究动作补间、动作生成与跟踪参考 |
 | <a id="d023"></a>[OMOMO](https://github.com/lijiaman/omomo_release) | 人体与物体动作、物体三维几何 | 人体／物体 | 学习人-物交互动作，研究重定向与移动操作 |
-| <a id="d049"></a>[HiPHI](https://huggingface.co/datasets/noitomrobotics/HiPHI) | 光学动捕人体BVH动作，交互子集含同步物体轨迹与OBJ网格 | 132名表演者；人体与40种交互物体 | 支持人形动作跟踪、重定向、全身控制与人体-物体交互建模。 |
+| <a id="d049"></a>[HiPHI](https://huggingface.co/datasets/noitomrobotics/HiPHI) · [解读](../技术与研究/论文逐篇解读/P404.md) | 光学动捕人体BVH动作，交互子集含同步物体轨迹与OBJ网格 | 132名表演者；人体与40种交互物体 | 支持人形动作跟踪、重定向、全身控制与人体-物体交互建模。 |
 | <a id="d056"></a>[MotionDecode](https://huggingface.co/datasets/CMRobot/MotionDecode) | 青瞳视觉与 EnDecodeX 的人体动捕资源，包含骨架、手指运动与物体位姿等；数据仓库另列 G1 重定向 CSV。 | 人体光学动捕；Unitree G1 重定向轨迹 | 用于动作重定向、全身动作跟踪和模仿学习。[项目页](https://chingmudata.github.io/MotionDecode/)介绍多模态数据；[轨迹目录](https://huggingface.co/datasets/CMRobot/MotionDecode/tree/main/samples)列出 G1 CSV；原始多模态资源的获取以[青瞳视觉说明](https://www.chingmu.com/company-news/newsdetail_100023.shtml)及数据卡为准。 |
 
 <details>
@@ -122,15 +122,15 @@
 | --- | --- | --- | --- |
 | <a id="d007"></a>[Ego-Exo4D](https://ego-exo4d-data.org/) | 第一／第三视角视频、姿态与音频 | 人体 | 学习第一视角技能表征，研究视频模仿 |
 | <a id="d035"></a>[RealOmni-Open](https://cn.genrobot.com/data/open-dataset) | 双手操作影像、末端位姿与夹爪状态 | 人体＋GenDAS采集器 | 预训练操作表征，经本体映射构建机器人示范 |
-| <a id="d036"></a>[Open-AoE-2000H](https://github.com/ant-research/Open-AoE) | 手机视频、手部与相机轨迹、动作标注 | 人体＋手机 | 研究人类操作预训练、跨本体重定向与VLA/WAM |
-| <a id="d038"></a>[World In Your Hands](https://wiyh.tars-ai.com/) | 多视角、手部动作及部分触觉与语义 | 人体／灵巧操作 | 研究跨本体操作预训练、重定向与世界建模 |
+| <a id="d036"></a>[Open-AoE-2000H](https://github.com/ant-research/Open-AoE) · [解读](../技术与研究/论文逐篇解读/P183.md) | 手机视频、手部与相机轨迹、动作标注 | 人体＋手机 | 研究人类操作预训练、跨本体重定向与VLA/WAM |
+| <a id="d038"></a>[World In Your Hands](https://wiyh.tars-ai.com/) · [解读](../技术与研究/论文逐篇解读/P190.md) | 多视角、手部动作及部分触觉与语义 | 人体／灵巧操作 | 研究跨本体操作预训练、重定向与世界建模 |
 | <a id="d039"></a>[KAI Ego Data Minibatch](https://huggingface.co/datasets/Kinetix-AI/kai-data-minibatch) | 第一视角视频、相机参数与跟踪标注 | 人体 | 评估第一视角手物交互数据与机器人学习管线 |
-| <a id="d041"></a>[EgoHTR](https://huggingface.co/datasets/leggedrobotics/egohtr) | 复杂地形中的场景对齐4D人体运动序列，包含SMPL-X人体模型、第一视角视频与SLAM轨迹、原始IMU、三维场景网格和点云；部分片段还提供第二视角、固定相机和动捕真值。 | 8名人类被试；下游示范与控制验证包含Unitree G1 | 评测第一视角人体姿态与人体-场景4D重建；为复杂地形人体动作分析、参考动作重定向和基于场景几何的人形感知Locomotion训练提供数据。论文以重定向后的参考动作训练G1专家策略，并测试接触奖励与参考位置误差的影响。 |
+| <a id="d041"></a>[EgoHTR](https://huggingface.co/datasets/leggedrobotics/egohtr) · [解读](../技术与研究/论文逐篇解读/P230.md) | 复杂地形中的场景对齐4D人体运动序列，包含SMPL-X人体模型、第一视角视频与SLAM轨迹、原始IMU、三维场景网格和点云；部分片段还提供第二视角、固定相机和动捕真值。 | 8名人类被试；下游示范与控制验证包含Unitree G1 | 评测第一视角人体姿态与人体-场景4D重建；为复杂地形人体动作分析、参考动作重定向和基于场景几何的人形感知Locomotion训练提供数据。论文以重定向后的参考动作训练G1专家策略，并测试接触奖励与参考位置误差的影响。 |
 | <a id="d051"></a>[OmniEgo](https://huggingface.co/datasets/Delta-Intelligence/OmniEgo) | 第一视角多目视频、24关节骨架、头显姿态与运动状态及动作片段标注 | 人体＋Delta D1头戴式采集设备 | 为人形机器人动作理解、模仿学习与人体动作重定向提供同步全身示范。 |
-| <a id="d053"></a>[TacClaw-Infinity](https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity) | 手持夹爪视觉、指尖触觉、末端轨迹，以及接触阶段、子任务和物体空间标注 | 人工单手/双手示范；三类异构机器人验证 | 训练接触感知VLA、研究跨本体操作与结构化接触监督。详见[论文解读](../技术与研究/论文逐篇解读/P499.md)。 |
-| <a id="d054"></a>[TouchScale](https://touch-scale.github.io/) | 同步第一视角RGB-D、双腕RGB、双手密集压力、任务语言与物体模型 | 人体双手；统一穿戴式视觉与触觉采集 | 学习接触预测与视觉表示，为机器人接触操作提供中间训练监督。详见[论文解读](../技术与研究/论文逐篇解读/P500.md)。 |
-| <a id="d055"></a>[Ropedia Xperience 2](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2) | 公制三维环境扫描、第一视角任务记录、人体与手部动作及同步惯性数据 | 人体与 HOMIE Gen 2 头戴设备；配套机器人轨迹示例 | 支持三维空间理解评测、真实场景仿真化与人体操作示范迁移。详见[论文解读](../技术与研究/论文逐篇解读/P549.md)。 |
-| <a id="d058"></a>[HumanCOIN](https://flagopen.github.io/HumanCOIN/) | 第一视角操作、头腕位姿与步骤级标注，按采集层级配关注目标、表面肌电和头皮脑电 | 人类；自然操作与受控采集场景 | 用于研究动作发起前的关注目标、用力变化与任务决策，并比较不同信号对操作理解的帮助。[论文解读](../技术与研究/论文逐篇解读/P592.md)。 |
+| <a id="d053"></a>[TacClaw-Infinity](https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity) · [解读](../技术与研究/论文逐篇解读/P499.md) | 手持夹爪视觉、指尖触觉、末端轨迹，以及接触阶段、子任务和物体空间标注 | 人工单手/双手示范；三类异构机器人验证 | 训练接触感知VLA、研究跨本体操作与结构化接触监督。详见[论文解读](../技术与研究/论文逐篇解读/P499.md)。 |
+| <a id="d054"></a>[TouchScale](https://touch-scale.github.io/) · [解读](../技术与研究/论文逐篇解读/P500.md) | 同步第一视角RGB-D、双腕RGB、双手密集压力、任务语言与物体模型 | 人体双手；统一穿戴式视觉与触觉采集 | 学习接触预测与视觉表示，为机器人接触操作提供中间训练监督。详见[论文解读](../技术与研究/论文逐篇解读/P500.md)。 |
+| <a id="d055"></a>[Ropedia Xperience 2](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2) · [解读](../技术与研究/论文逐篇解读/P549.md) | 公制三维环境扫描、第一视角任务记录、人体与手部动作及同步惯性数据 | 人体与 HOMIE Gen 2 头戴设备；配套机器人轨迹示例 | 支持三维空间理解评测、真实场景仿真化与人体操作示范迁移。详见[论文解读](../技术与研究/论文逐篇解读/P549.md)。 |
+| <a id="d058"></a>[HumanCOIN](https://flagopen.github.io/HumanCOIN/) · [解读](../技术与研究/论文逐篇解读/P592.md) | 第一视角操作、头腕位姿与步骤级标注，按采集层级配关注目标、表面肌电和头皮脑电 | 人类；自然操作与受控采集场景 | 用于研究动作发起前的关注目标、用力变化与任务决策，并比较不同信号对操作理解的帮助。[论文解读](../技术与研究/论文逐篇解读/P592.md)。 |
 
 <details>
 <summary>规模、格式与官方来源</summary>
@@ -226,11 +226,11 @@
 | --- | --- | --- | --- |
 | <a id="d010"></a>[Humanoid-X](https://huggingface.co/datasets/USC-PSI-Lab/Humanoid-X) | 人类视频与人形动作数据 | 人体／人形机器人 | 研究视频模仿及人体到机器人动作转换 |
 | <a id="d011"></a>[PHUMA](https://github.com/DAVIAN-Robotics/PHUMA) | 人体动作与目标机器人重定向动作 | G1、H1-2等 | 构建物理可行动作参考，研究重定向与动作跟踪 |
-| <a id="d026"></a>[OmniContact Dataset](https://huggingface.co/datasets/lightcone02/OmniContact-Dataset) | 人体-物体动作、G1轨迹与接触标签 | 人体／G1／物体 | 学习接触感知参考与全身移动操作 |
+| <a id="d026"></a>[OmniContact Dataset](https://huggingface.co/datasets/lightcone02/OmniContact-Dataset) · [解读](../技术与研究/论文逐篇解读/P138.md) | 人体-物体动作、G1轨迹与接触标签 | 人体／G1／物体 | 学习接触感知参考与全身移动操作 |
 | <a id="d031"></a>[LAFAN1 Retargeting Dataset](https://huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset) | 由LaFAN1转换的关节与根节点轨迹 | H1、H1-2、G1 | 训练目标本体动作跟踪与运动模仿 |
 | <a id="d040"></a>[AMS Synthetic Balance Motions](https://github.com/OpenDriveLab/AMS/blob/main/MotionGen/README.md) | 目标本体根节点、关节与支撑腿参考 | G1 29自由度 | 扩展平衡动作参考，研究动作跟踪与参考质量 |
-| <a id="d042"></a>[Weave reference motions and simulation rollouts](https://huggingface.co/datasets/appolyn/Weave) | 保留人—物交互的机器人参考动作、策略仿真执行轨迹与九种物体资产，包含身体、手部、物体状态及接触标签。 | Unitree G1与双Inspire灵巧手；人—物交互 | 用于人形全身移动操作策略学习、评测，以及带物理接触标注的人—物交互动作建模。 |
-| <a id="d043"></a>[HOI-Retarget Kinematic Robot-HOI References](https://huggingface.co/datasets/leggedrobotics/hoi-retarget) | SMPL-X人体姿态;物体网格与位姿轨迹;物体坐标系接触目标;机器人根姿态与关节位置;逐链接接触和足支撑标记;视频 | Unitree G1 29-DoF;Unitree H2 31-DoF;含同步双机器人协作片段 | 用于接触保持的人体到人形动作重定向、物体尺度扩增和跨物体交互参考构建；运动学轨迹可供下游模仿策略及动态精化使用。 |
+| <a id="d042"></a>[Weave reference motions and simulation rollouts](https://huggingface.co/datasets/appolyn/Weave) · [解读](../技术与研究/论文逐篇解读/P223.md) | 保留人—物交互的机器人参考动作、策略仿真执行轨迹与九种物体资产，包含身体、手部、物体状态及接触标签。 | Unitree G1与双Inspire灵巧手；人—物交互 | 用于人形全身移动操作策略学习、评测，以及带物理接触标注的人—物交互动作建模。 |
+| <a id="d043"></a>[HOI-Retarget Kinematic Robot-HOI References](https://huggingface.co/datasets/leggedrobotics/hoi-retarget) · [解读](../技术与研究/论文逐篇解读/P315.md) | SMPL-X人体姿态;物体网格与位姿轨迹;物体坐标系接触目标;机器人根姿态与关节位置;逐链接接触和足支撑标记;视频 | Unitree G1 29-DoF;Unitree H2 31-DoF;含同步双机器人协作片段 | 用于接触保持的人体到人形动作重定向、物体尺度扩增和跨物体交互参考构建；运动学轨迹可供下游模仿策略及动态精化使用。 |
 | <a id="d052"></a>[OpenLET 小脑动作数据集（LET-HumanMotion-Roban2）](https://openlet.openatom.tech/data/let-humanmotion-roban2) | 已重定向到鲁班机型并按120 fps重采样的全身动作，覆盖非交互、环境交互、物体交互、武术与舞蹈 | Roban鲁班人形机器人 | 用于全身动作跟踪、运控策略训练与运动能力评测。 |
 | <a id="d057"></a>[BONES-SEED](https://huggingface.co/datasets/bones-studio/seed) | 人体动捕和 G1 全身重定向轨迹，配自然语言描述与动作时间分段 | NVIDIA SOMA 人体骨架；Unitree G1 | G1 轨迹可直接作为全身动作跟踪与模仿学习的参考；人体轨迹和文本标注可用于动作重定向、文本到动作生成与检索。该数据集是 [SONIC 的训练数据来源之一](https://github.com/NVlabs/GR00T-WholeBodyControl/blob/main/docs/source/user_guide/training_data.md)。 |
 
@@ -318,10 +318,10 @@
 | <a id="d016"></a>[RH20T](https://rh20t.github.io/) | 多模态传感器记录与操作动作 | 多种机械臂 | 训练多模态操作策略与示范模仿 |
 | <a id="d017"></a>[RoboMIND](https://huggingface.co/datasets/x-humanoid-robomind/RoboMIND) | 多视角、状态、语言及部分触觉数据 | 多种机器人／人形 | 训练通用操作策略，研究跨本体与触觉融合 |
 | <a id="d018"></a>[AGIBOT WORLD 2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026) | 全身操作、多模态交互及策略运行记录 | G2及配套末端 | 研究模仿学习、世界模型、真机RL与失败恢复 |
-| <a id="d024"></a>[Humanoid Everyday](https://humanoideveryday.github.io/) | 真机多传感器、关节动作与任务语言 | G1、H1 | 训练全身操作策略，评测开放世界任务 |
+| <a id="d024"></a>[Humanoid Everyday](https://humanoideveryday.github.io/) · [解读](../技术与研究/论文逐篇解读/P120.md) | 真机多传感器、关节动作与任务语言 | G1、H1 | 训练全身操作策略，评测开放世界任务 |
 | <a id="d027"></a>[OpenHLM-data](https://huggingface.co/datasets/OpenHLM/OpenHLM-data) | 相机、语言与全身关节动作 | 人形机器人 | 训练全身VLA与移动操作策略 |
-| <a id="d044"></a>[ABC-130K](https://huggingface.co/datasets/XDOF/ABC-130k) | 顶部与双腕RGB、14维本体状态、关节位置动作、夹爪状态、任务语言与子任务标注；MCAP格式 | 双YAM六自由度机械臂与平行夹爪 | 训练双臂行为克隆、VLA与扩散策略，研究数据规模、模型架构及仿真到真机评测。 |
-| <a id="d045"></a>[OpenNeoData](https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData) | 同步RGB、腕部视触觉图像、本体状态、动作与任务／子任务标签 | ALOHA (dual-arm);ARX-5 (dual-arm/single-arm);Flexiv Rizon 4s;UR5e/UR7e;UMI (dual-hand/single-hand) | 学习视觉与触觉联合表征，训练接触丰富操作、力控及柔性物体操作策略。 |
+| <a id="d044"></a>[ABC-130K](https://huggingface.co/datasets/XDOF/ABC-130k) · [解读](../技术与研究/论文逐篇解读/P321.md) | 顶部与双腕RGB、14维本体状态、关节位置动作、夹爪状态、任务语言与子任务标注；MCAP格式 | 双YAM六自由度机械臂与平行夹爪 | 训练双臂行为克隆、VLA与扩散策略，研究数据规模、模型架构及仿真到真机评测。 |
+| <a id="d045"></a>[OpenNeoData](https://huggingface.co/datasets/NeoteAIEmbodied/OpenNeoData) · [解读](../技术与研究/论文逐篇解读/P322.md) | 同步RGB、腕部视触觉图像、本体状态、动作与任务／子任务标签 | ALOHA (dual-arm);ARX-5 (dual-arm/single-arm);Flexiv Rizon 4s;UR5e/UR7e;UMI (dual-hand/single-hand) | 学习视觉与触觉联合表征，训练接触丰富操作、力控及柔性物体操作策略。 |
 
 <details>
 <summary>规模、格式与官方来源</summary>
@@ -411,11 +411,11 @@
 | <a id="d020"></a>[RoboCasa365](https://robocasa.ai/) | 厨房仿真任务、示范与场景资产 | 机械臂／移动操作 | 生成家庭操作示范，训练和评测操作策略 |
 | <a id="d021"></a>[MimicGen Datasets](https://mimicgen.github.io/) | 仿真生成的多任务操作示范 | 机械臂 | 扩展示范数据，训练模仿学习策略 |
 | <a id="d022"></a>[DexMimicGen Datasets](https://dexmimicgen.github.io/) | 双臂与灵巧操作仿真示范 | 双臂／灵巧手 | 训练灵巧操作和长程模仿策略 |
-| <a id="d025"></a>[GRAIL Generated Loco-Manipulation Dataset](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Locomanipulation-GRAIL) | 合成视频、人-物交互与G1轨迹 | G1／人体／物体 | 构建移动操作参考，研究动作跟踪与仿真迁移 |
+| <a id="d025"></a>[GRAIL Generated Loco-Manipulation Dataset](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Locomanipulation-GRAIL) · [解读](../技术与研究/论文逐篇解读/P118.md) | 合成视频、人-物交互与G1轨迹 | G1／人体／物体 | 构建移动操作参考，研究动作跟踪与仿真迁移 |
 | <a id="d030"></a>[NVIDIA GR00T X-Embodiment Sim](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim) | 跨本体仿真操作轨迹 | Panda、GR1、G1 | 生成操作训练数据，开展GR00T后训练 |
 | <a id="d037"></a>[HumanGen](https://huggingface.co/datasets/Robbyant-Research/HumanGen) | 生成式人机视频、动作及任务配对 | 人体＋多种机器人 | 研究上下文机器人学习与跨任务泛化 |
-| <a id="d046"></a>[TableVerse-100K](https://huggingface.co/datasets/ByteDance/TableVerse) | 任务指令、物体网格、公制场景点云、MJCF、仿真图像与关节空间轨迹 | MuJoCo桌面操作机器人与重建场景 | 构建Real2Sim桌面环境、生成操作轨迹与视觉示范，用于操作策略及VLA预训练。 |
-| <a id="d050"></a>[RoboTidy](https://arxiv.org/abs/2511.14161) | 3DGS家庭场景、对象与容器、操作示范及跨房间导航轨迹 | Isaac Sim家庭场景；真实迁移平台为Cobot-Magic与Piper机械臂 | 训练和评测偏好条件家庭整理、移动操作与语言导航。 |
+| <a id="d046"></a>[TableVerse-100K](https://huggingface.co/datasets/ByteDance/TableVerse) · [解读](../技术与研究/论文逐篇解读/P323.md) | 任务指令、物体网格、公制场景点云、MJCF、仿真图像与关节空间轨迹 | MuJoCo桌面操作机器人与重建场景 | 构建Real2Sim桌面环境、生成操作轨迹与视觉示范，用于操作策略及VLA预训练。 |
+| <a id="d050"></a>[RoboTidy](https://arxiv.org/abs/2511.14161) · [解读](../技术与研究/论文逐篇解读/P431.md) | 3DGS家庭场景、对象与容器、操作示范及跨房间导航轨迹 | Isaac Sim家庭场景；真实迁移平台为Cobot-Magic与Piper机械臂 | 训练和评测偏好条件家庭整理、移动操作与语言导航。 |
 
 <details>
 <summary>规模、格式与官方来源</summary>
@@ -488,12 +488,12 @@
 
 | 数据集 | 数据内容 | 本体／对象 | 训练用途 |
 | --- | --- | --- | --- |
-| <a id="d012"></a>[Open X-Embodiment](https://robotics-transformer-x.github.io/) | 跨机构、跨机器人的操作数据合集 | 多种机器人 | 统一观测与动作字段，训练跨本体通用策略 |
+| <a id="d012"></a>[Open X-Embodiment](https://robotics-transformer-x.github.io/) · [解读](../技术与研究/论文逐篇解读/P055.md) | 跨机构、跨机器人的操作数据合集 | 多种机器人 | 统一观测与动作字段，训练跨本体通用策略 |
 | <a id="d028"></a>[MolmoAct Dataset与训练数据配方](https://github.com/allenai/molmoact) | 自采示范与多源动作推理训练配方 | Franka、WidowX等 | 开展VLA预训练、中期训练与动作推理学习 |
 | <a id="d029"></a>[MolmoAct2训练集合与策略Rollout](https://github.com/allenai/molmoact2) | 跨本体训练集合与策略执行轨迹 | SO-100/101、Franka等 | 研究VLA微调、失败标注及奖励建模 |
 | <a id="d033"></a>[ARIO Dataset](https://imaei.github.io/project_pages/ario/) | 统一格式的真实、仿真及转换数据 | 多种机器人 | 统一多源数据，研究跨机器人操作与导航 |
-| <a id="d047"></a>[MiGA](https://huggingface.co/datasets/GVLA/MiGA-Dataset) | 多视角RGB-D、本体状态、动作轨迹、夹爪策略标注与任务语言 | Franka、UR10、xArm7、UR5；平行夹爪、三指夹爪、软夹爪、吸盘与五指灵巧手 | 学习随夹爪形态变化的抓取与操作策略，用于跨夹爪动作学习、策略分析及少样本适配。 |
-| <a id="d048"></a>[LARYBench](https://huggingface.co/datasets/meituan-longcat/LARYBench) | 人类与机器人视频、图像对及对应动作轨迹 | 人类与11种机器人本体 | 比较潜在动作表征的语义识别能力与低层机器人动作回归表现。 |
+| <a id="d047"></a>[MiGA](https://huggingface.co/datasets/GVLA/MiGA-Dataset) · [解读](../技术与研究/论文逐篇解读/P326.md) | 多视角RGB-D、本体状态、动作轨迹、夹爪策略标注与任务语言 | Franka、UR10、xArm7、UR5；平行夹爪、三指夹爪、软夹爪、吸盘与五指灵巧手 | 学习随夹爪形态变化的抓取与操作策略，用于跨夹爪动作学习、策略分析及少样本适配。 |
+| <a id="d048"></a>[LARYBench](https://huggingface.co/datasets/meituan-longcat/LARYBench) · [解读](../技术与研究/论文逐篇解读/P417.md) | 人类与机器人视频、图像对及对应动作轨迹 | 人类与11种机器人本体 | 比较潜在动作表征的语义识别能力与低层机器人动作回归表现。 |
 
 <details>
 <summary>规模、格式与官方来源</summary>

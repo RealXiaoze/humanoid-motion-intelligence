@@ -11,6 +11,19 @@
 | [DexCap（学术系统）](https://github.com/j96w/DexCap) | 胸前RGB-D、胸部及双手位姿、手部关节；提供处理、数据构建和策略训练代码 | 将可穿戴动作采集接入灵巧手重定向与Diffusion Policy训练 |
 | [Tobii Pro Glasses 3](https://www.tobii.com/products/eye-trackers/wearables/tobii-pro-glasses-3) | 第一视角场景视频、眼动及时间对齐接口 | 分析注意力、视线目标与人类操作过程 |
 
+## 设备记录、算法重建与时间同步
+
+相机记录图像，IMU记录角速度与加速度，编码器记录夹爪开口；世界坐标轨迹、MANO手姿、人体骨架和语义通常还经过定位、拟合或标注。下表按官方文件区分这些信号的来源。同步解决多路记录的时间对应，位姿是否有外部真值是另一个问题。
+
+| 系统或数据 | 设备直接记录 | 算法或后处理输出 | 时间对应与真值来源 |
+|---|---|---|---|
+| Aria Gen 2 Pilot | `video.vrs`中的图像、IMU等传感器流 | MPS设备轨迹、手跟踪；Foundation Stereo深度与场景重建 | 单设备按设备时钟查询；多眼镜经SubGHz时间域映射对齐，深度属于算法结果。[格式](https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/dataset/pilot/format) · [算法输出](https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/dataset/pilot/tutorials/algorithm_loading) · [时钟映射](https://facebookresearch.github.io/projectaria_tools/gen2/research-tools/dataset/pilot/tutorials/multi_sequences_timestamp_alignment) |
+| EgoKit | 第一视角及最多两路腕部视频、统一录制日志 | XR版本另记录设备SDK估计的头部位姿和OpenXR 26关节手跟踪 | 官方说明视频与XR跟踪对齐；普通手机版本不能由此推定也有三维手姿，项目页未给统一同步误差。[采集说明](https://www.chuange.org/papers/EgoKit.html) |
+| DexCap（学术系统） | 胸前RGB-D图像 | 手套输出的掌坐标系三维关节、胸部与双手SLAM位姿；后处理再校正漂移并对齐机器人桌面坐标 | 官方按`frame_n`保存图像、`pose*.txt`和手部文件，README未给硬件同步误差；记录的位姿不能等同外部光学动捕真值。[文件结构与校准](https://github.com/j96w/DexCap#data-collection) |
+| Open-AoE | 手机原始视频、设备及相机参数 | 视觉SLAM相机轨迹、MANO重建、原子动作与有效性掩码 | 处理结果按同一视频帧数T对齐，没有外部动捕真值这一层。字段见[Open-AoE数据页](Open-AoE.md)。 |
+| GenDAS / RealOmni-Open | 鱼眼视频、IMU、磁编码器开口量；附加模态随批次变化 | `/vio/eef_pose`为视觉惯性定位的末端位姿 | 各topic保存时间戳；Stage 3数据卡标称帧级对齐小于1ms，属于发布方说明。采集器位姿和机器人关节命令分开看，见[RealOmni-Open字段](RealOmni-Open.md)。 |
+| HOT3D | Aria或Quest 3的同步多相机图像 | 手与物体的三维姿态、模型，另有Aria SLAM点云 | 手物位姿由带光学标记的专业动捕系统提供，模型来自三维扫描；这类外部监督不同于仅从同一视频估计手姿。[官方采集说明](https://facebookresearch.github.io/hot3d/#dataset-properties) · [库内数据卡](README.md#d059) |
+
 ## 第一人称采集设备
 
 | 产品 | 采集或输出 | 主要用途 |
@@ -47,4 +60,4 @@
 | [RealOmni-Open](RealOmni-Open.md) | 双手操作视频、末端位姿与夹爪状态，用于人类示范学习与本体动作映射 |
 | [Open-AoE](Open-AoE.md) | 手机第一视角视频、手部和相机轨迹、动作标注，用于操作表征与机器人学习 |
 
-[数据集总览](README.md) · [动作数据与重定向](../技术与研究/01_动作数据与重定向.md)
+[数据集总览](README.md) · [训练数据来源与本体适配](具身训练数据来源与本体依赖.md) · [动作数据与重定向](../技术与研究/01_动作数据与重定向.md)
