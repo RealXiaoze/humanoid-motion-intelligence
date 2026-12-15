@@ -3,12 +3,12 @@
 <!-- direction-links:start -->
 研究方向入口：[物体交互与全身操作](研究方向_物体交互与全身操作.md)
 
-相关专题：[动力学世界模型与运动控制](专题_动力学世界模型与运动控制.md) · [人形机器人球类运动与动态物体交互](专题_球类运动与动态物体交互.md) · [机器人触觉、力觉与接触智能](专题_触觉与接触智能.md)
+相关专题：[动力学世界模型与运动控制](专题_动力学世界模型与运动控制.md) · [人形机器人球类运动与动态物体交互](专题_球类运动与动态物体交互.md) · [机器人触觉、力觉与接触智能](专题_触觉与接触智能.md) · [JEPA：从预测表征到机器人运动控制](专题_JEPA与机器人运动控制.md)
 <!-- direction-links:end -->
 
 > 移动、平衡、接触与操作协同，汇总相关论文、方法与项目。
 
-当前收录 **108** 篇论文／技术报告、**62** 个项目。
+当前收录 **109** 篇论文／技术报告、**63** 个项目。
 
 ## 本页导航
 
@@ -45,7 +45,7 @@
 
 利用视觉、物体状态与场景信息控制机器人交互。
 
-**27** 篇论文／报告 · **11** 个项目
+**28** 篇论文／报告 · **12** 个项目
 
 #### 论文与技术报告
 
@@ -56,6 +56,7 @@
 | [Body Schema Policy：用身体结构连接视觉与全身动作](论文逐篇解读/P568.md) | 利用运动学树组织身体查询视觉与动作去噪以学习高效移动操作。 | [原文](https://arxiv.org/abs/2611.22713v1) |
 | [ContactWM：用身体与表面的接近关系学习全身交互](论文逐篇解读/P681.md) | 将身体与邻近表面的距离、法向和相对运动编码为接触token，通过可微想象训练全身策略；等仿真步下OmniRetarget训练成功率80.3%，PPO为26.4%。 | [原文](https://arxiv.org/abs/2612.12429) |
 | [接触引导探索：让四足机械臂学会推移物体](论文逐篇解读/P648.md) | 用物体网格生成候选接触点并引导强化学习探索，再降低引导权重，学习四足机械臂对物体的非抓取搬运。 | [原文](https://arxiv.org/abs/2608.28140) · [项目页](https://tolomeis.github.io/contact-guided-exp/) |
+| [ContactWorld：用点云与指尖形变预测接触并规划动作](论文逐篇解读/P728.md) | 将点云和指尖形变编码成接触状态，按候选动作预测后续变化。规划器比较终点，只执行第一步就读回触觉重新规划。 | [原文](https://arxiv.org/abs/2606.13877v3) · [代码](https://github.com/PokuangZhou/ContactWorld) · [项目页](https://contact-world.github.io/) |
 | [Dexterity-BEV：以鸟瞰空间对齐三维世界与操作动作](论文逐篇解读/P405.md) | 以多视角点云/顶点谱融合成共同BEV工作区，将机器人状态与SE(3)末端动作也映射到该坐标系，再由VLM条件下的flow-matching动作专家输出动作块；在LIBERO、RoboTwin 2.0和AgileX、DexForce W1、A1实机上测试。作者项目页是代码与资源入口，本登记不将其误标为DexForce公司GitHub。 | [原文](https://arxiv.org/abs/2606.02274) · [项目页](https://hnuzhy.github.io/projects/Dex-BEV) |
 | [DreamMimic：用预测表征蒸馏视觉全身操作策略](论文逐篇解读/P645.md) | 通过有特权状态的教师和动作条件世界模型，将全身交互动作蒸馏给使用视觉、本体感知和目标条件的学生。 | [原文](https://arxiv.org/abs/2608.22278) · [代码](https://github.com/DreamMimic/DreamMimic) · [项目页](https://dreammimic.github.io/) |
 | [EgoHumanoid：基于机器人无关第一视角示范的野外移动操作](论文逐篇解读/P047.md) | 将第一视角示范重投影并转为末端增量和移动原语，再以少量真机数据锚定移动操作策略。 | [原文](https://arxiv.org/abs/2602.10106) · [代码](https://github.com/OpenDriveLab/EgoHumanoid) · [项目页](https://opendrivelab.com/EgoHumanoid) |
@@ -84,6 +85,7 @@
 | 项目 | 主要用途 | 功能与特点 |
 | --- | --- | --- |
 | [#sudo R1](https://www.sudo.ai/) | 仿真训练通用操作系统 | 在仿真中以视觉观测条件策略执行连续物体操作；官方介绍策略每步根据最新观测闭环更新动作，观测条件动作频率为15至25Hz。 |
+| [ContactWorld](https://github.com/PokuangZhou/ContactWorld) | 视触觉接触规划 | 在同一套潜空间预测和滚动规划流程中比较相机图像、点云和触觉输入，提供接触任务数据示例、模型和仿真评测脚本。 · [解读](论文逐篇解读/P728.md) |
 | [DexGraspVLA](https://github.com/Psi-Robot/DexGraspVLA) | 灵巧抓取视觉语言动作策略 | 高层视觉语言规划器把指令转成目标物体与区域，分割掩码跟踪保持抓取对象对应，冻结DINOv2视觉特征与扩散动作块控制器执行灵巧抓取；项目提供控制器训练、评测和推理记录入口。 · [解读](论文逐篇解读/P416.md) |
 | [DoorMan](https://doorman-humanoid.github.io/) | 视觉物理交互 | 以分阶段reset和PPO训练特权开门教师，通过DAgger蒸馏为RGB视觉学生，再用GRPO改善部分可观测性下的闭环行为。门体、把手动力学、材质、光照及相机参数随机化覆盖物理与视觉变化，策略在G1上完成开门与穿门。 · [解读](论文逐篇解读/P092.md) |
 | [LadderMan](https://github.com/amazon-far/LadderMan) | LocoManip | LadderMan 从单条参考动作学习不同梯具的攀爬专家，再以混合模仿与强化学习蒸馏为深度视觉闭环全身策略，并以双智能体实现梯上操作和平衡。 · [解读](论文逐篇解读/P330.md) |

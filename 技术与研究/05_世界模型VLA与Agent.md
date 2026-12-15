@@ -3,16 +3,16 @@
 <!-- direction-links:start -->
 研究方向入口：[世界模型与通用动作策略](研究方向_世界模型与通用动作策略.md) · [任务规划与长程自主执行](研究方向_任务规划与长程自主执行.md)
 
-相关专题：[从人类第一视角视频到机器人策略](专题_人类第一视角视频与机器人策略.md) · [世界模型、VLA 与 WAM 的训练及执行范式](专题_世界模型VLA与WAM.md) · [Robot-Use Agent（RUA）与机器人自主执行](专题_RUA与机器人自主执行.md) · [具身模型后训练与强化学习](专题_具身模型后训练与强化学习.md)
+相关专题：[从人类第一视角视频到机器人策略](专题_人类第一视角视频与机器人策略.md) · [世界模型、VLA 与 WAM 的训练及执行范式](专题_世界模型VLA与WAM.md) · [JEPA：从预测表征到机器人运动控制](专题_JEPA与机器人运动控制.md) · [Robot-Use Agent（RUA）与机器人自主执行](专题_RUA与机器人自主执行.md) · [具身模型后训练与强化学习](专题_具身模型后训练与强化学习.md)
 <!-- direction-links:end -->
 
 > 视觉语言理解、未来预测与任务决策，汇总相关论文、方法与项目。
 
-当前收录 **311** 篇论文／技术报告、**204** 个项目。
+当前收录 **323** 篇论文／技术报告、**207** 个项目。
 
 ## 本页导航
 
-[三种核心范式](#三种核心范式) · [世界模型与未来预测](#世界模型与未来预测) · [VLA与通用操作策略](#vla与通用操作策略) · [世界动作模型（WAM）](#世界动作模型wam) · [仿真生成与数据引擎](#仿真生成与数据引擎) · [具身理解与Agent规划](#具身理解与agent规划) · [训练、部署与评测工具](#训练部署与评测工具) · [相关资料](#相关资料)
+[三种核心范式](#三种核心范式) · [世界模型与未来预测](#世界模型与未来预测) · [预测式表征学习](#预测式表征学习) · [VLA与通用操作策略](#vla与通用操作策略) · [世界动作模型（WAM）](#世界动作模型wam) · [仿真生成与数据引擎](#仿真生成与数据引擎) · [具身理解与Agent规划](#具身理解与agent规划) · [训练、部署与评测工具](#训练部署与评测工具) · [相关资料](#相关资料)
 
 [运控基模与调用路线](专题_运控基模与调用路线.md) · [接触、柔顺与物体状态](研究方向_物体交互与全身操作.md#route-dynamic-adaptation-prediction)
 
@@ -43,7 +43,7 @@
 
 根据观测、历史和动作条件预测未来状态、视频或奖励，用于想象学习、规划和策略评估。动作条件也可用语言或潜变量表达。
 
-**38** 篇论文／报告 · **24** 个项目
+**44** 篇论文／报告 · **25** 个项目
 
 #### 论文与技术报告
 
@@ -51,10 +51,12 @@
 | --- | --- | --- |
 | [ABot-PhysWorld：物理对齐的可控操控世界模型](论文逐篇解读/P279.md) | 以Wan2.1-I2V-14B为视频扩散主干，用物理检查表偏好与Diffusion-DPO强化接触及状态变化真实性，并把结构化机械臂动作投影成空间动作图，经并行上下文分支控制未来视频。 | [原文](https://arxiv.org/abs/2603.23376) · [代码](https://github.com/amap-cvlab/ABot-PhysWorld) |
 | [ABot-World-0：以键盘动作驱动桌面实时交互世界](论文逐篇解读/P272.md) | ABot-World-0把历史视频、多模态提示和逐帧8维键盘动作映射为因果未来视频rollout；Wan2.2双向教师、因果学生蒸馏与LongForcing提升动作可控及长程稳定，叠加轻量解码与低比特推理在单张RTX5090实现高分辨率交互。 | [原文](https://arxiv.org/abs/2607.19191) · [代码](https://github.com/amap-cvlab/ABot-World) · [项目页](https://amap-cvlab.github.io/ABot-World/) |
+| [AD-WM：用动作恢复监督区分候选轨迹](论文逐篇解读/P719.md) | 预测动作引起的特征增量，训练时从预测转移中还原动作。规划时移除辅助头，按候选终点筛选控制序列。 | [原文](https://arxiv.org/abs/2609.30264) · [代码](https://github.com/ad-wm/ad-wm-code) · [项目页](https://ad-wm.github.io/) |
 | [LingBot-World 1.0：可交互的长时程视频世界模型](论文逐篇解读/P297.md) | LingBot-World 根据初始视频、相机轨迹及离散/连续用户控制自回归生成交互式未来画面，以空间记忆、动作条件扩散和因果分块推理支持长时程视觉模拟。 | [原文](https://arxiv.org/abs/2601.20540) · [代码](https://github.com/robbyant/lingbot-world) |
 | [CLAW：少量交互下的世界模型低秩适配](论文逐篇解读/P345.md) | CLAW用少量测试转移生成覆盖世界模型各层的低秩适配器，并与TD-MPC2基础模型联合预训练；在运动和操作仿真环境家族中比较在线适配、数据稀缺和上下文条件化。 | [原文](https://arxiv.org/abs/2609.12278) |
 | [HF-WM：以稳定点流迁移人类交互并预测失败动作后果](论文逐篇解读/P503.md) | OSCAR骨架对齐人类与机器人动作，稳定点流分支抑制人类视频相机运动，再以动作对齐和物理合理性双奖励的GRPO学习扰动动作未来；六种策略的预测成功率与真实表现相关系数为0.983。 | [原文](https://arxiv.org/abs/2610.13522) · [项目页](https://peiyantu.github.io/HF-WM/) |
 | [Cosmos 3：统一理解、预测与动作生成的全模态世界模型](论文逐篇解读/P253.md) | 通过共享跨模态MoT支持多模态理解、内容生成、动作条件视觉动力学、逆动力学和机器人策略接口。 | [原文](https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf) · [代码](https://github.com/NVIDIA/cosmos) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos3/) |
+| [Counterfactual WM：利用实测结果推断同一扰动下的替代动作后果](论文逐篇解读/P721.md) | 从已观测的动作结果出发，加上替代动作和原动作的预测差，估计相同扰动下换一个动作会发生什么。 | [原文](https://arxiv.org/abs/2611.24778) · [代码](https://github.com/galilai-group/counterfactual-WM) |
 | [DexTouch-WM：用人手示范预测灵巧手动作后的画面与压力分布](论文逐篇解读/P711.md) | 将人手和机械手的压力图与动作坐标对齐，给定动作预测未来图像和接触压力，用于评估策略与合成示范。 | [原文](https://arxiv.org/abs/2609.20649) |
 | [DreamDojo：基于大规模人类视频的通用机器人世界模型](论文逐篇解读/P114.md) | 从大规模人类视频学习潜在交互动力学，再经机器人后训练与蒸馏用于操作预测和规划。 | [原文](https://arxiv.org/abs/2602.06949) · [代码](https://github.com/NVIDIA/DreamDojo) · [项目页](https://dreamdojo-world.github.io/) |
 | [VLOA：物体中心世界模型与通用操作大模型](论文逐篇解读/P410.md) | 将RoboScience两篇VLOA公司技术报告合并为同一系统条目：Part 1以物体中心点云、位姿和带置信度的未来轨迹描述世界模型；Part 2根据预测状态生成接触、力控与关节动作，并用视觉/触觉/力觉反馈闭环。报告提供公司展示和曲线类别，未构成标准化基线对照。 | [第一篇：世界模型](https://www.robosci.com/en/vloa-part-1/) · [第二篇：操作模型](https://www.robosci.com/en/vloa-part-2/) |
@@ -63,9 +65,13 @@
 | [GE-Sim 2.0：让动作条件视频预测接入操作闭环](论文逐篇解读/P261.md) | 以双臂末端动作条件预测多视角未来视频，并联合预测关节状态与逐帧任务成功信号，形成可闭环评估和筛选策略轨迹的世界模型。 | [原文](https://arxiv.org/abs/2605.27491) · [代码](https://github.com/AgibotTech/GE-Sim-V2) · [项目页](https://ge-sim-v2.github.io/) |
 | [GigaWorld-1：以动作条件长程预测支持策略评测](论文逐篇解读/P271.md) | GigaWorld-1以历史观测、显式空间动作控制和任务条件自回归预测未来多视角视频；Wan初始化、层级历史记忆、相机几何控制和DMD2蒸馏服务长程rollout，并由WMBench评估其与真实策略结果的对齐。 | [原文](https://arxiv.org/abs/2607.02642) · [代码](https://github.com/open-gigaai/giga-world-1) · [项目页](https://open-gigaai.github.io/giga-world-1/) |
 | [LingBot-World 2.0：以相机与事件指令驱动长时程交互世界](论文逐篇解读/P266.md) | LingBot-World 2.0以初始画面、相机位姿和分块文本事件作为条件，自回归预测未来交互视频；MoBA因果注意力、少步蒸馏及Pilot/Director调度支持长时程实时世界交互。 | [原文](https://arxiv.org/abs/2607.07534) · [代码](https://github.com/Robbyant/lingbot-world-v2) · [项目页](https://technology.robbyant.com/lingbot-world-v2) |
+| [JEPA4R：从三维点云预测到机械臂控制](论文逐篇解读/P722.md) | 用单台深度相机的点云学习三维场景随动作的变化。在仿真里比较候选终点，也可冻结编码器，让策略头直接控制机械臂。 | [原文](https://arxiv.org/abs/2611.19771) · [代码](https://github.com/AIGeeksGroup/JEPA4R) · [项目页](https://aigeeksgroup.github.io/JEPA4R/) |
+| [LeMémoire：用跨回合交互记忆适应动力学变化](论文逐篇解读/P720.md) | 跨回合保存同一环境里的动作、实际结果与预测偏差，由记忆推断隐含动力学，保持网络权重不变，调整下一轮预测和规划。 | [原文](https://arxiv.org/abs/2611.38780) · [项目页](https://sadmanpinon.github.io/lememoire/) |
+| [LeWM：从像素学习动作后果与目标图规划](论文逐篇解读/P717.md) | 从像素联合训练编码器与动作条件预测器，用下一状态预测和分布约束学习紧凑表征，再搜索预测终点最接近目标图的动作。 | [原文](https://arxiv.org/abs/2603.19312) · [代码](https://github.com/lucas-maes/le-wm) · [项目页](https://le-wm.github.io/) |
 | [O2LaF：用同一视频扩散先验学习潜动作与未来预测](论文逐篇解读/P598.md) | 从无动作标签视频学习可迁移的潜动作，以同一视频 DiT 先验分别适配逆动力学编码器和动作条件前向模型。 | [原文](https://arxiv.org/abs/2611.26617v1) · [代码](https://github.com/showlab/o2laf) · [项目页](https://showlab.github.io/o2laf/) |
 | [Pelican-Sim 1.0：用机器人动作预测未来画面的世界模型](论文逐篇解读/P657.md) | 融合统一动作数值与按机器人结构渲染的动作视频，预测未来视觉观测，支持生成数据和评估机器人策略。 | [原文](https://arxiv.org/abs/2609.12036) · [代码](https://github.com/Open-X-Humanoid/Pelican-Sim1.0) · [项目页](https://zoushilong1024.github.io/Pelican-Sim1.0/) |
 | [Qwen-RobotWorld：语言条件的具身未来视频预测](论文逐篇解读/P259.md) | 以自然语言动作意图统一描述不同机器人操作，并预测对应的未来视频状态，供生成评测与下游世界模型研究使用。 | [原文](https://arxiv.org/abs/2606.17030) · [项目页](https://qwen.ai/blog?id=qwen-robotworld) |
+| [RoboJEPA：跨本体视觉预测与多步动作规划](论文逐篇解读/P718.md) | 冻结视频编码器，用十二种机器人平台的轨迹训练多视角预测器。规划器从一张终点图出发，比较多步候选动作的视觉结果。 | [原文](https://arxiv.org/abs/2610.10515) · [代码](https://github.com/facebookresearch/robo_jepa) · [项目页](https://robojepa.github.io/) |
 | [Rollback：在世界模型中回溯决策并改进机器人策略](论文逐篇解读/P576.md) | 在可恢复的世界模型上下文中比较同一决策点的动作分支并以相对价值监督策略。 | [原文](https://arxiv.org/abs/2610.36068v1) · [项目页](https://rollback-wm.github.io/) |
 | [RynnWorld-4D：协同预测外观、几何与运动的具身世界模型](论文逐篇解读/P281.md) | 从RGB-D观察与任务文本协同生成未来RGB、深度和光流，通过逐帧跨模态注意力形成可还原3D场景流的4D表征；独立训练的RynnWorld-4D-Policy再用冻结预测表征产生动作。 | [原文](https://arxiv.org/abs/2607.06559) · [代码](https://github.com/alibaba-damo-academy/RynnWorld-4D) · [项目页](https://alibaba-damo-academy.github.io/RynnWorld-4D.github.io) |
 | [RynnWorld-Latent：让不同本体共用动作条件预测视频](论文逐篇解读/P539.md) | 用统一三维潜动作条件化未来视频生成，并构造可用于下游训练的动作视频数据。 | [原文](https://arxiv.org/abs/2610.36791) |
@@ -112,6 +118,7 @@
 | [LingBot-World 1.0](https://github.com/Robbyant/lingbot-world) | 世界模型与未来预测 | LingBot-World 根据初始视频、相机轨迹及离散/连续用户控制自回归生成交互式未来画面，以空间记忆、动作条件扩散和因果分块推理支持长时程视觉模拟。 · [解读](论文逐篇解读/P297.md) |
 | [LingBot-World 2.0](https://github.com/Robbyant/lingbot-world-v2) | 世界模型与未来预测 | LingBot-World 2.0以初始画面、相机位姿和分块文本事件作为条件，自回归预测未来交互视频；MoBA因果注意力、少步蒸馏及Pilot/Director调度支持长时程实时世界交互。 · [解读](论文逐篇解读/P266.md) |
 | [Qwen-RobotWorld](https://qwen.ai/blog?id=qwen-robotworld) | 语言条件视频世界模型 | 以自然语言动作意图统一描述不同机器人操作，并预测对应的未来视频状态，供生成评测与下游世界模型研究使用。 · [解读](论文逐篇解读/P259.md) |
+| [RoboJEPA](https://github.com/facebookresearch/robo_jepa) | 动作条件世界模型 | 在冻结的视频特征上训练多本体动作预测器，提供多种规模的权重和规划示例，可比较计算预算、滚动长度与目标图控制。 · [解读](论文逐篇解读/P718.md) |
 | [RynnWorld-4D](https://github.com/alibaba-damo-academy/RynnWorld-4D) | 世界模型与未来预测 | 从RGB-D观察与任务文本协同生成未来RGB、深度和光流，通过逐帧跨模态注意力形成可还原3D场景流的4D表征；独立训练的RynnWorld-4D-Policy再用冻结预测表征产生动作。 · [解读](论文逐篇解读/P281.md) |
 | [VideoWorld](https://github.com/ByteDance-Seed/VideoWorld) | 世界模型与仿真生成 | 通过自回归视频生成和Latent Dynamics Model建模多步视觉变化的世界模型，并在游戏与机器人操控任务上评测。 · [解读](论文逐篇解读/P295.md) |
 | [WALL-SS](https://github.com/X-Square-Robot/wall-ss) | 长时世界模型项目页 | 以长时世界模型对齐动作与视觉动态，并利用记忆和视觉动力学奖励评估机器人策略。 · [解读](论文逐篇解读/P187.md) |
@@ -119,11 +126,33 @@
 
 [返回本页导航](#本页导航)
 
+## 预测式表征学习
+
+从局部观测预测目标特征，学习可用于视觉理解、动作条件建模与规划的表示。
+
+**2** 篇论文／报告 · **2** 个项目
+
+#### 论文与技术报告
+
+| 论文／报告 | 主要方法与用途 | 原文／代码 |
+| --- | --- | --- |
+| [V-JEPA 2.1：用多层空间监督保留视频中的局部几何](论文逐篇解读/P715.md) | 同时对齐可见区域与遮挡区域的多层视频特征，保留物体局部几何。冻结编码器后，另训动作条件预测器来选择末端动作。 | [原文](https://arxiv.org/abs/2603.14482) · [代码](https://github.com/facebookresearch/vjepa2) |
+| [LeJEPA：用随机投影约束自监督表征的分布](论文逐篇解读/P716.md) | 同一图像的不同视图向共享表示靠拢，再用随机一维投影检验整批特征的分布，减少不同输入挤到同一位置的风险。 | [原文](https://arxiv.org/abs/2511.08544) · [代码](https://github.com/galilai-group/lejepa) |
+
+#### 相关项目
+
+| 项目 | 主要用途 | 功能与特点 |
+| --- | --- | --- |
+| [EB-JEPA](https://github.com/facebookresearch/eb_jepa) | 预测式表征训练工具 | 从遮挡图像与视频特征预测入手，在双房间环境中接入动作条件和目标代价，逐步运行表征学习与规划示例。 |
+| [JEPA-WMs](https://github.com/facebookresearch/jepa-wms) | 世界模型规划评测 | 用配套轨迹、模型权重和任务配置对照不同编码器、预测目标与规划器。潜在轨迹解码可用于查看结果，规划本身不依赖解码画面。 |
+
+[返回本页导航](#本页导航)
+
 ## VLA与通用操作策略
 
 根据观测与任务条件生成可执行动作或动作块；具体接口可增加本体状态，涵盖VLA、视觉运动模仿学习、跨本体策略与后训练。
 
-**117** 篇论文／报告 · **76** 个项目
+**119** 篇论文／报告 · **76** 个项目
 
 #### 论文与技术报告
 
@@ -147,6 +176,7 @@
 | [EATR-Stereo：让人形VLA按身体状态使用双目辅助证据](论文逐篇解读/P181.md) | 保留主视角Token并路由双目辅助特征，按身体历史调节视觉证据以支持遮挡下长程操作。 | [原文](https://arxiv.org/abs/2608.17453) |
 | [Ego Guidance：让无动作标注的人类视频改善机器人策略](论文逐篇解读/P615.md) | 用人类视频预测未来视觉特征，用机器人示范学习动作，在共享骨干中将视频信号传给策略。 | [原文](https://arxiv.org/abs/2611.13685v1) · [项目页](https://llong-cs.github.io/EgoGuidance/) |
 | [Ego-CEVR：分别学习任务进度与局部接触线索](论文逐篇解读/P538.md) | 将全局视频预测与腕部交互监督分开训练，再共同为机器人策略提供视觉特征。 | [原文](https://arxiv.org/abs/2610.37509v2) |
+| [EgoJEPA：从人手运动与视觉变化迁移到灵巧手和夹爪](论文逐篇解读/P725.md) | 用人手运动差分预测画面变化，再联合生成潜在动作与未来特征。用各本体的机器人示范微调，输出灵巧手或夹爪的相对动作。 | [原文](https://arxiv.org/abs/2610.20904) · [项目页](https://mengcaopku.github.io/EgoJEPA/) |
 | [EgoScale：用带动作标注的人类第一视角视频预训练灵巧操作](论文逐篇解读/P614.md) | 把大规模第一视角视频重建为相对腕部与灵巧手动作监督，再通过对齐的人类和机器人示范适配机器人控制。 | [原文](https://arxiv.org/abs/2602.16710v1) · [项目页](https://research.nvidia.com/labs/gear/egoscale/) |
 | [LingBot-VLA 2.0：扩展本体覆盖并引入未来特征蒸馏](论文逐篇解读/P265.md) | LingBot-VLA 2.0以跨本体稀疏MoE、55维全身统一动作接口和当前/未来几何及因果视频特征蒸馏，训练生成机器人动作的VLA策略。 | [原文](https://arxiv.org/abs/2607.06403) · [代码](https://github.com/Robbyant/lingbot-vla-v2) · [项目页](https://technology.robbyant.com/lingbot-vla-v2) |
 | [G0.5：让推理与动作回到同一条自回归序列](论文逐篇解读/P162.md) | 以ActionCodec压缩异构动作，让单一自回归模型从视觉语言推理直接生成机器人动作token。 | [原文](https://arxiv.org/abs/2608.11739) · [代码](https://github.com/OpenGalaxea/GalaxeaVLA) · [项目页](https://opengalaxea.github.io/G05/) |
@@ -194,6 +224,7 @@
 | [GEN-1 Many Hands：通过多末端交互经验学习工具适配](论文逐篇解读/P412.md) | 以多末端交互预训练、工具微调和运行时视觉反馈适配不同夹爪、灵巧手及操作工具。 | [原文](https://generalistai.com/blog/towards-machines-with-a-thousand-hands) |
 | [TurboVLA：把视觉语言直接送入低延迟动作解码器](论文逐篇解读/P208.md) | 以紧凑视觉语言编码和动作解码器直接从视觉、语言与本体状态生成低延迟操作动作。 | [原文](https://arxiv.org/abs/2607.27205) · [代码](https://github.com/H-EmbodVis/TurboVLA) · [项目页](https://h-embodvis.github.io/TurboVLA/) |
 | [VINE：生成式控制策略的价值梯度后训练](论文逐篇解读/P184.md) | 重构流匹配去噪插值状态，使价值梯度可稳定优化生成策略，用于离线强化学习后训练。 | [原文](https://arxiv.org/abs/2607.10369) · [代码](https://github.com/AgibotTech/vine-code) · [项目页](https://github.com/AgibotTech/vine) |
+| [VLA-JEPA：用未来视觉特征监督潜在动作学习](论文逐篇解读/P723.md) | 从当前观测和指令推断潜在动作，以未来画面特征作为训练目标，再用机器人的动作标签学会输出末端增量和夹爪指令。 | [原文](https://arxiv.org/abs/2602.10098) · [代码](https://github.com/ginwind/VLA-JEPA) · [项目页](https://ginwind.github.io/VLA-JEPA/) |
 | [Wall-OSS-0.5：梯度桥接预训练的多本体部署VLA](论文逐篇解读/P299.md) | 以 Mixture-of-Transformers 路由视觉语言与动作专家，通过离散动作 token 梯度桥接预训练主干，再用连续流匹配动作专家形成多本体部署策略。 | [原文](https://arxiv.org/abs/2605.30877) · [代码](https://github.com/X-Square-Robot/wall-x) · [项目页](https://x2robot.com/en/oss) |
 | [Native LAM：从视频世界模型提取动作表征，预训练机器人策略](论文逐篇解读/P638.md) | 针对跨本体视频缺乏统一动作标签的问题，从预训练世界模型提取潜在动作，以冻结教师信号预训练机器人策略。 | [原文](https://arxiv.org/abs/2611.30898) · [项目页](https://pawteam-eai.github.io/native-lam/) |
 | [X-Tokenizer：将动作语义接入VLA预训练的分层编码器](论文逐篇解读/P293.md) | 用语义残差量化将跨本体连续delta动作分层为离散意图码和执行残差，并以动作掩码预测、冻结VLM对齐和下一帧特征预测塑造VLA表征。 | [原文](https://arxiv.org/abs/2606.14752) · [代码](https://github.com/X-Square-Robot/X-Tokenizer) · [项目页](https://x-square-robot.github.io/X-Tokenizer_projectPage/) |
@@ -334,7 +365,7 @@
 
 在观测和任务条件下联合学习动作与未来世界，通过世界预测支持动作生成、候选评估或闭环规划；部分方法部署时仅运行动作分支。
 
-**74** 篇论文／报告 · **43** 个项目
+**76** 篇论文／报告 · **43** 个项目
 
 #### 论文与技术报告
 
@@ -368,11 +399,13 @@
 | [HiMem-WAM：记忆门控的分层世界动作模型](论文逐篇解读/P428.md) | 以光流和变分tokenizer学习低层动作潜变量，再按技能边界形成高层潜变量；Qwen3-VL规划器通过边界门控读写任务记忆，并由执行器将技能展开为机器人动作块。论文作者机构含INFIFORCE。 | [原文](https://arxiv.org/abs/2606.10363) · [代码](https://github.com/Agentic-Intelligence-Lab/HiMem-WAM) |
 | [Hydra-0：以图像动作流连接世界预测与机器人控制](论文逐篇解读/P202.md) | 以Action Flow连接视频预测与控制，并对齐人手、夹爪和不同机器人本体的视觉运动接口。 | [原文](https://arxiv.org/abs/2608.18077) · [代码](https://github.com/nvidia-isaac/video_to_data) · [项目页](https://nvidia-isaac.github.io/video_to_data/hydra-0/) |
 | [Innata-0：让世界动作模型与智能体共用任务状态](论文逐篇解读/P639.md) | 针对长程操作中模型动作与任务进度脱节的问题，共同设计世界动作模型和智能体，以状态验证与恢复协调执行。 | [原文](https://arxiv.org/abs/2611.30254) · [代码](https://github.com/baai-eai/innata-framework-inference) · [项目页](https://baai-eai.github.io/innata-0/) |
-| [INTACT：以同构意图—动作学习实现免搜索世界模型](论文逐篇解读/P408.md) | 在无奖励动作轨迹上训练JEPA前向模型及共享意图—动作算子，将物理后继位移和目标位移映射到同一动作条件空间，学习免大规模测试时搜索的直接动作块策略；在PushT、OGBench Cube、DMC Reacher与TwoRoom仿真测试。后续仓库更新修正评测实现，须与论文原始结果分开引用。 | [原文](https://arxiv.org/abs/2607.26056) · [代码](https://github.com/zju3dv/INTACT-JEPA) · [项目页](https://lab.roboparty.com/projects/intact) |
+| [INTACT：从当前画面和目标画面直接求出动作](论文逐篇解读/P408.md) | 用同一段动作同时监督局部状态变化和较远目标对应的动作。直接模式从当前图与目标图生成动作块，真机每执行一块就重新观察。 | [原文](https://arxiv.org/abs/2607.26056) · [代码](https://github.com/zju3dv/INTACT-JEPA) · [项目页](https://lab.roboparty.com/projects/intact) |
+| [JEPA-WAM：用操作前后的联合表征监督动作生成](论文逐篇解读/P724.md) | 将操作前后的画面编码成保留局部对应关系的训练目标，让转移预测改善动作特征。真机执行时只走动作生成路径。 | [原文](https://arxiv.org/abs/2608.09381) · [代码](https://github.com/SpriteWithoutIce/JEPA_WAM) · [项目页](https://spritewithoutice.github.io/JEPA_WAM/) |
 | [Kairos 3.2：让世界动作模型按不同粒度指令执行](论文逐篇解读/P685.md) | 以指令树和Latent2Real联合32维latent与256维物理动作监督；第一视角预训练从5万扩至20万小时后，G1十任务少样本成功率由46.4%升至75.0%。 | [原文](https://arxiv.org/abs/2612.00978) · [代码](https://github.com/kairos-agi/kairos32) · [项目页](https://kairos-agi.github.io/kairos32_website/) |
 | [Kairos：面向物理AI的遗憾感知世界动作栈](论文逐篇解读/P285.md) | 以控制充分状态统一VLM理解、未来视频生成和动作轨迹预测，并用局部/中程/全局混合时间记忆与分阶段人类、机器人数据训练世界动作策略。 | [原文](https://arxiv.org/abs/2606.16533) · [代码](https://github.com/DAXIAORobotics/kairos) |
 | [Language-Forcing：让未来视觉特征对齐任务进展](论文逐篇解读/P620.md) | 以当前和真实未来画面的任务进展描述监督世界动作模型，使未来视觉特征更关注任务相关变化。 | [原文](https://arxiv.org/abs/2610.23894) |
 | [LDA-1B：让不同质量的具身数据共同训练视觉预测与机器人动作](论文逐篇解读/P174.md) | 按数据监督字段组合策略、正逆动力学和视觉预测任务，学习潜在动力学并生成机器人动作块。 | [原文](https://arxiv.org/abs/2602.12215) · [代码](https://github.com/jiangranlv/LDA-1B) · [项目页](https://pku-epic.github.io/LDA/) |
+| [LeWAM：联合学习动作分布与状态转移](论文逐篇解读/P726.md) | 联合训练动作分布和状态转移。给目标图时可用预测终点优化多条候选；实机模仿任务直接输出关节目标，每次执行半段。 | [原文](https://arxiv.org/abs/2610.12818) · [代码](https://github.com/MinghaoFu/lewam) · [项目页](https://le-wam.github.io/) |
 | [Liber-0：用手套实测动作和视觉预测迁移人类操作](论文逐篇解读/P617.md) | 先用人类视频学习视觉演化，再用手套实测动作与机器人示范共同训练动作和未来画面。 | [原文](https://www.liberai.com/blog/liber0/) |
 | [Long-WAM：扩展世界动作模型的历史上下文](论文逐篇解读/P493.md) | 以长历史自回归未来视觉表征条件化动作专家，并通过流式编码、缓存和异步执行支持低延迟世界动作推理。 | [原文](https://arxiv.org/abs/2610.10528) · [代码](https://github.com/NVlabs/LongLive/tree/main/Long-WAM) · [项目页](https://nvlabs.github.io/LongLive/Long-WAM/) |
 | [MachEmbodied-U0：协同任务理解、未来预测与动作生成](论文逐篇解读/P233.md) | ME-U0以理解专家预测子任务和交互区域，再与生成专家联合预测未来视觉状态及机器人动作，用多模态预训练支持操作策略。 | [原文](https://arxiv.org/abs/2609.25627) · [代码](https://github.com/MachEmbodied/ME-U0) · [项目页](https://machembodied.com/ME-U/ME-U0.html) |

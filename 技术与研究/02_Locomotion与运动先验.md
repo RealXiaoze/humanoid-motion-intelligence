@@ -3,12 +3,12 @@
 <!-- direction-links:start -->
 研究方向入口：[运动控制与全身行为](研究方向_运动控制与全身行为.md)
 
-相关专题：[人形机器人视觉运控与场景交互](专题_视觉运控与场景交互.md)
+相关专题：[人形机器人视觉运控与场景交互](专题_视觉运控与场景交互.md) · [JEPA：从预测表征到机器人运动控制](专题_JEPA与机器人运动控制.md)
 <!-- direction-links:end -->
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **80** 篇论文／技术报告、**79** 个项目、**1** 门课程。
+当前收录 **81** 篇论文／技术报告、**80** 个项目、**1** 门课程。
 
 ## 本页导航
 
@@ -67,7 +67,7 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**32** 篇论文／报告 · **18** 个项目
+**33** 篇论文／报告 · **19** 个项目
 
 #### 论文与技术报告
 
@@ -82,6 +82,7 @@
 | [Generate, Track, Improve：强化学习微调的感知多技能人形运动](论文逐篇解读/P215.md) | 以深度条件流匹配生成全身参考、CLF-RL跟踪器执行，并用结构化搜索与AWR微调生成器，改善未见地形通过和技能选择。 | [原文](https://arxiv.org/abs/2609.31577) · [项目页](https://zolkin1.github.io/generate-track-improve/) |
 | [Hiking in the Wild：面向真实复杂地形的可扩展感知跑酷](论文逐篇解读/P132.md) | 从深度检测地形边缘并约束足部落点，训练人形在台阶、空隙等复杂地形自主行走。 | [原文](https://arxiv.org/abs/2601.07718) · [代码](https://github.com/project-instinct/InstinctLab/blob/main/source/instinctlab/instinctlab/tasks/parkour/README.md) · [项目页](https://project-instinct.github.io/hiking-in-the-wild/) |
 | [ACP：基于接触规划的人形全身运动](论文逐篇解读/P514.md) | 通过机载感知预测身体与环境的未来接触，由接触条件控制器执行全身运动。 | [原文](https://arxiv.org/abs/2610.31608) |
+| [JEPLO：融合激光雷达与本体历史的四足地形控制](论文逐篇解读/P727.md) | 联合预测深度与本体特征，用循环状态记住地形和身体的相对变化。机载以 10 Hz 刷新感知，策略以 50 Hz 输出关节目标。 | [原文](https://arxiv.org/abs/2609.15770) · [代码](https://github.com/ASIG-X/JEPLO) · [项目页](https://asig-x.github.io/jeplo_web/) |
 | [稀疏三维结构穿越：利用激光点云完成起跳、臂荡与落地](论文逐篇解读/P650.md) | 通过原始激光雷达点云和分阶段多教师蒸馏，让人形机器人感知细杆并连续完成跳起、臂荡和落地。 | [原文](https://arxiv.org/abs/2608.29769) · [项目页](https://nemantor.github.io/sparse-3d-traversal-website/) |
 | [Light-Loco-Parkour：多专家蒸馏与无标签切换的视觉全身跑酷](论文逐篇解读/P150.md) | 以多技能专家、DAgger蒸馏和奖励微调训练人形依据深度与速度切换跳跃攀爬动作。 | [原文](https://arxiv.org/abs/2608.02653) · [项目页](https://light-loco-parkour.github.io/) |
 | [NEXUS：让人体参考动作适应机器人所在的地形](论文逐篇解读/P362.md) | 生成地形适应参考训练特权教师，再把控制能力蒸馏到读取深度、本体历史与原始人体参考的学生；输出关节位置目标，在G1上执行楼梯、斜坡及全身遥操作。 | [原文](https://arxiv.org/abs/2609.39000) · [项目页](https://nexus-humanoid.github.io/) |
@@ -117,6 +118,7 @@
 | [Generate, Track, Improve](https://zolkin1.github.io/generate-track-improve/) | 视觉与地形感知运控 | 以深度条件流匹配生成全身参考、CLF-RL跟踪器执行，并用结构化搜索与AWR微调生成器，改善未见地形通过和技能选择。 · [解读](论文逐篇解读/P215.md) |
 | [Hiking in the Wild](https://project-instinct.github.io/hiking-in-the-wild/) | 感知人形徒步 | 从原始深度生成G1动作，并以地形边缘、足部安全约束和平坦落脚区采样处理野外徒步。 · [解读](论文逐篇解读/P132.md) |
 | [Humanoid Parkour Learning](https://humanoid4parkour.github.io/) | 人形感知跑酷 | 以深度图和全身关节动作策略控制人形机器人跨越连续障碍，提供跑酷任务与对照实现。 · [解读](论文逐篇解读/P016.md) |
+| [JEPLO](https://github.com/ASIG-X/JEPLO) | 感知运动控制 | 将雷达点云投成深度图，用本体历史补足两次感知更新之间的状态变化。提供 Go2 策略训练、MuJoCo 验证与机载部署代码。 · [解读](论文逐篇解读/P727.md) |
 | [MoRE](https://github.com/TeleHuman/MoRE) | 感知拟人Locomotion | 先以深度相机观测训练复杂地形基础运动策略，再添加潜在残差专家混合模块，用步态命令和多判别器学习走、跑、蹲行与高抬腿等拟人步态。残差作用于基础策略的隐藏层，支持复杂地形上的步态切换。 · [解读](论文逐篇解读/P126.md) |
 | [NEXUS](https://nexus-humanoid.github.io/) | 视觉与地形感知运控 | 生成地形适应参考训练特权教师，再把控制能力蒸馏到读取深度、本体历史与原始人体参考的学生；输出关节位置目标，在G1上执行楼梯、斜坡及全身遥操作。 · [解读](论文逐篇解读/P362.md) |
 | [P-BFM](https://github.com/Roboparty/P-BFM) | 机器人开发与研究 | 把动作参考、目标状态与奖励映射到共享意图空间，再结合深度感知及朝向、速度指令，让同一策略执行地形适应的全身动作。 · [解读](论文逐篇解读/P497.md) |
@@ -141,7 +143,7 @@
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
-| [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一步动力学预测与长期后继表征联合训练，兼顾身体姿态和世界坐标目标。 | [原文](https://arxiv.org/abs/2610.23127) |
+| [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一起学习动作引起的一步身体变化和目标策略的长期后继表征，兼顾姿态、位置和朝向；可在执行前额外优化动作残差。 | [原文](https://arxiv.org/abs/2610.23127) · [项目页](https://ylyem9x.github.io/BeJEPA-project/) |
 | [CrossBFM：复用行为潜空间，为不同人形机器人训练执行器](论文逐篇解读/P542.md) | 把不同人形本体的行为模型蒸馏到共享潜在空间，让相同的行为指令可接入不同身体的控制器。 | [原文](https://arxiv.org/abs/2609.38087) · [项目页](https://dotandung.github.io/crossbfm/) |
 | [GPC：以离散运动Token预训练可适配的生成式控制器](论文逐篇解读/P159.md) | 将参考动作压成离散Token并训练自回归运动先验，支持角色控制、目标到达和轨迹跟随。 | [原文](https://arxiv.org/abs/2606.29148) · [代码](https://github.com/NVlabs/ProtoMotions) · [项目页](https://yi-shi94.github.io/gpc-page/) |
 | [LATENT：从不完整人体动作片段学习人形网球技能](论文逐篇解读/P376.md) | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 | [原文](https://arxiv.org/abs/2603.12686) · [代码](https://github.com/GalaxyGeneralRobotics/LATENT) · [项目页](https://zzk273.github.io/LATENT/) |
