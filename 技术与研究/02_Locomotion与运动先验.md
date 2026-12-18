@@ -3,12 +3,12 @@
 <!-- direction-links:start -->
 研究方向入口：[运动控制与全身行为](研究方向_运动控制与全身行为.md)
 
-相关专题：[人形机器人视觉运控与场景交互](专题_视觉运控与场景交互.md) · [JEPA：从预测表征到机器人运动控制](专题_JEPA与机器人运动控制.md)
+相关专题：[人形机器人运控基模与调用路线](专题_运控基模与调用路线.md) · [人形机器人视觉运控与场景交互](专题_视觉运控与场景交互.md) · [JEPA：从预测表征到机器人运动控制](专题_JEPA与机器人运动控制.md)
 <!-- direction-links:end -->
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **81** 篇论文／技术报告、**80** 个项目、**1** 门课程。
+当前收录 **87** 篇论文／技术报告、**81** 个项目、**1** 门课程。
 
 ## 本页导航
 
@@ -67,7 +67,7 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**33** 篇论文／报告 · **19** 个项目
+**34** 篇论文／报告 · **19** 个项目
 
 #### 论文与技术报告
 
@@ -91,6 +91,7 @@
 | [PHP：基于运动匹配与多教师蒸馏的感知人形跑酷](论文逐篇解读/P133.md) | 以运动匹配拼接人类跑酷技能并蒸馏跟踪专家，按深度和速度命令衔接障碍动作。 | [原文](https://arxiv.org/abs/2602.15827) · [项目页](https://php-parkour.github.io/) |
 | [Perceptive SONIC：在冻结动作先验上学习地形修正](论文逐篇解读/P622.md) | 冻结预训练全身动作先验，通过接触意图监督训练地形残差并蒸馏为深度观测策略以适应复杂地形。 | [原文](https://arxiv.org/abs/2611.35752) · [项目页](https://perceptive-sonic.github.io/) |
 | [RIPPLE：让人形机器人适应会回弹的支撑面](论文逐篇解读/P606.md) | 在可形变弹性地面上学习平衡和起跳，让控制器适应足端接触引起的空间耦合和回弹。 | [原文](https://arxiv.org/abs/2611.34569v1) · [项目页](https://fly-pigTH.github.io/wave_rider/) |
+| [SeeBFM：用局部地形调整步态，沿用平地上的行为指令](论文逐篇解读/P730.md) | 让策略根据局部高度调整步态，同时沿用平地上推断的行为指令。用地形与动作配对的示范微调基座，另训深度到高度的估计器。 | [原文](https://arxiv.org/abs/2612.20633) · [项目页](https://capfab.github.io/seebfm-media/) |
 | [SOLO：稳定长时全地形感知人形运动](论文逐篇解读/P238.md) | 以查询式地形重建保留落脚相关细节，并用带未来状态分歧信用分配的蒸馏奖励训练仅依赖深度与本体感知的长时运动策略。 | [原文](https://arxiv.org/abs/2608.26583) · [项目页](https://sunpihai-up.github.io/solo/) |
 | [SwingBot：用关键帧引导人形机器人连续换手臂荡](论文逐篇解读/P651.md) | 用逐渐退出的仿生关键帧引导探索，并从本体历史估计换手状态，使人形机器人学会连续横杆臂荡。 | [原文](https://arxiv.org/abs/2609.10283) · [项目页](https://ttbray.github.io/SwingBot/) |
 | [TGI：让世界模型借助已知地形训练足式运动](论文逐篇解读/P628.md) | 在已知仿真地形上查询可微几何，让世界模型只学习机器人对地形的动力学响应并训练感知足式运动策略。 | [原文](https://arxiv.org/abs/2611.41771) · [代码](https://github.com/leggedrobotics/terrain-grounded-imagination) |
@@ -137,12 +138,13 @@
 
 学习可复用的运动表示，通过潜变量、目标或提示调用与组合行为。
 
-**18** 篇论文／报告 · **7** 个项目
+**23** 篇论文／报告 · **8** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
+| [AdaBFM：用无奖励交互让行为基座适应动力学变化](论文逐篇解读/P736.md) | 固定目标任务向量，根据新环境的状态转移调整各预测器的权重。收集无奖励交互后，还可以继续训练预测器与策略，适应动力学变化。 | [原文](https://arxiv.org/abs/2612.13513) · [项目页](https://aku02.github.io/projects/adabfm/) |
 | [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一起学习动作引起的一步身体变化和目标策略的长期后继表征，兼顾姿态、位置和朝向；可在执行前额外优化动作残差。 | [原文](https://arxiv.org/abs/2610.23127) · [项目页](https://ylyem9x.github.io/BeJEPA-project/) |
 | [CrossBFM：复用行为潜空间，为不同人形机器人训练执行器](论文逐篇解读/P542.md) | 把不同人形本体的行为模型蒸馏到共享潜在空间，让相同的行为指令可接入不同身体的控制器。 | [原文](https://arxiv.org/abs/2609.38087) · [项目页](https://dotandung.github.io/crossbfm/) |
 | [GPC：以离散运动Token预训练可适配的生成式控制器](论文逐篇解读/P159.md) | 将参考动作压成离散Token并训练自回归运动先验，支持角色控制、目标到达和轨迹跟随。 | [原文](https://arxiv.org/abs/2606.29148) · [代码](https://github.com/NVlabs/ProtoMotions) · [项目页](https://yi-shi94.github.io/gpc-page/) |
@@ -154,10 +156,14 @@
 | [S-BFM：从稀疏时空目标生成全身过渡](论文逐篇解读/P602.md) | 从目标姿态、世界位置、朝向和到达时间生成自然的全身过渡。 | [原文](https://arxiv.org/abs/2611.27552v1) |
 | [SkillX：人形足球统一多技能策略](论文逐篇解读/P219.md) | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 | [原文](https://arxiv.org/abs/2609.06718) · [项目页](https://yzc0731.github.io/SkillX/) |
 | [SoLO：用单个前视目标驱动潜空间中的路径跟随](论文逐篇解读/P667.md) | 用单个前视位置调用冻结的 PULSE 先验。1,300 条球员轨迹的仿真走廊内完成率首次为 53.7%，允许降速、总计最多尝试 6 次后为 96.1%。 | [原文](https://arxiv.org/abs/2612.14127) · [项目页](https://yhc-1.github.io/SoLO/) |
+| [BLS：在测试时用奖励排序校正行为基座的任务向量](论文逐篇解读/P735.md) | 用已有样本的奖励排序校正最小二乘求出的任务向量，拉开高低分状态的预测差距，并限制重建奖励偏离初值的幅度。策略权重保持不变。 | [原文](https://arxiv.org/abs/2610.05350) · [代码](https://github.com/EmbodiedAI-NTU/BLS) · [项目页](https://embodiedai-ntu.github.io/BLS/) |
 | [BFM Survey：面向下一代人形全身控制的行为基座模型综述](论文逐篇解读/P070.md) | 按预训练监督、统一接口、适配方式和下游任务梳理人形行为基础模型与全身控制路线。 | [原文](https://arxiv.org/abs/2506.20487) |
 | [BFM：人形机器人行为基座模型](论文逐篇解读/P036.md) | 以物理代理生成行为数据，再用掩码CVAE与在线蒸馏学习多种目标接口下的人形全身动作。 | [原文](https://arxiv.org/abs/2509.13780) · [项目页](https://bfm4humanoid.github.io/) |
 | [BFM-Zero：基于无监督强化学习的可提示人形行为基座模型](论文逐篇解读/P080.md) | 以无监督强化学习构建共享行为潜空间，并用提示和条件运动先验连接跟踪、目标与奖励任务。 | [原文](https://arxiv.org/abs/2511.04131) · [代码](https://github.com/LeCAR-Lab/BFM-Zero) · [项目页](https://lecar-lab.github.io/BFM-Zero/) |
+| [ReLA 与 LoLA：用在线交互改进行为基模的零样本策略](论文逐篇解读/P731.md) | 已知任务奖励时，从零样本向量出发，利用新回报学习价值残差，或从同一状态比较多个短轨迹，调整固定策略接收的行为指令。 | [原文](https://arxiv.org/abs/2504.07896) |
 | [LocoFormer：长上下文通用运动控制](论文逐篇解读/P392.md) | LocoFormer用共享关节空间和Transformer-XL长历史上下文，在PPO仿真训练中适应程序化变化的机器人形态，并以在线本体反馈实现零样本或短时适应运动。 | [原文](https://generalist-locomotion.github.io/) |
+| [OpTI-BFM：从逐步奖励推断任务并选择行为](论文逐篇解读/P732.md) | 任务只在执行后给出奖励时，逐步缩小可能的奖励权重范围。估计各候选行为的长期回报上界，每步选择一条指令交给冻结的策略。 | [原文](https://arxiv.org/abs/2510.20264) · [代码](https://github.com/ThomasRupf/opti-bfm) |
+| [Meta Motivo：用同一套全身策略响应奖励、目标姿态和参考动作](论文逐篇解读/P729.md) | 在仿真交互中学习动作对后续状态的影响，用动捕示范约束行为。把状态奖励、目标姿态或参考动作转成同一策略可以执行的向量。 | [原文](https://arxiv.org/abs/2504.11054) · [代码](https://github.com/facebookresearch/metamotivo) · [项目页](https://metamotivo.metademolab.com/) |
 | [CALM：面向可控虚拟角色的条件对抗潜变量模型](论文逐篇解读/P025.md) | 从动作片段学习条件潜变量模型，让虚拟角色按示范运动分布选择并组合动作。 | [原文](https://arxiv.org/abs/2305.02195) · [项目页](https://research.nvidia.com/labs/par/calm/) |
 | [PULSE：面向物理控制的通用人形运动表征](论文逐篇解读/P027.md) | 将多个SMPL仿真人跟踪教师蒸馏为状态条件潜策略，供下游复用动作技能。 | [原文](https://arxiv.org/abs/2310.04582) · [代码](https://github.com/ZhengyiLuo/PULSE) · [项目页](https://zhengyiluo.github.io/PULSE-Site/) |
 | [ASE：面向物理仿真角色的大规模可复用对抗技能嵌入](论文逐篇解读/P024.md) | 以对抗判别器和潜变量学习可区分的物理角色技能嵌入，供动作跟踪与下游技能组合使用。 | [原文](https://arxiv.org/abs/2205.01906) · [项目页](https://xbpeng.github.io/projects/ASE/) |
@@ -170,9 +176,10 @@
 | [FLD](https://github.com/mit-biomimetics/fld) | 傅里叶潜在动力学运动表示实现 | 用傅里叶潜变量表示周期动作的频率、幅值和相位，再通过潜变量采样构造策略任务并生成运动。 |
 | [LATENT](https://github.com/GalaxyGeneralRobotics/LATENT) | 技能表示与行为基座 | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 · [解读](论文逐篇解读/P376.md) |
 | [Locomotion-Grounded Humanoid Soccer](https://arxiv.org/abs/2609.38852) | 技能表示与行为基座 | 先训练全向Locomotion基座，再用任务模式门控七个视频重定向踢球技能并蒸馏为单策略；Unitree G1实机验证部分方向，仿真显示多方向覆盖与合并负迁移。 · [解读](论文逐篇解读/P368.md) |
+| [Meta Motivo](https://github.com/facebookresearch/metamotivo) | 可提示行为基座 | 在 HumEnv 中用动捕姿态和仿真交互训练 FB-CPR 策略。共享策略可按姿态、参考序列或状态奖励执行动作，配有训练代码、预训练权重和推理示例。 · [解读](论文逐篇解读/P729.md) |
 | [PULSE](https://github.com/ZhengyiLuo/PULSE) | 生成式潜空间动作表示与层级控制 | 通过变分信息瓶颈，将运动模仿控制器编码为32维动作潜空间，并学习本体感知条件先验；高层强化学习策略输出潜变量，由低层控制器执行任务。 · [解读](论文逐篇解读/P027.md) |
 | [SkillX](https://yzc0731.github.io/SkillX/) | 技能表示与行为基座 | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 · [解读](论文逐篇解读/P219.md) |
-| [UFO](https://github.com/Roboparty/UFO) | 无监督人形行为框架 | 结合Forward-Backward与TeCH学习可提示的G1行为潜空间，并提供动作导入、目标定义、奖励和跟踪流程。 |
+| [UFO](https://github.com/Roboparty/UFO) | 无监督人形行为框架 | 在 mjlab 中训练可按跟踪、目标或奖励调用的全身策略。G1、RP1.3 提供 FB-CPR-Aux 与 TeCH 配置，RPO 的基线采用 FB-CPR-Aux。 |
 
 [返回本页导航](#本页导航)
 
