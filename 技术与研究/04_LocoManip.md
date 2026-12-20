@@ -8,7 +8,7 @@
 
 > 移动、平衡、接触与操作协同，汇总相关论文、方法与项目。
 
-当前收录 **111** 篇论文／技术报告、**63** 个项目。
+当前收录 **114** 篇论文／技术报告、**63** 个项目。
 
 ## 本页导航
 
@@ -45,7 +45,7 @@
 
 利用视觉、物体状态与场景信息控制机器人交互。
 
-**28** 篇论文／报告 · **12** 个项目
+**29** 篇论文／报告 · **12** 个项目
 
 #### 论文与技术报告
 
@@ -62,6 +62,7 @@
 | [EgoHumanoid：基于机器人无关第一视角示范的野外移动操作](论文逐篇解读/P047.md) | 将第一视角示范重投影并转为末端增量和移动原语，再以少量真机数据锚定移动操作策略。 | [原文](https://arxiv.org/abs/2602.10106) · [代码](https://github.com/OpenDriveLab/EgoHumanoid) · [项目页](https://opendrivelab.com/EgoHumanoid) |
 | [ForeTime-VLA：把未来动作线索蒸馏进因果抓取策略](论文逐篇解读/P200.md) | 从世界动作模型蒸馏因果未来潜变量与阶段信息，改善传送带抓取和接触时序控制。 | [原文](https://arxiv.org/abs/2608.20735) |
 | [HAIC：基于动力学感知世界模型的敏捷人形物体交互控制](论文逐篇解读/P049.md) | 用对象中心世界模型递推物体位姿、速度和占据状态，并将预测作为策略输入执行物体交互。 | [原文](https://arxiv.org/abs/2602.11758) · [代码](https://github.com/ldt29/HAIC) · [项目页](https://haic-humanoid.github.io/) |
+| [HOI2ROI：从人类交互动作生成搬箱参考，按物体位置在线纠偏](论文逐篇解读/P744.md) | 行走时根据实际位置修正运动码，接近物体后切换到用带误差参考训练的策略，减少走偏和手部穿透对搬运的影响。 | [原文](https://arxiv.org/abs/2612.26246) · [项目页](https://hoi2roi.github.io/) |
 | [LadderMan：基于深度视觉的人形爬梯与梯上操作](论文逐篇解读/P330.md) | LadderMan 从单条参考动作学习不同梯具的攀爬专家，再以混合模仿与强化学习蒸馏为深度视觉闭环全身策略，并以双智能体实现梯上操作和平衡。 | [原文](https://arxiv.org/abs/2606.05873) · [代码](https://github.com/amazon-far/LadderMan) · [项目页](https://ladderman-robot.github.io/) |
 | [LEGS：在具身高斯泼溅环境中免遥操作微调人形VLA](论文逐篇解读/P332.md) | 组合MuJoCo动态网格、3DGS真实场景背景与程序化全身动作，生成可重渲染的视觉示范，微调VLA并通过SONIC驱动G1移动与操作。 | [原文](https://arxiv.org/abs/2606.01458) · [项目页](https://legsvla.github.io/) |
 | [OASIS：从仿真数据采集到真实人形移动操作](论文逐篇解读/P119.md) | 在Isaac Lab采集本体对齐轨迹并扩增视觉外观，训练迁移至真实G1的移动操作策略。 | [原文](https://arxiv.org/abs/2606.08548) · [代码](https://github.com/TeleHuman/OASIS) · [项目页](https://oasis-humanoid.github.io/) |
@@ -166,14 +167,15 @@
 
 联合移动、平衡、上肢与手部完成操作任务。
 
-**57** 篇论文／报告 · **32** 个项目
+**59** 篇论文／报告 · **32** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
 | [MPC-RL：用并行质心动力学优化引导人形全身策略学习](论文逐篇解读/P333.md) | 用并行GPU质心动力学MPC生成结构化奖励训练PPO，关节策略部署时独立执行，在Themis V2上验证行走、抗扰与推箱移动操作。 | [原文](https://arxiv.org/abs/2606.05687) · [代码](https://github.com/junhengl/mpc-rl) |
-| [FIBER：用同一个潜动作空间规划多种交互技能](论文逐篇解读/P515.md) | 把专项策略投影到冻结行为基座的潜动作空间，再离线训练统一感知规划器。 | [原文](https://arxiv.org/abs/2610.24675v2) · [项目页](https://fiberaa.github.io/) |
+| [FIBER：用同一个潜动作空间规划多种交互技能](论文逐篇解读/P515.md) | 把专项策略的控制响应投影到冻结基座的行为空间，训练同一规划器按视觉反馈生成潜指令，控制搬箱、开门和抓取。 | [原文](https://arxiv.org/abs/2610.24675v2) · [项目页](https://fiberaa.github.io/) |
+| [AgentHOI：用执行反馈改进奖励程序，积累可复用的交互技能](论文逐篇解读/P737.md) | 把身体与物体的状态一起编码，冻结控制器后试验新的奖励指令和技能切换条件。用任务完成情况筛选程序，保存可重复调用的技能。 | [原文](https://arxiv.org/abs/2612.07435) · [项目页](https://agenthoi.github.io/) |
 | [ATHLETE：轨迹引导动作匹配与反应式人形网球策略](论文逐篇解读/P475.md) | TGMM把LAFAN1步态与公开视频恢复的正反手动作拼成可执行参考，再用时限自适应教师、DAgger学生和PPO训练反应式G1策略。 | [原文](https://arxiv.org/abs/2610.13572) · [代码](https://anonymous.4open.science/r/athlete-humanoid-tennis) · [项目页](https://hazintihoa.github.io/athlete.github.io/) |
 | [Beyond Hitting：让回球落区同时影响选拍与全身执行](论文逐篇解读/P678.md) | 用三个AMP先验训练共享羽毛球策略，落区目标同时进入技能价值选择与全身执行；仿真指定区域回球率81.5%，动捕实机为25.5%，平均对打约11拍。 | [原文](https://arxiv.org/abs/2612.03794v1) · [项目页](https://beyond-hitting.github.io/) |
 | [CEER：面向分层人形移动操作的柔顺末端与根部统一控制接口](论文逐篇解读/P095.md) | 以末端位姿、基座速度和根状态构成低维接口，由柔顺全身策略执行接触操作与移动任务。 | [原文](https://arxiv.org/abs/2605.19981) · [代码](https://github.com/stevenryanrobot/ceer_deploy) · [项目页](https://robotproject8.github.io/ceer_page/) |
@@ -212,6 +214,7 @@
 | [RAPID：从黑盒教师到可纠错的轻量全身策略](论文逐篇解读/P625.md) | 从黑盒教师动作蒸馏任务专用轻量学生，再结合教师接管和人类真机纠正进行动作片段强化学习。 | [原文](https://arxiv.org/abs/2611.41658) · [项目页](https://song-kun.github.io/RAPID/) |
 | [Stay Seated：让人形机器人坐在无动力脚轮椅上移动](论文逐篇解读/P654.md) | 通过坐姿接触建模和速度跟踪强化学习，让人形机器人坐在无驱动脚轮椅上用双脚推动身体和椅子移动。 | [原文](https://arxiv.org/abs/2608.28090) · [代码](https://github.com/kan5r/stay-seated) · [项目页](https://kan5r.github.io/stay-seated/) |
 | [STRIDER：以精确落脚和多步态协同实现人形移动操作](论文逐篇解读/P225.md) | 融合AMP行走、地形感知迈步和笛卡尔上肢专家，并以LD-PPO蒸馏潜在协调表示实现单策略多步态移动操作。 | [原文](https://arxiv.org/abs/2609.23483) |
+| [SuperSONIC：用运动码和意图码连接视觉策略与全身控制器](论文逐篇解读/P741.md) | 上层策略从视觉和任务目标预测运动码与意图码。手部目标控制相对位移，全局轨迹约束长距离行进，同一全身策略执行操作与地形运动。 | [原文](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf) · [项目页](https://nvlabs.github.io/SuperSONIC/) |
 | [ULTRA：同一全身策略接收密集参考、物体目标与深度点云](论文逐篇解读/P676.md) | 以掩码统一参考、物体目标与深度点云，蒸馏特权教师后用RL扩展目标覆盖；同一G1学生实机密集跟踪成功19/26，机载稀疏目标两类设置为5/10与6/10。 | [原文](https://arxiv.org/abs/2603.03279v3) · [代码](https://github.com/Sirui-Xu/ULTRA) · [项目页](https://ultrahumanoid.github.io/) |
 | [WEAVE：从人—物交互示范学习全身灵巧移动操作](论文逐篇解读/P223.md) | 从人—物动作重定向与接触优化生成机器人参考，再以几何和接触感知策略联合控制人形身体、灵巧手与物体。 | [原文](https://arxiv.org/abs/2609.16683) · [代码](https://github.com/xiaohu-art/Weave) · [项目页](https://xiaohu-art.github.io/Weave/) |
 | [Workhorse：用机器人无关的人体示范学习全身移动操作](论文逐篇解读/P491.md) | 以人体五链动作直接训练视觉动作块规划器和全身强化学习跟踪器，并用漂移增强适配闭环误差。 | [原文](https://arxiv.org/abs/2610.09117) · [项目页](https://hybridrobotics.github.io/workhorse/) |
@@ -245,7 +248,7 @@
 | [HANDOFF](https://github.com/lzyang2000/HANDOFF) | Agent到WBC接口项目 | 将上层移动操作意图转为十维全身命令，并蒸馏运动跟踪、行走和恢复教师为MoE策略。 · [解读](论文逐篇解读/P111.md) |
 | [HDMI](https://github.com/LeCAR-Lab/HDMI) | 人形物体交互项目 | 从单目视频恢复人和物体的参考运动，在Isaac Lab训练残差策略，论文在G1上直接零样本部署；项目代码另提供残差蒸馏与适配流程。 · [解读](论文逐篇解读/P099.md) |
 | [HumanX](https://github.com/wyhuai/HumanX) | 交互数据与技能项目 | XGen编辑机器人与物体交互并导出HOI NPZ，XMimic将其转换为PKL训练数据，提供篮球接抛与假动作投篮、足球踢球、箱体取放的仿真训练、评测和回放流程。 · [解读](论文逐篇解读/P098.md) |
-| [I-BFM](https://github.com/Roboparty/I-BFM-Code) | 机器人开发与研究 | 联合表征机器人、物体与接触状态，通过奖励推断选择行为意图，使用同一策略完成搬箱、推箱和踢箱，并在偏离原轨迹后继续交互。 · [解读](论文逐篇解读/P543.md) |
+| [I-BFM](https://github.com/Roboparty/I-BFM-Code) | 机器人开发与研究 | 联合表征机器人、物体与接触状态，通过奖励推断选择行为意图，使用同一策略完成搬箱、推箱和踢箱，并在偏离原轨迹后继续交互。<br>[G1 搬箱部署](https://github.com/Roboparty/I-BFM-Code/tree/main/deploy/g1_carry_box_166m) · [RP1 训练](https://github.com/Roboparty/I-BFM-Code/blob/main/ibfm/docs/RP1_TRAINING.md) · [解读](论文逐篇解读/P543.md) |
 | [JAKA_Lumi](https://github.com/JAKARobotics/JAKA_Lumi) | 移动操作与技能系统 | 提供JAKA Lumi机器人平台开发入口，面向机械臂、移动平台与感知任务的系统集成。 |
 | [Mobile ALOHA](https://github.com/MarkFzp/mobile-aloha) | 低成本双臂移动操作与示范学习系统 | 以主从双臂遥操作和移动底盘采集示范，再用ACT、Diffusion Policy或VINN学习长程移动操作。 |
 | [MotionDisco](https://arxiv.org/abs/2606.06139) | LocoManip | MotionDisco 以LLM进化搜索生成离散接触计划，通过分层运动学检查与动力学轨迹优化闭环修正，发现长时程人形全身移动操作技能并训练跟踪策略部署。 · [解读](论文逐篇解读/P329.md) |

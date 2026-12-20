@@ -8,7 +8,7 @@
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **87** 篇论文／技术报告、**81** 个项目、**1** 门课程。
+当前收录 **91** 篇论文／技术报告、**81** 个项目、**1** 门课程。
 
 ## 本页导航
 
@@ -67,7 +67,7 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**34** 篇论文／报告 · **19** 个项目
+**35** 篇论文／报告 · **19** 个项目
 
 #### 论文与技术报告
 
@@ -87,11 +87,12 @@
 | [Light-Loco-Parkour：多专家蒸馏与无标签切换的视觉全身跑酷](论文逐篇解读/P150.md) | 以多技能专家、DAgger蒸馏和奖励微调训练人形依据深度与速度切换跳跃攀爬动作。 | [原文](https://arxiv.org/abs/2608.02653) · [项目页](https://light-loco-parkour.github.io/) |
 | [NEXUS：让人体参考动作适应机器人所在的地形](论文逐篇解读/P362.md) | 生成地形适应参考训练特权教师，再把控制能力蒸馏到读取深度、本体历史与原始人体参考的学生；输出关节位置目标，在G1上执行楼梯、斜坡及全身遥操作。 | [原文](https://arxiv.org/abs/2609.39000) · [项目页](https://nexus-humanoid.github.io/) |
 | [PASSAGE：场景对齐动作生成驱动的人形障碍穿越](论文逐篇解读/P465.md) | 以场景对齐VR动捕训练三层高度图条件流匹配规划器，结合感知全身跟踪、RTC和冻结跟踪器下的规划RL，实现G1机载跨越、俯身与侧身穿越；仿真750回合无接触成功70.27%，50个实体布局完成50次、无接触45次。 | [原文](https://arxiv.org/abs/2609.18732) · [项目页](https://galaxygeneralrobotics.github.io/PASSAGE/) |
-| [Perceptive BFM：面向机器人中心地形的人体运动先验适配](论文逐篇解读/P038.md) | 离线生成地形一致参考并蒸馏学生策略，以局部高度扫描修正人形动作跟踪和地形行走。 | [原文](https://arxiv.org/abs/2606.08059) · [项目页](https://acodedog.github.io/perceptive-bfm/) |
+| [Perceptive BFM：面向机器人中心地形的人体运动先验适配](论文逐篇解读/P038.md) | 离线生成适应地形的示范，训练教师，再把关节目标换算到原始参考下蒸馏给学生。执行时根据局部高程修正脚步，上层仍发送原动作。 | [原文](https://arxiv.org/abs/2606.08059) · [代码](https://github.com/Mondo-Robotics/PMT) · [项目页](https://acodedog.github.io/perceptive-bfm/) |
 | [PHP：基于运动匹配与多教师蒸馏的感知人形跑酷](论文逐篇解读/P133.md) | 以运动匹配拼接人类跑酷技能并蒸馏跟踪专家，按深度和速度命令衔接障碍动作。 | [原文](https://arxiv.org/abs/2602.15827) · [项目页](https://php-parkour.github.io/) |
 | [Perceptive SONIC：在冻结动作先验上学习地形修正](论文逐篇解读/P622.md) | 冻结预训练全身动作先验，通过接触意图监督训练地形残差并蒸馏为深度观测策略以适应复杂地形。 | [原文](https://arxiv.org/abs/2611.35752) · [项目页](https://perceptive-sonic.github.io/) |
 | [RIPPLE：让人形机器人适应会回弹的支撑面](论文逐篇解读/P606.md) | 在可形变弹性地面上学习平衡和起跳，让控制器适应足端接触引起的空间耦合和回弹。 | [原文](https://arxiv.org/abs/2611.34569v1) · [项目页](https://fly-pigTH.github.io/wave_rider/) |
 | [SeeBFM：用局部地形调整步态，沿用平地上的行为指令](论文逐篇解读/P730.md) | 让策略根据局部高度调整步态，同时沿用平地上推断的行为指令。用地形与动作配对的示范微调基座，另训深度到高度的估计器。 | [原文](https://arxiv.org/abs/2612.20633) · [项目页](https://capfab.github.io/seebfm-media/) |
+| [SHADOW：用平地动作学走楼梯，让接触反馈修正落脚前的动作](论文逐篇解读/P749.md) | 从平地示范学习跨地形跟踪，把足底支撑与台阶边缘的误差传回落地前的动作。部署时由深度观测和动作参考共同调整落脚。 | [原文](https://arxiv.org/abs/2612.18505) · [项目页](https://shadow-humanoid.github.io/) |
 | [SOLO：稳定长时全地形感知人形运动](论文逐篇解读/P238.md) | 以查询式地形重建保留落脚相关细节，并用带未来状态分歧信用分配的蒸馏奖励训练仅依赖深度与本体感知的长时运动策略。 | [原文](https://arxiv.org/abs/2608.26583) · [项目页](https://sunpihai-up.github.io/solo/) |
 | [SwingBot：用关键帧引导人形机器人连续换手臂荡](论文逐篇解读/P651.md) | 用逐渐退出的仿生关键帧引导探索，并从本体历史估计换手状态，使人形机器人学会连续横杆臂荡。 | [原文](https://arxiv.org/abs/2609.10283) · [项目页](https://ttbray.github.io/SwingBot/) |
 | [TGI：让世界模型借助已知地形训练足式运动](论文逐篇解读/P628.md) | 在已知仿真地形上查询可微几何，让世界模型只学习机器人对地形的动力学响应并训练感知足式运动策略。 | [原文](https://arxiv.org/abs/2611.41771) · [代码](https://github.com/leggedrobotics/terrain-grounded-imagination) |
@@ -122,7 +123,7 @@
 | [JEPLO](https://github.com/ASIG-X/JEPLO) | 感知运动控制 | 将雷达点云投成深度图，用本体历史补足两次感知更新之间的状态变化。提供 Go2 策略训练、MuJoCo 验证与机载部署代码。 · [解读](论文逐篇解读/P727.md) |
 | [MoRE](https://github.com/TeleHuman/MoRE) | 感知拟人Locomotion | 先以深度相机观测训练复杂地形基础运动策略，再添加潜在残差专家混合模块，用步态命令和多判别器学习走、跑、蹲行与高抬腿等拟人步态。残差作用于基础策略的隐藏层，支持复杂地形上的步态切换。 · [解读](论文逐篇解读/P126.md) |
 | [NEXUS](https://nexus-humanoid.github.io/) | 视觉与地形感知运控 | 生成地形适应参考训练特权教师，再把控制能力蒸馏到读取深度、本体历史与原始人体参考的学生；输出关节位置目标，在G1上执行楼梯、斜坡及全身遥操作。 · [解读](论文逐篇解读/P362.md) |
-| [P-BFM](https://github.com/Roboparty/P-BFM) | 机器人开发与研究 | 把动作参考、目标状态与奖励映射到共享意图空间，再结合深度感知及朝向、速度指令，让同一策略执行地形适应的全身动作。 · [解读](论文逐篇解读/P497.md) |
+| [P-BFM](https://github.com/Roboparty/P-BFM) | 机器人开发与研究 | 把动作参考、目标状态与奖励映射到共享意图空间，再结合深度感知及朝向、速度指令，让同一策略执行地形适应的全身动作。<br>[G1 部署分支](https://github.com/Roboparty/P-BFM/tree/deploy) · [ONNX 模型](https://huggingface.co/xuewang/P-BFM) · [解读](论文逐篇解读/P497.md) |
 | [PASSAGE](https://galaxygeneralrobotics.github.io/PASSAGE/) | 复杂场景人形穿越规划系统 | 以场景对齐动捕训练高度图条件流匹配规划器，由50Hz感知全身跟踪器执行并在冻结跟踪器上进行规划强化学习；面向杂乱场景的无接触人形穿越。 · [解读](论文逐篇解读/P465.md) |
 | [Perceptive Humanoid Parkour](https://php-parkour.github.io/) | 长时感知跑酷 | 拼接长程跑酷参考并训练多个跟踪专家，再蒸馏为接收深度和速度指令的G1策略。 · [解读](论文逐篇解读/P133.md) |
 | [Robot Parkour Learning](https://robot-parkour.github.io/) | 四足感知跑酷 | 以直接配点启发的软动力学约束构建强化学习课程，逐步收紧为硬约束，先训练跑酷专家再蒸馏为深度视觉策略。仓库提供A1/Go2仿真训练配置，以及Go1/Go2板载部署示例，可作感知运动控制参考。 · [解读](论文逐篇解读/P130.md) |
@@ -138,24 +139,27 @@
 
 学习可复用的运动表示，通过潜变量、目标或提示调用与组合行为。
 
-**23** 篇论文／报告 · **8** 个项目
+**26** 篇论文／报告 · **8** 个项目
 
 #### 论文与技术报告
 
 | 论文／报告 | 主要方法与用途 | 原文／代码 |
 | --- | --- | --- |
 | [AdaBFM：用无奖励交互让行为基座适应动力学变化](论文逐篇解读/P736.md) | 固定目标任务向量，根据新环境的状态转移调整各预测器的权重。收集无奖励交互后，还可以继续训练预测器与策略，适应动力学变化。 | [原文](https://arxiv.org/abs/2612.13513) · [项目页](https://aku02.github.io/projects/adabfm/) |
-| [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一起学习动作引起的一步身体变化和目标策略的长期后继表征，兼顾姿态、位置和朝向；可在执行前额外优化动作残差。 | [原文](https://arxiv.org/abs/2610.23127) · [项目页](https://ylyem9x.github.io/BeJEPA-project/) |
-| [CrossBFM：复用行为潜空间，为不同人形机器人训练执行器](论文逐篇解读/P542.md) | 把不同人形本体的行为模型蒸馏到共享潜在空间，让相同的行为指令可接入不同身体的控制器。 | [原文](https://arxiv.org/abs/2609.38087) · [项目页](https://dotandung.github.io/crossbfm/) |
+| [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一起学习动作引起的一步身体变化和目标策略的长期后继表征，兼顾姿态、位置和朝向；可在执行前额外优化动作残差。 | [原文](https://arxiv.org/abs/2610.23127) · [代码](https://github.com/ylyem9x/BeJEPA-project) · [项目页](https://ylyem9x.github.io/BeJEPA-project/) |
+| [CrossBFM：复用行为潜空间，为不同人形机器人训练执行器](论文逐篇解读/P542.md) | 把不同人形本体的行为模型蒸馏到共享潜在空间，让相同的行为指令可接入不同身体的控制器。 | [原文](https://arxiv.org/abs/2609.38087) · [代码](https://github.com/dotandung/crossbfm_code) · [项目页](https://dotandung.github.io/crossbfm/) |
 | [GPC：以离散运动Token预训练可适配的生成式控制器](论文逐篇解读/P159.md) | 将参考动作压成离散Token并训练自回归运动先验，支持角色控制、目标到达和轨迹跟随。 | [原文](https://arxiv.org/abs/2606.29148) · [代码](https://github.com/NVlabs/ProtoMotions) · [项目页](https://yi-shi94.github.io/gpc-page/) |
 | [LATENT：从不完整人体动作片段学习人形网球技能](论文逐篇解读/P376.md) | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 | [原文](https://arxiv.org/abs/2603.12686) · [代码](https://github.com/GalaxyGeneralRobotics/LATENT) · [项目页](https://zzk273.github.io/LATENT/) |
 | [Locomotion-Grounded Humanoid Soccer：任务门控的多向人形踢球技能库](论文逐篇解读/P368.md) | 先训练全向Locomotion基座，再用任务模式门控七个视频重定向踢球技能并蒸馏为单策略；Unitree G1实机验证部分方向，仿真显示多方向覆盖与合并负迁移。 | [原文](https://arxiv.org/abs/2609.38852) |
+| [MetaBFM：从动作反馈辨认动力学，从奖励变化推断新任务](论文逐篇解读/P738.md) | 根据状态和动作历史识别环境变化，用试走得到的奖励更新任务向量。分别控制何时探索、何时按已推断的目标行动。 | [原文](https://arxiv.org/abs/2611.10553) · [代码](https://github.com/UT-Austin-RPL/metabfm) |
 | [P-BFM：基于无监督强化学习的感知行为基座模型](论文逐篇解读/P497.md) | 将跟踪、目标到达和奖励条件编码为地形无关意图，并由深度感知策略通过无监督交互适配地形执行。 | [原文](https://arxiv.org/abs/2610.15833) · [代码](https://github.com/Roboparty/P-BFM) · [项目页](https://roboparty.github.io/P-BFM/) |
 | [Physical Self-Play：足球自我对弈策略](论文逐篇解读/P391.md) | Skild AI在Isaac Sim中以得分为目标训练近期策略版本相互竞赛，让足球策略通过自我对弈形成盘带、护球和抢球行为，再迁移至人形机器人展示。 | [原文](https://skild.ai/blogs/physical-self-play) |
+| [Text2BFM：把长文本拆成可连续执行的行为指令](论文逐篇解读/P740.md) | 将动作示范压缩为与文本对齐的行为计划。分句生成指令，在相邻阶段的重叠区混合，再由同一个冻结策略连续执行。 | [原文](https://arxiv.org/abs/2605.29906v2) |
 | [P³：把边缘策略概率接回VAE与PPO之间](论文逐篇解读/P160.md) | 用矩匹配和潜变量采样估计VAE边缘策略概率，稳定PPO潜变量策略的具身行走训练。 | [原文](https://arxiv.org/abs/2607.25541) · [代码](https://github.com/ylyem9x/P3_Open) |
 | [S-BFM：从稀疏时空目标生成全身过渡](论文逐篇解读/P602.md) | 从目标姿态、世界位置、朝向和到达时间生成自然的全身过渡。 | [原文](https://arxiv.org/abs/2611.27552v1) |
 | [SkillX：人形足球统一多技能策略](论文逐篇解读/P219.md) | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 | [原文](https://arxiv.org/abs/2609.06718) · [项目页](https://yzc0731.github.io/SkillX/) |
 | [SoLO：用单个前视目标驱动潜空间中的路径跟随](论文逐篇解读/P667.md) | 用单个前视位置调用冻结的 PULSE 先验。1,300 条球员轨迹的仿真走廊内完成率首次为 53.7%，允许降速、总计最多尝试 6 次后为 96.1%。 | [原文](https://arxiv.org/abs/2612.14127) · [项目页](https://yhc-1.github.io/SoLO/) |
+| [SphLA：沿球面生成全身控制器的行为指令](论文逐篇解读/P739.md) | 把示范编码成定长行为向量，在球面上生成连续控制指令。文本和视觉语言生成器共用冻结的全身策略，执行时保留身体反馈。 | [原文](https://openreview.net/forum?id=tlx2Fgld7U) · [项目页](https://anonymous.4open.science/r/Anonymous-12F0/index.html) |
 | [BLS：在测试时用奖励排序校正行为基座的任务向量](论文逐篇解读/P735.md) | 用已有样本的奖励排序校正最小二乘求出的任务向量，拉开高低分状态的预测差距，并限制重建奖励偏离初值的幅度。策略权重保持不变。 | [原文](https://arxiv.org/abs/2610.05350) · [代码](https://github.com/EmbodiedAI-NTU/BLS) · [项目页](https://embodiedai-ntu.github.io/BLS/) |
 | [BFM Survey：面向下一代人形全身控制的行为基座模型综述](论文逐篇解读/P070.md) | 按预训练监督、统一接口、适配方式和下游任务梳理人形行为基础模型与全身控制路线。 | [原文](https://arxiv.org/abs/2506.20487) |
 | [BFM：人形机器人行为基座模型](论文逐篇解读/P036.md) | 以物理代理生成行为数据，再用掩码CVAE与在线蒸馏学习多种目标接口下的人形全身动作。 | [原文](https://arxiv.org/abs/2509.13780) · [项目页](https://bfm4humanoid.github.io/) |
@@ -172,14 +176,14 @@
 
 | 项目 | 主要用途 | 功能与特点 |
 | --- | --- | --- |
-| [BFM-Zero](https://github.com/LeCAR-Lab/BFM-Zero) | 可提示行为基座 | 以Forward–Backward表征学习统一任务潜空间，结合运动捕捉示范的潜变量条件策略正则化，训练可提示的全身策略；通过潜变量完成动作跟踪、目标到达与奖励优化，并用少样本潜空间搜索适配任务。 · [解读](论文逐篇解读/P080.md) |
+| [BFM-Zero](https://github.com/LeCAR-Lab/BFM-Zero) | 可提示行为基座 | 从仿真交互中学习状态与行为的长期关系，用动作示范约束姿态。参考运动、目标状态和奖励都能转换为行为指令，还可通过少量试跑修正指令。<br>[独立复测](https://github.com/MotionChallenge-Project/MotionChallenge-bfm-zero) · [解读](论文逐篇解读/P080.md) |
 | [FLD](https://github.com/mit-biomimetics/fld) | 傅里叶潜在动力学运动表示实现 | 用傅里叶潜变量表示周期动作的频率、幅值和相位，再通过潜变量采样构造策略任务并生成运动。 |
 | [LATENT](https://github.com/GalaxyGeneralRobotics/LATENT) | 技能表示与行为基座 | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 · [解读](论文逐篇解读/P376.md) |
 | [Locomotion-Grounded Humanoid Soccer](https://arxiv.org/abs/2609.38852) | 技能表示与行为基座 | 先训练全向Locomotion基座，再用任务模式门控七个视频重定向踢球技能并蒸馏为单策略；Unitree G1实机验证部分方向，仿真显示多方向覆盖与合并负迁移。 · [解读](论文逐篇解读/P368.md) |
 | [Meta Motivo](https://github.com/facebookresearch/metamotivo) | 可提示行为基座 | 在 HumEnv 中用动捕姿态和仿真交互训练 FB-CPR 策略。共享策略可按姿态、参考序列或状态奖励执行动作，配有训练代码、预训练权重和推理示例。 · [解读](论文逐篇解读/P729.md) |
 | [PULSE](https://github.com/ZhengyiLuo/PULSE) | 生成式潜空间动作表示与层级控制 | 通过变分信息瓶颈，将运动模仿控制器编码为32维动作潜空间，并学习本体感知条件先验；高层强化学习策略输出潜变量，由低层控制器执行任务。 · [解读](论文逐篇解读/P027.md) |
 | [SkillX](https://yzc0731.github.io/SkillX/) | 技能表示与行为基座 | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 · [解读](论文逐篇解读/P219.md) |
-| [UFO](https://github.com/Roboparty/UFO) | 无监督人形行为框架 | 在 mjlab 中训练可按跟踪、目标或奖励调用的全身策略。G1、RP1.3 提供 FB-CPR-Aux 与 TeCH 配置，RPO 的基线采用 FB-CPR-Aux。 |
+| [UFO](https://github.com/Roboparty/UFO) | 无监督人形行为框架 | 在 mjlab 中训练可按跟踪、目标或奖励调用的全身策略。G1、RP1.3 提供 FB-CPR-Aux 与 TeCH 配置，RPO 的基线采用 FB-CPR-Aux。<br>[动作数据](https://huggingface.co/datasets/xuewang/UFO-MotionData) · [G1 策略](https://huggingface.co/xuewang/ufo-g1-policy) · [RPO 策略](https://huggingface.co/xuewang/ufo-rpo-policy) |
 
 [返回本页导航](#本页导航)
 
