@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generator": "build_public_release.py",
-  "content_file_count": 1005,
+  "content_file_count": 1027,
   "operational_file_count": 6,
   "files": [
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": ".github/scripts/validate_public_tree.py",
-      "size": 31991,
-      "sha256": "6f49c5a5014a0c5958cf49a29c66bd0cd5944f4f7303e259005a20cabcd140e1"
+      "size": 32277,
+      "sha256": "056b053df8a94a99378eb8d83492167a1065935d8a113de13b4ec818ed3b3e21"
     },
     {
       "path": ".github/workflows/public-release-check.yml",
@@ -56,23 +56,23 @@
     },
     {
       "path": "README.md",
-      "size": 35132,
-      "sha256": "0fbeaed1102ddf54fccb6ded8f5f14e9988edcda85331c5d8bb3564e4706b2d5"
+      "size": 35469,
+      "sha256": "e55a424f8d481459b4e69f09e2c4b0588bcbb50c220d4083eef3951e28475b37"
     },
     {
       "path": "全部资料目录.md",
-      "size": 124710,
-      "sha256": "5fd376ef8b7669063558c797eb3092f13f22c5d60d9cdd016876739e90642171"
+      "size": 127856,
+      "sha256": "82be64a6a52bed9dabc6b2d78ce68387cae70b2ab27d94b457bb77a320eddc19"
     },
     {
       "path": "公司与产品主表.md",
-      "size": 134227,
-      "sha256": "8c9fad6114bbc43973cc0aadcd142bd84428a42f1255095300f78c53ebd7bad3"
+      "size": 134537,
+      "sha256": "50f650507692a4d4ae19bc9f75859806eb3e1ff5f9521855c0028589f889d6ca"
     },
     {
       "path": "具身智能公司的开源项目.md",
-      "size": 148707,
-      "sha256": "adad54e7d19fddfcfa54cce6498a9d389040b72eed5f59c1b38b2a80633a5d53"
+      "size": 149681,
+      "sha256": "1260b7555571958be2bca78bb6ba6332336b0da825654b674ba9cf494c9e5390"
     },
     {
       "path": "强化学习开发者必备开源资料/README.md",
@@ -86,48 +86,48 @@
     },
     {
       "path": "技术与研究/01_动作数据与重定向.md",
-      "size": 45261,
-      "sha256": "f3685157c8c5ca4849f0e03bc973cc64beccb95343f8221b5d2d9861d6876279"
+      "size": 45655,
+      "sha256": "812178f96a96f180e1306fa5b2366a6f44750f0256d121629a2b20eaaace8269"
     },
     {
       "path": "技术与研究/02_Locomotion与运动先验.md",
-      "size": 59095,
-      "sha256": "af59c0116be900880cf7a167d8c93b4f16ca22c10600fe04e58318d3c15bfd34"
+      "size": 60909,
+      "sha256": "3084610278352c1405e8d0571589e34dea0b430cf86c13ea7530c1cebee43f26"
     },
     {
       "path": "技术与研究/03_动作跟踪与全身控制.md",
-      "size": 50300,
-      "sha256": "29a74f5002bfab66dc9d9a99e7aefbf2f60a38dc902641b6685f2da0ba769ca0"
+      "size": 55610,
+      "sha256": "a3c190ae092191a4362c209c9c88db229ad60064bf03480baf6e3d6b78837894"
     },
     {
       "path": "技术与研究/04_LocoManip.md",
-      "size": 64002,
-      "sha256": "be72fe6b83f099a06a84dfeb6e3a83d8f750ea14889837378e2444f43a160628"
+      "size": 65652,
+      "sha256": "f61948674ee8ff50a0d6d292bb902a0f7c9391e73af3d695827de4707a0f1848"
     },
     {
       "path": "技术与研究/05_世界模型VLA与Agent.md",
-      "size": 195539,
-      "sha256": "39766e5787888b90a023b3e3a4fc427cf45ef37c581012e7671e27f94bea37ed"
+      "size": 197280,
+      "sha256": "cbe06383327bd94c13688cce9b18d8f3c2eff9ac21dd83685eb1bb2d3101c013"
     },
     {
       "path": "技术与研究/06_工程与实机部署.md",
-      "size": 120674,
-      "sha256": "7dbf33440c5fbc490c91050e148046d48927d7e8e10e64ee65c65b303fe4b360"
+      "size": 121515,
+      "sha256": "a22b5968acbaa3a67f8cff96e874af54989e3b72a8af298fcca94df603fd1012"
     },
     {
       "path": "技术与研究/README.md",
-      "size": 17283,
-      "sha256": "0765feef46f0c57635f60fdb553eb7009244232c95bcf7ae98d70be4d7f58f6c"
+      "size": 19099,
+      "sha256": "7f2b77d3b8b6f3506b3895851957070756c0d461f3de8ec11b3f53ba35b7d474"
     },
     {
       "path": "技术与研究/专题_JEPA与机器人运动控制.md",
-      "size": 16262,
-      "sha256": "0eda46a83065871508b6dc7e4ea7162cc9d791e8220a8e47d8c9c1ee082e2448"
+      "size": 17116,
+      "sha256": "1be24dcaca4187f8dea66ab9e3985595477ea73abdbd8ec72d6ffe4b77caa1aa"
     },
     {
       "path": "技术与研究/专题_RUA与机器人自主执行.md",
-      "size": 9392,
-      "sha256": "734793043c8d710aeee2909dfe82213e2b60aa9e0d4c13463e71bafff7287012"
+      "size": 10458,
+      "sha256": "31418cd3b8ae748184e918e7301705ad712773e3f142ccd711a7897636b7c75d"
     },
     {
       "path": "技术与研究/专题_世界模型VLA与WAM.md",
@@ -141,13 +141,13 @@
     },
     {
       "path": "技术与研究/专题_具身模型后训练与强化学习.md",
-      "size": 12150,
-      "sha256": "7f99f76609b0538a19dc6ef39230ab75076d73c76f9632c7b447775b3c0d7df6"
+      "size": 13050,
+      "sha256": "39235e97a993cf8737af9119f14a2ef00e8f4b19885ea1ad53bd36c1107e9e3f"
     },
     {
       "path": "技术与研究/专题_动力学世界模型与运动控制.md",
-      "size": 11086,
-      "sha256": "7a8d091c63ebcf0651dd5fc99665832cc590df5035925f7bf3eb5ddbc37fbbdd"
+      "size": 12599,
+      "sha256": "3a9e59deff06fd8dddfa077ca670ca2631421fc690ad859e1dffb685c5e6a445"
     },
     {
       "path": "技术与研究/专题_球类运动与动态物体交互.md",
@@ -156,8 +156,8 @@
     },
     {
       "path": "技术与研究/专题_视觉运控与场景交互.md",
-      "size": 13975,
-      "sha256": "f4b74c17e23d74189131ca7282b4a3a4933fc7767da729ef7981e0001ac360b2"
+      "size": 15552,
+      "sha256": "0a08d24a7464395a64aba00246c8ac04b026e5f08908d169fea08ff1341fdb24"
     },
     {
       "path": "技术与研究/专题_触觉与接触智能.md",
@@ -166,8 +166,8 @@
     },
     {
       "path": "技术与研究/专题_运控基模与调用路线.md",
-      "size": 27265,
-      "sha256": "a5615ec5643904f26302f13b222118a7da7d023d90463b996e36d2a9722350ea"
+      "size": 37353,
+      "sha256": "3d9f9321588f2901e4508e6e876955cbe8b80aab6e9b45fcf4f67698271ffcef"
     },
     {
       "path": "技术与研究/双轮足机器人训练开源方案表.md",
@@ -176,28 +176,28 @@
     },
     {
       "path": "技术与研究/研究方向_世界模型与通用动作策略.md",
-      "size": 175715,
-      "sha256": "899175755684d0d0b28223e0385acebd68ff14dca02c478e2afa34bfc25f3589"
+      "size": 176501,
+      "sha256": "8855795a51c805d6d1eaa77469e50e896df5b55a7f62b49bd1a4bb7f5d5741a0"
     },
     {
       "path": "技术与研究/研究方向_任务规划与长程自主执行.md",
-      "size": 58270,
-      "sha256": "265d2090d4df1c80d7f4599958d54a7639159f40781bd0893cb83a2f8200a0e5"
+      "size": 60826,
+      "sha256": "1a311b3410f927e51f3aa735907af7b8874a0162b65401a13e46685a0538e4d4"
     },
     {
       "path": "技术与研究/研究方向_动作数据与跨本体迁移.md",
-      "size": 70317,
-      "sha256": "e424165585eab86dcacbd645a00c3950064562c15c65de1ce1011349a73cbcf3"
+      "size": 71106,
+      "sha256": "bcc2ef2c86b026d883a84afe6760bcc6c371a74f57f596f5ba8153498941c683"
     },
     {
       "path": "技术与研究/研究方向_物体交互与全身操作.md",
-      "size": 92616,
-      "sha256": "ea30ceec41d65bae7ac53f4f29b7edc7db4ff353ba3ee89bec464671537dc35a"
+      "size": 95774,
+      "sha256": "c73e8f45b67c68029f0837809a199f9b54c6c49681b477e9b5c6e878be8e0f80"
     },
     {
       "path": "技术与研究/研究方向_运动控制与全身行为.md",
-      "size": 135772,
-      "sha256": "aa08ad4648fc48933b87aeb9813927c63081f5fc74a5fb4955ba9ed55694d50c"
+      "size": 150466,
+      "sha256": "ad82ee21f2933889eae109469863ee29dc065ac89b8f46bd458523ce50b33390"
     },
     {
       "path": "技术与研究/许可/CC-BY-NC-SA-4.0.txt",
@@ -381,8 +381,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P035.md",
-      "size": 7401,
-      "sha256": "0fa002ea1bf727dac23239d7f8cd8ff100352f8a76d72b5d8888b294ef65a8fb"
+      "size": 9328,
+      "sha256": "024ba238a94e6ecc77d94f69f4af62742217b3a588c5d84733d362c9d340fd6e"
     },
     {
       "path": "技术与研究/论文逐篇解读/P036.md",
@@ -451,8 +451,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P049.md",
-      "size": 4360,
-      "sha256": "fe7b1fa94ed45809d2f15b31e8040cfa4383628e584da416cdeed40692d2c622"
+      "size": 4447,
+      "sha256": "034c3368e1c3951144659dd79cc9dc1b6fb1c46fefae4122377922f2bce5a882"
     },
     {
       "path": "技术与研究/论文逐篇解读/P050.md",
@@ -891,8 +891,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P137.md",
-      "size": 3232,
-      "sha256": "c5bc19a3b240bb1d750310dd1132ac096a2f5bed21cfb0ab1ad084b1606fef0f"
+      "size": 4562,
+      "sha256": "93934596e00e56be8be37716351f8008453ce35b95215683bb15631041413a32"
     },
     {
       "path": "技术与研究/论文逐篇解读/P138.md",
@@ -981,8 +981,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P155.md",
-      "size": 4534,
-      "sha256": "7abf281dbce3e2f136335ef04f8f317a76a60cf4faeb48c01d85ced5ed81923f"
+      "size": 4642,
+      "sha256": "2fa4c98295631289e03d3d3a289fd0ae7b607ea2a3453fa4c93b7588dd082b31"
     },
     {
       "path": "技术与研究/论文逐篇解读/P156.md",
@@ -1776,8 +1776,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P315.md",
-      "size": 5631,
-      "sha256": "4fe4636a8a21dc07d753a2eec676b45ce9e62bf7e7700693303c09caf2171690"
+      "size": 5766,
+      "sha256": "74cf0f0c8a0ead4f0fb118ac74cc72e37abd26b71127314ded4f095e4b8a72f1"
     },
     {
       "path": "技术与研究/论文逐篇解读/P316.md",
@@ -2676,8 +2676,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P498.md",
-      "size": 5648,
-      "sha256": "f7319960fda2e3fec07ee1a4b89ed6a220adfc39f642dd2f4552eb0267c34da9"
+      "size": 5770,
+      "sha256": "aeb9a269c589679f70dd7110099823fe2674fa97c93cb3fa64b29dfad6b87976"
     },
     {
       "path": "技术与研究/论文逐篇解读/P499.md",
@@ -2721,8 +2721,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P507.md",
-      "size": 5051,
-      "sha256": "a3ea740830f792e153d3f715f2d2410090ff32dd16dbda3d3b9de7673637bcbe"
+      "size": 5963,
+      "sha256": "63c37106ef65668b46fb729cce63b0800987d57fe211ba4d0d2356f0300571e1"
     },
     {
       "path": "技术与研究/论文逐篇解读/P508.md",
@@ -2776,8 +2776,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P518.md",
-      "size": 3317,
-      "sha256": "9fb4cfbcf95ba459a171423dd2148eca6fe2ed210b45af4e9770ec671f51c6d0"
+      "size": 4347,
+      "sha256": "5ab0913a35738a83b95d34a9f000cb1a6e7ef88ee6620b98f74ee7b0d55fb601"
     },
     {
       "path": "技术与研究/论文逐篇解读/P519.md",
@@ -2791,8 +2791,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P521.md",
-      "size": 5100,
-      "sha256": "a9dd3a90d652946a2680d45d440bb0110fed91c7a4efd6d887f4dd9672dd28ea"
+      "size": 5228,
+      "sha256": "4830c76acc5e5327e23832e244d19fff50c583bb3e79a67e6792c23c8db6f33f"
     },
     {
       "path": "技术与研究/论文逐篇解读/P522.md",
@@ -2911,8 +2911,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P545.md",
-      "size": 4112,
-      "sha256": "f41fb9fdc447507e56b3a5a9026023d61618ed4651119d3693abede0859e48f9"
+      "size": 4244,
+      "sha256": "b98eef1f0a70974af9d806963633e485cbbc62ed22550ec80120a2cd4f0aa48f"
     },
     {
       "path": "技术与研究/论文逐篇解读/P546.md",
@@ -3491,8 +3491,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P661.md",
-      "size": 3802,
-      "sha256": "6730a6ef3ff44ccb823a768d141894eddd512e912cc458b0907a644cf829bcda"
+      "size": 3904,
+      "sha256": "6c846e4a853cae497574123a48d523df7647d9c163c1a8b832d353be792a1ced"
     },
     {
       "path": "技术与研究/论文逐篇解读/P662.md",
@@ -3531,8 +3531,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P669.md",
-      "size": 4358,
-      "sha256": "8dbf4d46004febb1618a6eaad60f88608a11e892d93419c77d4a860cafff4ba9"
+      "size": 4478,
+      "sha256": "4d3929acc508887e83ba9124c70b2cdab6a2579b7e132f367b048e5f3d919da7"
     },
     {
       "path": "技术与研究/论文逐篇解读/P670.md",
@@ -3636,8 +3636,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P690.md",
-      "size": 4694,
-      "sha256": "9d3337bb94cd24d05a54d10a6cd6cd795e91c999a7db9a112fe63eb8b4183cf4"
+      "size": 4809,
+      "sha256": "13bae25c809d36098888836d0fb4e31969e647b988d63e66c530d53ac4d8f1ec"
     },
     {
       "path": "技术与研究/论文逐篇解读/P691.md",
@@ -3661,8 +3661,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P695.md",
-      "size": 4351,
-      "sha256": "54b471c0a2b38cdd3cfb4669136bd9188d84cda9d414129e091f47a614a203a7"
+      "size": 4462,
+      "sha256": "7c5dbd1dc4e13be3ffdc55ba1c8f6713e2ce11093a30f52ccb98932de3fc307d"
     },
     {
       "path": "技术与研究/论文逐篇解读/P696.md",
@@ -3871,8 +3871,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P737.md",
-      "size": 5637,
-      "sha256": "5e420a8d5f3e258ac5db397e88bebf0021cf887e898aaaa4f642109fd61fa21e"
+      "size": 5741,
+      "sha256": "8d9e93f9c80c4509c1198d4d4a1cae6840444961ff03aaeeaed1d27957b653d3"
     },
     {
       "path": "技术与研究/论文逐篇解读/P738.md",
@@ -3886,8 +3886,8 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P740.md",
-      "size": 3925,
-      "sha256": "e111e4639da90f8737237a66d2c95a3f56f5496c904fb9bba6da491eb37a239a"
+      "size": 4663,
+      "sha256": "d920ba64c2557e7030a9f92cd2550104dded4d308eae12025c04ec6f7809b3af"
     },
     {
       "path": "技术与研究/论文逐篇解读/P741.md",
@@ -3911,18 +3911,18 @@
     },
     {
       "path": "技术与研究/论文逐篇解读/P745.md",
-      "size": 6312,
-      "sha256": "6ee09dfc2e7020cf3d63bece9c76873f31406fe2ec1b145b920fa5e9a562a226"
+      "size": 6421,
+      "sha256": "3dfb28086b51b9f954fa9e25e3e6236e035c8c1ebc29aa19410516d3d8c883d5"
     },
     {
       "path": "技术与研究/论文逐篇解读/P746.md",
-      "size": 5720,
-      "sha256": "38ce04672b3c7a53dc72adcc8585650559c1c6fe73002743d2d30f20fc99229e"
+      "size": 6697,
+      "sha256": "4179f8a5f1aaa78d307c0e601b7f7150a4cd5cb6bd2e50bd38eb35f412202570"
     },
     {
       "path": "技术与研究/论文逐篇解读/P747.md",
-      "size": 5758,
-      "sha256": "c0c2799956be50f2c60c5b4de03e74b0e6aad9c33f62affc983d8b01cf308756"
+      "size": 6913,
+      "sha256": "028c32e3199f980fc5c4587eb84f46ff1fa524f5cda1c8073fdb8d35e68d1262"
     },
     {
       "path": "技术与研究/论文逐篇解读/P748.md",
@@ -3940,9 +3940,119 @@
       "sha256": "cb94e3ba2d0738d5ed58a33d855c26e9954a77716bd8510a40881458dc35cfeb"
     },
     {
+      "path": "技术与研究/论文逐篇解读/P751.md",
+      "size": 5435,
+      "sha256": "4e774b729512195bb8c8b7b822855dda9394a342dc9e0462b1e2c8eae1ac8544"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P752.md",
+      "size": 5795,
+      "sha256": "0bd78027bc550e14d818d8aae846a24035284ce6c1836159f18bf888aa0a81b3"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P753.md",
+      "size": 5028,
+      "sha256": "a74cd1786e28cc5fae6c87350b53cb7f2250b5ac8688e598a25a572db36711af"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P754.md",
+      "size": 5674,
+      "sha256": "6ddca5e740970e723f28c626933c2eb41f8b0b21b2e0b2b314300fc5b04ea4b5"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P755.md",
+      "size": 5765,
+      "sha256": "02a8a6884fa8f533ce9d80a0c9f3546ac8685e9094495352e20195b1c032d4e1"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P756.md",
+      "size": 5858,
+      "sha256": "131ab70779385460262b61c15d36ef4adce9a3f2aea912029e958e095b687ce0"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P757.md",
+      "size": 6079,
+      "sha256": "dcff662fac72422a259c56eb6a6c1cd0e9323679c00087834edd2df339660393"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P758.md",
+      "size": 5718,
+      "sha256": "7142d03a24292e80c2423f717e840cd8e281f390997d8ca59ec3251ed5804f4c"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P759.md",
+      "size": 6073,
+      "sha256": "e615f3be7830e00dbd25383cb171be577bccbc80a146d67882e23817dbd69eeb"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P760.md",
+      "size": 6047,
+      "sha256": "291da23a93b450d794166045c5cf17f9ac8bd23fa7400c294318624c9a2d23d9"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P761.md",
+      "size": 5305,
+      "sha256": "6887649c0e435b56423c10cc7df25f4fcb43fc3b41a821c4628e6abacc50b43f"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P762.md",
+      "size": 5487,
+      "sha256": "b03753b14ce0752f19ac9ab2f19cf54fcf3878ec876678e4eff89248119c4b79"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P763.md",
+      "size": 4944,
+      "sha256": "abeda051a2435f3f1b66dfcb2c5754df5e2729a641cb0c780fae6672275578ab"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P764.md",
+      "size": 5913,
+      "sha256": "f184bbe132562fef8cdc33078d3b905115f8ac103761ae3005ec1ee5d75934e5"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P765.md",
+      "size": 5687,
+      "sha256": "20be8a354301eeade2bd7bf06dc7e976f8a9b0b8ee7a4b8b0b11b75a217bb62a"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P766.md",
+      "size": 5438,
+      "sha256": "92a48d2bc29fbdc5c26862cc3bf3d6b8946f67c35b190ebcc543c58114f6b518"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P767.md",
+      "size": 5318,
+      "sha256": "2a3317e58f9ad4adabea2686f3dacc969cb33f9d30e9dfb17fc46f9d976da2cc"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P768.md",
+      "size": 6029,
+      "sha256": "5f24a294f7b42274eb1f1506c7dea2bfda52a7d08074604146582cdd8b68bd10"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P769.md",
+      "size": 5521,
+      "sha256": "656ac9818c8fcb014251ba4a17afa48c32720e29cd9265a873e7afa3b237d5ab"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P770.md",
+      "size": 6048,
+      "sha256": "8a9781db95cc5c77e2fddb38e341f39e8cb50f5bcfc60b8c48cf4f7a8847ccf6"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P771.md",
+      "size": 4720,
+      "sha256": "a6aad820b6fde976d8d6a329c052f2029acb72b17167bd3f4da22c17c6badec8"
+    },
+    {
+      "path": "技术与研究/论文逐篇解读/P772.md",
+      "size": 5243,
+      "sha256": "3a8e1f669b7da1df65d6530b5a3c8d7f705e23f32924c4c9f02da881e27d26f3"
+    },
+    {
       "path": "技术与研究/论文逐篇解读/README.md",
-      "size": 184848,
-      "sha256": "5d5535df8b467fde789b519a1271270205dae72cbf34c6cd637322a6ff219877"
+      "size": 191407,
+      "sha256": "6b2c65fd57fb4dd7980e8208102efb2ffcf9ab2f4ffda34e5593e609e0ff0144"
     },
     {
       "path": "技术与研究/论文逐篇解读/论文原图/P001_figure.png",

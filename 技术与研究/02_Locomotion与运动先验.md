@@ -8,7 +8,7 @@
 
 > 自主移动、地形适应与运动先验，汇总相关论文、方法与项目。
 
-当前收录 **91** 篇论文／技术报告、**81** 个项目、**1** 门课程。
+当前收录 **92** 篇论文／技术报告、**84** 个项目、**1** 门课程。
 
 ## 本页导航
 
@@ -67,7 +67,7 @@
 
 利用视觉与地形信息调整运动，涵盖落脚、越障、跑酷和目标驱动移动。
 
-**35** 篇论文／报告 · **19** 个项目
+**35** 篇论文／报告 · **20** 个项目
 
 #### 论文与技术报告
 
@@ -118,6 +118,7 @@
 | [Deep Whole-Body Parkour](https://project-instinct.github.io/deep-whole-body-parkour/) | 感知全身动作跟踪 | 将地形感知接入参考动作跟踪，以动作地形配对、深度修正和影子跟踪训练G1全身跑酷策略。 · [解读](论文逐篇解读/P020.md) |
 | [DODGER](https://github.com/psh0823/dodger) | 视觉与地形感知运控 | 训练阶段将动态抛物控制屏障函数（DPCBF）安全约束转为策略引导回报，策略依自身动作采样学习并输出导航命令供低层控制器跟踪；MuJoCo全身仿真和Unitree G1激光雷达实机验证动态避障。 · [解读](论文逐篇解读/P367.md) |
 | [Generate, Track, Improve](https://zolkin1.github.io/generate-track-improve/) | 视觉与地形感知运控 | 以深度条件流匹配生成全身参考、CLF-RL跟踪器执行，并用结构化搜索与AWR微调生成器，改善未见地形通过和技能选择。 · [解读](论文逐篇解读/P215.md) |
+| [GeoBFM](https://github.com/sheepice/GeoBFM) | 视觉适配 | 用本体反馈和速度命令从两帧单目 RGB 图像提取落脚区域的几何特征，通过低秩适配器调节冻结的 SONIC。训练时另用局部地形高度监督视觉分支。 [项目页](https://sheepice.github.io/GeoBFM/) · [许可说明](https://github.com/sheepice/GeoBFM/blob/main/LICENSE.md)：原始代码尚未授予开源许可。 |
 | [Hiking in the Wild](https://project-instinct.github.io/hiking-in-the-wild/) | 感知人形徒步 | 从原始深度生成G1动作，并以地形边缘、足部安全约束和平坦落脚区采样处理野外徒步。 · [解读](论文逐篇解读/P132.md) |
 | [Humanoid Parkour Learning](https://humanoid4parkour.github.io/) | 人形感知跑酷 | 以深度图和全身关节动作策略控制人形机器人跨越连续障碍，提供跑酷任务与对照实现。 · [解读](论文逐篇解读/P016.md) |
 | [JEPLO](https://github.com/ASIG-X/JEPLO) | 感知运动控制 | 将雷达点云投成深度图，用本体历史补足两次感知更新之间的状态变化。提供 Go2 策略训练、MuJoCo 验证与机载部署代码。 · [解读](论文逐篇解读/P727.md) |
@@ -139,7 +140,7 @@
 
 学习可复用的运动表示，通过潜变量、目标或提示调用与组合行为。
 
-**26** 篇论文／报告 · **8** 个项目
+**27** 篇论文／报告 · **9** 个项目
 
 #### 论文与技术报告
 
@@ -149,12 +150,13 @@
 | [BeJEPA：用行为世界模型同时追踪姿态和世界位姿](论文逐篇解读/P521.md) | 一起学习动作引起的一步身体变化和目标策略的长期后继表征，兼顾姿态、位置和朝向；可在执行前额外优化动作残差。 | [原文](https://arxiv.org/abs/2610.23127) · [代码](https://github.com/ylyem9x/BeJEPA-project) · [项目页](https://ylyem9x.github.io/BeJEPA-project/) |
 | [CrossBFM：复用行为潜空间，为不同人形机器人训练执行器](论文逐篇解读/P542.md) | 把不同人形本体的行为模型蒸馏到共享潜在空间，让相同的行为指令可接入不同身体的控制器。 | [原文](https://arxiv.org/abs/2609.38087) · [代码](https://github.com/dotandung/crossbfm_code) · [项目页](https://dotandung.github.io/crossbfm/) |
 | [GPC：以离散运动Token预训练可适配的生成式控制器](论文逐篇解读/P159.md) | 将参考动作压成离散Token并训练自回归运动先验，支持角色控制、目标到达和轨迹跟随。 | [原文](https://arxiv.org/abs/2606.29148) · [代码](https://github.com/NVlabs/ProtoMotions) · [项目页](https://yi-shi94.github.io/gpc-page/) |
+| [LatentBFM：用共享参考度量把姿态、动作和奖励换算成全身控制指令](论文逐篇解读/P751.md) | 用时序差分预测未来隐特征，训练和调用共用一套任务度量。冻结全身策略后，同一接口能接收姿态目标、参考动作和状态奖励。 | [原文](https://arxiv.org/abs/2612.39159) |
 | [LATENT：从不完整人体动作片段学习人形网球技能](论文逐篇解读/P376.md) | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 | [原文](https://arxiv.org/abs/2603.12686) · [代码](https://github.com/GalaxyGeneralRobotics/LATENT) · [项目页](https://zzk273.github.io/LATENT/) |
 | [Locomotion-Grounded Humanoid Soccer：任务门控的多向人形踢球技能库](论文逐篇解读/P368.md) | 先训练全向Locomotion基座，再用任务模式门控七个视频重定向踢球技能并蒸馏为单策略；Unitree G1实机验证部分方向，仿真显示多方向覆盖与合并负迁移。 | [原文](https://arxiv.org/abs/2609.38852) |
 | [MetaBFM：从动作反馈辨认动力学，从奖励变化推断新任务](论文逐篇解读/P738.md) | 根据状态和动作历史识别环境变化，用试走得到的奖励更新任务向量。分别控制何时探索、何时按已推断的目标行动。 | [原文](https://arxiv.org/abs/2611.10553) · [代码](https://github.com/UT-Austin-RPL/metabfm) |
 | [P-BFM：基于无监督强化学习的感知行为基座模型](论文逐篇解读/P497.md) | 将跟踪、目标到达和奖励条件编码为地形无关意图，并由深度感知策略通过无监督交互适配地形执行。 | [原文](https://arxiv.org/abs/2610.15833) · [代码](https://github.com/Roboparty/P-BFM) · [项目页](https://roboparty.github.io/P-BFM/) |
 | [Physical Self-Play：足球自我对弈策略](论文逐篇解读/P391.md) | Skild AI在Isaac Sim中以得分为目标训练近期策略版本相互竞赛，让足球策略通过自我对弈形成盘带、护球和抢球行为，再迁移至人形机器人展示。 | [原文](https://skild.ai/blogs/physical-self-play) |
-| [Text2BFM：把长文本拆成可连续执行的行为指令](论文逐篇解读/P740.md) | 将动作示范压缩为与文本对齐的行为计划。分句生成指令，在相邻阶段的重叠区混合，再由同一个冻结策略连续执行。 | [原文](https://arxiv.org/abs/2605.29906v2) |
+| [Text2BFM：把长文本拆成可连续执行的行为指令](论文逐篇解读/P740.md) | 将动作示范压缩为与文本对齐的行为计划。分句生成指令，在相邻阶段的重叠区混合，再由同一个冻结策略连续执行。 | [原文](https://arxiv.org/abs/2605.29906v2) · [代码](https://github.com/Niko-shvets/Text2BFM) |
 | [P³：把边缘策略概率接回VAE与PPO之间](论文逐篇解读/P160.md) | 用矩匹配和潜变量采样估计VAE边缘策略概率，稳定PPO潜变量策略的具身行走训练。 | [原文](https://arxiv.org/abs/2607.25541) · [代码](https://github.com/ylyem9x/P3_Open) |
 | [S-BFM：从稀疏时空目标生成全身过渡](论文逐篇解读/P602.md) | 从目标姿态、世界位置、朝向和到达时间生成自然的全身过渡。 | [原文](https://arxiv.org/abs/2611.27552v1) |
 | [SkillX：人形足球统一多技能策略](论文逐篇解读/P219.md) | 以单一命令条件Actor配合技能专属对抗先验、价值头和球物体时序编码器，学习带球、停球、射门及其转换。 | [原文](https://arxiv.org/abs/2609.06718) · [项目页](https://yzc0731.github.io/SkillX/) |
@@ -177,6 +179,7 @@
 | 项目 | 主要用途 | 功能与特点 |
 | --- | --- | --- |
 | [BFM-Zero](https://github.com/LeCAR-Lab/BFM-Zero) | 可提示行为基座 | 从仿真交互中学习状态与行为的长期关系，用动作示范约束姿态。参考运动、目标状态和奖励都能转换为行为指令，还可通过少量试跑修正指令。<br>[独立复测](https://github.com/MotionChallenge-Project/MotionChallenge-bfm-zero) · [解读](论文逐篇解读/P080.md) |
+| [Extreme BFM](https://zhuochw.github.io/Extreme-BFM/) | 行为基座 | 浙江大学与镜识科技用仿真中记录的状态转移学习行为表征与动力学模型。在冻结的模型中展开 32 步，同时用逐帧跟踪和固定目标的回报训练一个全身策略，执行时从本体历史与任务向量输出关节目标。 [项目材料](https://github.com/zhuochw/Extreme-BFM) |
 | [FLD](https://github.com/mit-biomimetics/fld) | 傅里叶潜在动力学运动表示实现 | 用傅里叶潜变量表示周期动作的频率、幅值和相位，再通过潜变量采样构造策略任务并生成运动。 |
 | [LATENT](https://github.com/GalaxyGeneralRobotics/LATENT) | 技能表示与行为基座 | 五小时不完整网球动捕片段学习可纠正潜动作，由PPO高层策略组合步法、击球和腕部修正；G1在随机来球仿真及动捕支持的真机对打中完成回球，并分别评估正反手与前后场表现。 · [解读](论文逐篇解读/P376.md) |
 | [Locomotion-Grounded Humanoid Soccer](https://arxiv.org/abs/2609.38852) | 技能表示与行为基座 | 先训练全向Locomotion基座，再用任务模式门控七个视频重定向踢球技能并蒸馏为单策略；Unitree G1实机验证部分方向，仿真显示多方向覆盖与合并负迁移。 · [解读](论文逐篇解读/P368.md) |
@@ -221,7 +224,7 @@
 
 各厂商与社区的训练实现，涵盖人形、四足、双轮足及多本体任务配置。
 
-**2** 篇论文／报告 · **41** 个项目
+**2** 篇论文／报告 · **42** 个项目
 
 #### 论文与技术报告
 
@@ -239,6 +242,7 @@
 | [atom-locomotion-training](https://github.com/embodied-dobot/atom-locomotion-training) | 强化学习训练框架 | 提供ATOM人形机器人的Locomotion强化学习训练环境、任务配置与策略训练入口。 |
 | [Booster Gym](https://github.com/BoosterRobotics/booster_gym) | 人形RL训练与部署 | Booster T1与K1的训练部署项目，连接Isaac Gym或Isaac Lab、MuJoCo、Webots及机器人接口。 · [解读](论文逐篇解读/P413.md) |
 | [booster_train](https://github.com/BoosterRobotics/booster_train) | 强化学习训练框架 | 基于Isaac Lab为Booster T2、T1、K1训练强化学习任务，仓库集成适配这些机器人动作跟踪的BeyondMimic框架，并提供训练、策略播放和TorchScript/ONNX导出，供booster_deploy在MuJoCo或真机运行。 |
+| [Cyclotron](https://github.com/asimovinc/cyclotron) | Asimov人形行走训练基线 | 原名 isaac_asimov。用 Isaac Lab 训练 Asimov 1 的 PPO 或 AMP 速度跟踪策略，支持单卡与分布式训练、导出 ONNX、回放及基准测试。 |
 | [DeepRobotics RL Training](https://github.com/DeepRoboticsLab/RL_Training) | 云深处多本体强化学习训练框架 | 在Isaac Lab为Lite3、M20和DR02配置速度跟踪或AMP任务，统一RSL-RL训练、回放与多GPU入口。 |
 | [engineai_amp](https://github.com/engineai-robotics/engineai_amp) | 强化学习训练框架 | 当前EngineAI-Lab面向PM01提供Isaac Lab平地速度跟踪和AMP动作模仿训练，策略按固定关节顺序输出23维位置动作，经分关节缩放、默认姿态偏置和带延迟PD执行器作用于双腿、腰及双臂。AMP判别器用动作数据提供训练期风格奖励，部署策略沿ONNX转MNN路径接入EngineAI硬件SDK。 |
 | [fourier_lab](https://github.com/FFTAI/fourier_lab) | 强化学习训练框架 | 基于Isaac Lab为Fourier GR2T2V2与GR3v2_1_1/PPV系列人形资产提供速度跟踪和全身控制训练任务，含lower/full WBC配置、地形/奖励/随机化环境以及rsl_rl训练和play入口。 |
@@ -247,7 +251,6 @@
 | [humanoid-rl-isaaclab](https://github.com/limxdynamics/humanoid-rl-isaaclab) | Oli速度控制PPO训练 | 基于Isaac Lab为LimX Oli提供RSL-RL PPO速度控制训练环境与train/play脚本；已读任务为LimX-Oli-31dof-Velocity，配置机器人资产、速度命令、地形、观测与奖励。 |
 | [InternRobotics运动控制开源生态](https://github.com/InternRobotics) | 研究生态/项目合集 | 汇集InternRobotics组织下的运动控制项目：HIMLoco提供Hybrid Internal Model及H-Infinity学习式行走控制，OpenHomie提供同构外骨骼cockpit驱动的人形遥操作与强化学习系统。各项目分别组织训练、控制和部署流程。 |
 | [Isaac-RL-Two-wheel-Legged-Bot](https://github.com/jaykorea/Isaac-RL-Two-wheel-Legged-Bot) | 双轮足强化学习训练 | 为Flamingo双轮足提供Isaac Lab速度跟踪、PPO与CoRL训练及约束终止管理，可导出ONNX并进行MuJoCo仿真迁移。 |
-| [isaac_asimov](https://github.com/menloresearch/isaac_asimov) | Asimov人形行走训练基线 | 提供Asimov 1的Isaac Lab速度行走PPO与AMP任务、分布式训练、检查点回放及ONNX导出。 |
 | [legged_gym](https://github.com/leggedrobotics/legged_gym) | 腿式RL | 经典腿式强化学习基线，以并行地形、速度指令和关节位置动作训练步态，并结合噪声与动力学随机化覆盖Sim2Real差异。 · [解读](论文逐篇解读/P010.md) |
 | [LejuLab-Train](https://github.com/LejuRobotics/LejuLab-Train) | 强化学习训练框架 | 以Isaac Lab构建仿真机器人任务，将观测、奖励和随机化配置接入强化学习训练与策略回放。 |
 | [livelybot_pi_rl_baseline](https://github.com/HighTorque-Robotics/livelybot_pi_rl_baseline) | 强化学习训练框架 | 原livelybot_pi_rl_baseline链接现跳转至Mini_Pi_RL_Baseline，当前配置使用高擎Pi的pi_12dof_release_v1模型，在Isaac Gym中以速度/航向命令、本体状态与历史观测训练PPO行走策略。12维动作按0.25缩放并加默认关节角，由PD转换为限幅力矩，仓库提供JIT导出与MuJoCo sim2sim入口。 |
@@ -260,6 +263,7 @@
 | [OpenLoong-Gymloong](https://github.com/loongOpen/OpenLoong-Gymloong) | 强化学习训练框架 | 提供青龙人形Isaac Gym训练环境和任务配置，用于Locomotion策略训练与Sim2Sim验证。 |
 | [Project Instinct](https://project-instinct.github.io/) | 全身控制研究生态 | 由环境任务、PPO/AMP训练、G1板载推理和动作编辑工具组成的全身控制研究生态。 |
 | [roboparty_train](https://github.com/Roboparty/roboparty_train) | 人形运动训练工作区 | 以子模块串联GMR动作准备、AMP与BeyondMimic训练、跑酷任务、ONNX导出及MuJoCo仿真验证。 |
+| [RP1 SMP](https://github.com/Roboparty/robolab/blob/master/scripts/smp/pretrain.py) | 步态先验与部署 | 把重定向动作切成 20 帧窗口，预训练扩散先验，为 RP1 的全向行走提供初始动作与风格奖励。推理只调用训练好的行走策略。 [推理配置](https://github.com/Roboparty/roboparty_inference/blob/master/robots/rp1_24dof/configs/smp.yaml) · [ONNX 策略](https://github.com/Roboparty/roboparty_inference/blob/master/robots/rp1_24dof/models/policy_smp.onnx) · [SMP解读](论文逐篇解读/P137.md) |
 | [TienKung-Lab](https://github.com/Open-X-Humanoid/TienKung-Lab) | 天工运动训练与部署框架 | 连接SMPL-X重定向、动作专家数据、Isaac Lab AMP训练、MuJoCo验证及天工ROS 2实机部署。 |
 | [TITA RL](https://github.com/DDTRobot/tita_rl) | TITA强化学习训练与部署链 | 在Isaac Gym中训练TITA双轮足运动策略，提供训练、策略回放及ONNX到TensorRT转换。README另行链接TITATIT四足、四轮足训练仓库，以及使用Webots与ROS 2的sim2sim2real工作区。 |
 | [topstar_rl_lab](https://github.com/MatrixZTlab/topstar_rl_lab) | H2自然步态AMP训练 | 以Isaac Lab和AMP训练H2自然步态，提供动作重定向、训练回放与诊断脚本。 |
